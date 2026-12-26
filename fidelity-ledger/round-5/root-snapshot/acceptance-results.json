@@ -1,0 +1,10 @@
+{
+  "status": "unrun",
+  "reason": "No controlled independent baseline/core/core-plus-references prediction or grading run executed; no user-selected evaluation endpoint/model configured. Editorial/mechanical review is separate.",
+  "suite_hash": "sha256:d85bd8f4f5afbf3d6571401bfe642d812c8dbc12a76c0f8c867306d8fbc3b13b",
+  "content_hash": "sha256:68132db988a2602d99bd727966e98c59279e77e9736072d6479893d969c5b621",
+  "scores": null,
+  "reference_gain": null,
+  "core_gain": null,
+  "regression": "unknown"
+}

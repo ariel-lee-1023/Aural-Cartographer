@@ -70,15 +70,15 @@ The analysis is not a sufficient recipe for production. The analyzed ingredients
 
 **Repetition as production** treats recurrence as contributing to the experience rather than merely withholding development. Participating in a repeated pattern can continually renew its effect. This is a phenomenological interpretation, not proof that every listener will be absorbed.
 
-A listener may instead find the repetition insistent or exhausting. Danielsen acknowledges the failure to enter the participatory mode; Aural Cartographer treats that report as evidence, not a defective response that must be corrected. A comparison can test attention to different layers, duration or setting without prescribing pleasure.
+Repetition can also feel insistent or exhausting. A listener need not enter the participatory mode.
 
-The discussion challenges the dominance of goal-directed temporal explanations. Expectation may explain anticipation of a return, while the experienced quality of inhabiting that return remains another question. Danielsen's discussion of Meyer includes *Style and Music*; it must not be presented as an exhaustive rebuttal of the separately represented *Emotion and Meaning in Music*. The comparison with Huron is this project's synthesis, not an exchange documented between these authors. *Locators: interlude pp. 147–149; ch. 8, pp. 150–169, especially pp. 160–162.*
+A goal-directed account can explain anticipation of a return while leaving open what it is like to inhabit the groove when it returns. *Interlude, pp. 147–149 and ch. 8, pp. 150–169, especially pp. 160–162.*
 
 ### Chapters 9–11: Between song and groove; event, presence and pleasure
 
-Larger organization and groove participation can coexist. Breaks, returns and changes of density can alter the experience of recurrence; calling a texture groove-based does not settle what its larger form does. The book's later account of event and presence resists defining bodily involvement as mere absence of thought.
+**Cut and break.** A cut can redirect attention both to the parts that keep sounding and to the parts suddenly missed. The first cut in James Brown’s “The Payback” interrupts the introduction and shifts attention to the main groove at lower intensity. Later breaks interrupt continuity only to resume it at the same level. Their placement resists grouping successive units into a regular hierarchy. A break can intensify participation while leaving the larger formal direction unchanged. *Chs. 9–10, PDF pp. 198–202, 205, 215.*
 
-The retained critical consequence is to connect the listener's temporal experience with musical means and cultural framing. Do not infer a particular person's bodily response from a track's structure or import racial/sexual stereotypes as explanations. Detailed philosophical reconstructions of Deleuze, Derrida and the sublime are outside this reference; their selective use here does not make the skill a general guide to those philosophies. *Locators: chs. 9–11, pp. 172–218; especially the framing at pp. 204–205.*
+Connect temporal experience with musical means and cultural framing. A pattern alone cannot predict a particular listener’s bodily participation. *Chs. 9–11, pp. 172–218, especially pp. 204–205.*
 
 ## Worked Example
 
@@ -97,7 +97,6 @@ The explanation therefore follows the interaction of pulse, density, articulatio
 - When a counter-rhythm is proposed, identify its relation to the dominant reference and whether it is sustained, fragmented or only suggested.
 - Do not rank grooves by deviation magnitude. This safeguard limits generalization; it does not erase Danielsen's positive account of participatory discrepancies, discussed through Keil in ch. 3, note 18.
 - If repetition tires a listener, preserve the report and test a concrete contrast rather than insisting that participation must follow from knowledge.
-- Pair Moore's layers/soundbox and Zak's song/arrangement/track distinctions with the rhythmic account to ask how a recording makes the parts available. Frith preserves the social conditions of bodily meaning; Huron and Meyer illuminate qualified expectations without replacing the groove experience.
 
 ## Key Takeaways
 

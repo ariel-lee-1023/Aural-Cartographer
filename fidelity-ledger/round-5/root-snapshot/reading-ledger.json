@@ -1,0 +1,379 @@
+{
+  "sources": {
+    "ohriner": {
+      "lines": 3695,
+      "output_budget": 9924
+    },
+    "schloss": {
+      "lines": 10668,
+      "output_budget": 7543
+    },
+    "ripani": {
+      "lines": 12394,
+      "output_budget": 9924
+    }
+  },
+  "reads": [
+    {
+      "source": "ohriner",
+      "start": 43,
+      "end": 150,
+      "tokens": 887,
+      "reason": "metadata"
+    },
+    {
+      "source": "schloss",
+      "start": 45,
+      "end": 210,
+      "tokens": 497,
+      "reason": "metadata"
+    },
+    {
+      "source": "ripani",
+      "start": 1,
+      "end": 105,
+      "tokens": 565,
+      "reason": "metadata"
+    },
+    {
+      "source": "ohriner",
+      "start": 622,
+      "end": 685,
+      "tokens": 3260,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 940,
+      "end": 1020,
+      "tokens": 4619,
+      "reason": "initial"
+    },
+    {
+      "source": "schloss",
+      "start": 416,
+      "end": 555,
+      "tokens": 2162,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 640,
+      "end": 738,
+      "tokens": 1684,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 950,
+      "end": 983,
+      "tokens": 1734,
+      "reason": "verification",
+      "question": "Recover the primary/derived-constituent definition after a truncated multi-slice output.",
+      "resolution": "Recovered section 1.4 in a smaller slice; preserved the dependency, not importance, distinction."
+    },
+    {
+      "source": "ohriner",
+      "start": 1100,
+      "end": 1180,
+      "tokens": 3246,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 3280,
+      "end": 3316,
+      "tokens": 2963,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 2908,
+      "end": 2950,
+      "tokens": 1446,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 2548,
+      "end": 2575,
+      "tokens": 2604,
+      "reason": "audit"
+    },
+    {
+      "source": "ohriner",
+      "start": 1660,
+      "end": 1700,
+      "tokens": 1621,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 2690,
+      "end": 2725,
+      "tokens": 889,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 1292,
+      "end": 1325,
+      "tokens": 796,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 1416,
+      "end": 1459,
+      "tokens": 2164,
+      "reason": "initial"
+    },
+    {
+      "source": "ohriner",
+      "start": 1050,
+      "end": 1074,
+      "tokens": 2345,
+      "reason": "audit"
+    },
+    {
+      "source": "schloss",
+      "start": 3438,
+      "end": 3542,
+      "tokens": 1550,
+      "reason": "initial"
+    },
+    {
+      "source": "schloss",
+      "start": 4350,
+      "end": 4505,
+      "tokens": 2239,
+      "reason": "initial"
+    },
+    {
+      "source": "schloss",
+      "start": 5668,
+      "end": 5800,
+      "tokens": 1991,
+      "reason": "initial"
+    },
+    {
+      "source": "schloss",
+      "start": 5800,
+      "end": 6045,
+      "tokens": 3425,
+      "reason": "initial",
+      "question": "Resolve continuity at a shared slice boundary.",
+      "resolution": "Boundary line reread with adjoining passage; no additional source claim inferred."
+    },
+    {
+      "source": "schloss",
+      "start": 6045,
+      "end": 6160,
+      "tokens": 1565,
+      "reason": "initial",
+      "question": "Resolve continuity at a shared slice boundary.",
+      "resolution": "Boundary line reread with adjoining passage; no additional source claim inferred."
+    },
+    {
+      "source": "schloss",
+      "start": 6236,
+      "end": 6400,
+      "tokens": 2402,
+      "reason": "initial"
+    },
+    {
+      "source": "schloss",
+      "start": 8430,
+      "end": 8555,
+      "tokens": 2020,
+      "reason": "audit"
+    },
+    {
+      "source": "schloss",
+      "start": 2960,
+      "end": 3075,
+      "tokens": 1618,
+      "reason": "initial"
+    },
+    {
+      "source": "schloss",
+      "start": 4529,
+      "end": 4670,
+      "tokens": 2098,
+      "reason": "initial"
+    },
+    {
+      "source": "schloss",
+      "start": 7120,
+      "end": 7210,
+      "tokens": 1333,
+      "reason": "audit"
+    },
+    {
+      "source": "ripani",
+      "start": 837,
+      "end": 908,
+      "tokens": 1171,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 1011,
+      "end": 1048,
+      "tokens": 675,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 1188,
+      "end": 1262,
+      "tokens": 1085,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 1571,
+      "end": 1641,
+      "tokens": 1234,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 1800,
+      "end": 1824,
+      "tokens": 339,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 1906,
+      "end": 2038,
+      "tokens": 2146,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 2315,
+      "end": 2412,
+      "tokens": 1456,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 3507,
+      "end": 3620,
+      "tokens": 1895,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 2452,
+      "end": 2500,
+      "tokens": 837,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 2587,
+      "end": 2685,
+      "tokens": 1599,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 4450,
+      "end": 4540,
+      "tokens": 1286,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 5496,
+      "end": 5605,
+      "tokens": 1811,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 6750,
+      "end": 6865,
+      "tokens": 1277,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 8170,
+      "end": 8350,
+      "tokens": 3145,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 8402,
+      "end": 8490,
+      "tokens": 1339,
+      "reason": "audit"
+    },
+    {
+      "source": "ripani",
+      "start": 5416,
+      "end": 5494,
+      "tokens": 1096,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 6452,
+      "end": 6498,
+      "tokens": 646,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 7335,
+      "end": 7385,
+      "tokens": 669,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 7513,
+      "end": 7576,
+      "tokens": 627,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 456,
+      "end": 510,
+      "tokens": 991,
+      "reason": "audit"
+    },
+    {
+      "source": "ohriner",
+      "start": 1770,
+      "end": 1810,
+      "tokens": 2179,
+      "reason": "initial"
+    },
+    {
+      "source": "ripani",
+      "start": 2270,
+      "end": 2316,
+      "tokens": 816,
+      "reason": "initial",
+      "question": "Resolve continuity at a shared slice boundary.",
+      "resolution": "Boundary line reread with adjoining passage; no additional source claim inferred."
+    },
+    {
+      "source": "schloss",
+      "start": 8350,
+      "end": 8430,
+      "tokens": 1254,
+      "reason": "audit",
+      "question": "Resolve continuity at a shared slice boundary.",
+      "resolution": "Boundary line reread with adjoining passage; no additional source claim inferred."
+    }
+  ],
+  "measurement_note": "Token counts are script-density estimates of cleaned bounded reads. Outputs that exceeded tool budgets are conservative upper bounds on visible reading, not assertions that every selected line was inspected. Navigation probes are separate; no full-source semantic read."
+}

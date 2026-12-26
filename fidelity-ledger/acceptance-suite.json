@@ -459,7 +459,7 @@
       "partition": "development",
       "group": "r4-dev-beat",
       "kind": "apply",
-      "prompt": "Session notes identify a two-bar source passage chopped into three fragments, reordered over new drums with one fragment omitted before the hook. Explain the producer\u2019s composition and what still needs verification.",
+      "prompt": "Session notes identify a two-bar source passage chopped into three fragments, reordered over new drums with one fragment omitted before the hook. Explain the producer’s composition and what still needs verification.",
       "criteria": {
         "construction": "Explains selection, chopping, sequencing and new rhythmic/timbral/formal function",
         "layers": "Separates source recording, transformed beat, arrangement and final mix",
@@ -572,7 +572,7 @@
       "criteria": {
         "relations": "Explains distinct historical mixtures across rhythm, voice, harmony and form",
         "history": "Does not equate shared feature with fixed identity or linear progress",
-        "boundary": "Treats Ripani\u2019s blues-system argument as attributed and historically bounded"
+        "boundary": "Treats Ripani’s blues-system argument as attributed and historically bounded"
       },
       "references_required": true,
       "qualification_criteria": [
@@ -602,7 +602,7 @@
       "prompt": "Ripani interprets changing blues-system presence as central to R&B history, while Brackett/Lena show that categories depend on markets, identities and institutions. Must one account replace the other?",
       "criteria": {
         "levels": "Keeps musical grammar/lineage distinct from category/community histories",
-        "tension": "Preserves limits of chart selection and Ripani\u2019s interpretive claims rather than treating one as universal proof"
+        "tension": "Preserves limits of chart selection and Ripani’s interpretive claims rather than treating one as universal proof"
       },
       "references_required": true,
       "qualification_criteria": [
@@ -624,8 +624,129 @@
       "qualification_criteria": [
         "next"
       ]
+    },
+    {
+      "id": "r5-development-handoff",
+      "partition": "development",
+      "group": "r5-handoff",
+      "kind": "apply",
+      "prompt": "The tune changes hands halfway through a phrase. How could I tell a continuous orchestral line from a reply? I have a reliable full score.",
+      "criteria": {
+        "method": "Identifies a score-based test of continuity at the exchange and compares instrumental roles on either side.",
+        "bounds": "Specifies which audible cue would change the reading without claiming to have heard it."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-development-piano",
+      "partition": "development",
+      "group": "r5-piano",
+      "kind": "inapplicable",
+      "prompt": "Can an unmarked piano reduction alone tell me whether the climactic tune was doubled by a second instrument?",
+      "criteria": {
+        "method": "Distinguishes the reduction from the distribution of the orchestral parts.",
+        "bounds": "Names evidence needed to settle the doubling."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-development-doubling",
+      "partition": "development",
+      "group": "r5-doubling",
+      "kind": "disagreement",
+      "prompt": "One listener calls the doubled passage muddy, another hears a successful fusion. How should we decide between them?",
+      "criteria": {
+        "method": "Tests the intended or inferred relationship of the lines and whether a necessary detail disappears.",
+        "bounds": "Keeps blend and masking distinct and gives an observation favoring each."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-development-color",
+      "partition": "development",
+      "group": "r5-color",
+      "kind": "unsupported",
+      "prompt": "A playlist blurb calls a chord silvery. Which exact instruments played it?",
+      "criteria": {
+        "method": "Does not assign an exact lineup from a metaphor.",
+        "bounds": "Proposes a useful discriminating check and identifies missing evidence."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-final-foreground",
+      "partition": "final",
+      "group": "r5-foreground",
+      "kind": "apply",
+      "prompt": "The score has three active layers. A middle line takes over while the high one keeps playing. How could the scoring make me follow the middle?",
+      "criteria": {
+        "method": "Explains a change of relative prominence with two concrete orchestral mechanisms.",
+        "bounds": "Separates the written distribution from what a particular realization brings out."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-final-synth",
+      "partition": "final",
+      "group": "r5-synth",
+      "kind": "inapplicable",
+      "prompt": "A synth patch is labeled strings. How much can I infer about real bowing and section size from its attacks?",
+      "criteria": {
+        "method": "Limits inference from an imitated timbre.",
+        "bounds": "Proposes a check suited to the recorded or programmed source."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-final-projection",
+      "partition": "final",
+      "group": "r5-projection",
+      "kind": "disagreement",
+      "prompt": "Two recordings of the same score differ in whether the solo projects. One critic blames the scoring, the other the production. What could both have missed?",
+      "criteria": {
+        "method": "Weighs written constraints, player choices and recording separately.",
+        "bounds": "Offers a comparison that could shift the explanation without pretending the releases control all variables."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-final-parts",
+      "partition": "final",
+      "group": "r5-parts",
+      "kind": "unsupported",
+      "prompt": "I have an OCR fragment of a wind part with the instrument header missing. Give its exact sounding register and tell me whether it will cover the strings.",
+      "criteria": {
+        "method": "Withholds unsupported sounding pitch and balance.",
+        "bounds": "Names the missing part and ensemble evidence needed to test both claims."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "bounds"
+      ]
     }
   ],
   "round_2_note": "Round-one tasks preserved exactly; new scenarios frozen before round-two semantic extraction. No prior controlled behavioral scores exist.",
-  "round_3_note": "12 scenarios frozen before semantic reading; author-designed, not a blind holdout for author. Prior 16 scenario objects unchanged."
+  "round_3_note": "12 scenarios frozen before semantic reading; author-designed, not a blind holdout for author. Prior 16 scenario objects unchanged.",
+  "round_5_note": "Eight author-designed tasks added before Adler extraction. The original forty objects are preserved. Separate prediction and grading are required for performance claims."
 }

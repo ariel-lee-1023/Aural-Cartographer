@@ -32,7 +32,8 @@ Form concerns what a passage does at a particular moment and hierarchical level:
 
 ### Chapters 6–7: Small ternary and small binary
 
-- **Small ternary:** exposition establishes and closes a thematic unit; contrasting middle loosens the organization, often emphasizing dominant; recapitulation restores opening material with suitable home-key closure. These are functions, not merely letters A–B–A. A return may be shortened or reshaped.
+- **Small ternary.** The exposition establishes a thematic unit. The contrasting middle loosens its organization, often emphasizing the dominant. The recapitulation restores opening material and home-key closure, sometimes with considerable reshaping.
+- **Premature dominant arrival.** In the small ternary within the first movement of Beethoven’s Seventh Symphony, mm. 67–96, the dominant at m. 81 initiates fragmentation. The phrase ends at the fermata in m. 88 without a new harmonic progression into that ending. Neither point supplies a half cadence. The return in full orchestra completes a dynamic and instrumental buildup from the lighter wind statement with string punctuation. That climax belongs to the theme’s internal return. *Ch. 6, ex. 6.9, PDF pp. 93–96.*
 - **Small binary:** two parts without the full functional return characteristic of small ternary. Compare opening material, tonal course and cadence, including what the second part does with earlier material. Repeats or a two-part page layout alone do not settle the type.
 - **Tight-knit / loose:** tight-knit organization favors tonal stability, clear cadences, motivic unity, efficient functional expression and symmetrical groupings. Loose organization can involve modulation, cadential evasion, diverse material, ambiguity and phrase irregularity. These are relative bundles of features, not good/bad or simple/complex rankings. Source: chapter 1, pp. 17–19; chapters 6–8.
 
@@ -60,7 +61,7 @@ Form concerns what a passage does at a particular moment and hierarchical level:
 
 **Beethoven, Piano Sonata in F minor, Op. 2 No. 1, first movement, opening theme** (chapter 1, Example 1.1, pp. 9–11). A two-measure basic idea and its statement–response repetition form a presentation in this analysis. The subsequent one-measure units fragment that size while harmonic rhythm accelerates; liquidation removes distinctive material as the phrase moves to its half cadence. Fragmentation and liquidation cooperate here but name different processes. The cadence closes this theme; it does not supply a PAC in the tonic.
 
-The explanatory gain is temporal: establishment → increased activity → goal. Counting eight measures gives none of that. For a new passage, the same proposed reading must still be checked against tonic prolongation, unit sizes and the actual cadence. If only a verbal description is supplied, report the likely function and the missing evidence instead of asserting exact notes or a definitive boundary.
+The succession of functions gives the theme its direction. The opening stabilizes the tonic, the shortening units intensify motion and a half cadence closes the theme. An eight-measure count alone cannot establish that sequence.
 
 ## Decision Rules & Judgment
 

@@ -1,0 +1,22 @@
+{
+  "works": 29,
+  "markdown_replaced": 28,
+  "markdown_retained": [
+    "wilson"
+  ],
+  "unchanged_pdf": 28,
+  "unchanged_epub": 3,
+  "assets": 9579,
+  "images": 11469,
+  "internal": 66381,
+  "links": 77386,
+  "invalid": 0,
+  "unused": 0,
+  "replacement": 0,
+  "rendered_inspection_issues": 0,
+  "unresolved_fragments": 0,
+  "adler_chapters_before": 3,
+  "adler_chapters_after": 19,
+  "adler_pdf_anchors": 852,
+  "checks": "Rendered Markdown and local targets. Image decoding in staging, file hashes at installation, re-render from the destination and comparison of all 29 reports. Link counts include internal anchors. No check of external websites, full OCR accuracy, or recording content."
+}

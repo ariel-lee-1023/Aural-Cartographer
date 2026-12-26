@@ -1,5 +1,5 @@
 # The Poetics of Rock: Cutting Tracks, Making Records — Albin J. Zak III
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 7 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 279 in the companion PDF | **Sections**: 7 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 The rock record is a made musical work whose identity includes its particular sounds. Recording is compositional activity: performances, devices, decisions and accidents become a fixed configuration that listeners encounter repeatedly. Analyze the result as an aesthetic construction without pretending that listening reveals every step of its production history.
@@ -22,11 +22,11 @@ Recorded phenomena can be grouped into **musical performance, timbre, echo, ambi
 
 **Timbre:** tone colour establishes character, contrast and continuity. The relevant object is the sound heard on the record, not only an instrument's nominal acoustic identity. Changes of colour can mark form and dramatic development. A distortion-like effect does not, without documentation, identify the device or settings that produced it.
 
-**Echo:** distinguish a perceptible delayed replication from a diffuse ambience. Repetitions can supply rhythmic activity, alter apparent density or create a response to a source. Ask what an echo does to the phrase and its space, rather than describing it merely as an effect added afterwards.
+**Echo.** At low level a sufficiently short delay can thicken the source without producing a separately perceived repeat. Raising the return toward the level of the original can yield the impression of a second performance through automatic double tracking. A more distinct echo can articulate a rhythm or answer a phrase. *Ch. 3, pp. 70–71.*
 
 **Ambience (reverberation):** the surrounding acoustic image can suggest a place and establish relations of distance, scale and continuity. A constructed space need not imitate a plausible room. “Large,” “distant” and “reverberant” do not identify a specific hall, chamber or processor.
 
-**Texture:** relationships among sources, registers and sound images create an evolving musical surface. Density, prominence and spatial contrast can shape form even when chords repeat. Ask how the texture supports or complicates a vocal or instrumental event. *Locator: ch. 3, especially the opening comparison and subsections on echo and ambience.*
+**Doubling and layering.** Multiple performances of one part add mass and small differences of attack, tuning, timing and dynamics. Layers of different parts change the amount of rhythmic and timbral information in the same span. On “Isn’t It a Pity” guitar and piano reinforce one another while other guitars vary the shared pulse in different parts of the stereo field. Shifting the balance changes apparent depth even when the components lose their separate identities. This dimension of the track need have no counterpart in a room. *Ch. 3, pp. 86–87.*
 
 ### 4. Places and Tools: an audible result is made through a chain
 The recordist works through source sound, room acoustics, the signal path, recording medium and monitoring conditions. Decisions are empirical and depend on how the sound is heard in that setting. An apparently nonmusical choice can have musical consequences.
@@ -40,6 +40,8 @@ A finished track should therefore not be assumed to document a continuous event.
 
 Control and openness to unforeseen events must be balanced in practice. Production can keep a project coherent while preserving accidents and provisional discoveries. The critic should not reconstruct an elegant master plan from every effective result. *Locator: ch. 5.*
 
+**Stereo movement as arrangement.** In this reading of “A Day in the Life,” Lennon’s voice and its echo move from the right through the center to the left. The orchestral swell starts in the space vacated on the right and spreads across the field. McCartney’s stationary, drier voice gives the two characters contrasting spatial behavior. *Zak, ch. 5, pp. 149–150.*
+
 ### 6. Engineers and Producers: the composition team
 The credited artist is not necessarily the sole maker of a record's aesthetic identity. Engineers and producers contribute perception, technical choices, social coordination and judgment. These roles vary across projects; a title in the credits alone does not prove authorship of a particular sound.
 
@@ -51,12 +53,12 @@ For attribution, pair a verified credit with a documented contribution. Distingu
 For genealogy, distinguish a listener's useful association from an attested production influence. For discovery, a shared recording strategy can be a route across genres: compare how two tracks build distance or instrumental weight. This is an analytical analogy unless evidence establishes historical transmission. A critic's association is not the listener's inevitable association. *Locator: ch. 7.*
 
 ## Worked Example
-Bob Dylan's and Jimi Hendrix's recordings of “All Along the Watchtower” offer contrasting recorded realizations. The song remains a common basis, but performance urgency, timbral range, echo, ambience and texture transform its dramatic world. Dylan's relative austerity differs expressively from the force and spatial activity of Hendrix's construction in this interpretation. The comparison demonstrates why a song-level account cannot explain both tracks adequately. Use the example as Zak's interpretation, not proof that those sonic features must always mean resignation or defiance. *Locator: ch. 3, opening, printed pp. 48 onward.*
+Bob Dylan's and Jimi Hendrix's recordings of “All Along the Watchtower” offer contrasting recorded realizations. The song remains a common basis, but performance urgency, timbral range, echo, ambience and texture transform its dramatic world. Dylan's relative austerity differs expressively from the force and spatial activity of Hendrix's construction in this interpretation. A song-level description leaves these differences unexplained. *Ch. 3, pp. 48–49.*
 
 ## Decision Rules & Judgment
 - When a review discusses only writing and lyrics, ask what the track contributes that another realization could change.
 - When “overproduced” or “raw” appears, identify the concrete relation being praised or criticized and its consequence for the work.
-- When echo and reverb are conflated, determine whether discrete repetitions or an ambient field is doing the relevant work; remain tentative if evidence cannot distinguish them.
+- For apparent thickness, distinguish short-delay fusion, repeated performances, layering and ambience. Multiple processes can coexist.
 - When the record feels spontaneous, do not infer a single live take; when it feels polished, do not infer emotional emptiness.
 - When attributing a production decision, require documentation beyond a credit or stylistic resemblance.
 - When a happy accident matters, preserve its contribution without inventing a planned intention.

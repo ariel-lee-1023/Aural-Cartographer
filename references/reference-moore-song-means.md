@@ -1,5 +1,5 @@
 # Song Means: Analysing and Interpreting Recorded Popular Song — Allan F. Moore
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 11 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 412 in the companion PDF | **Sections**: 11 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 A recorded song offers an encounter with a performed persona in a constructed sound-world. Analysis earns its place by explaining that encounter: identify audible relationships, compare them with relevant norms, and show how they support an interpretation. Meaning is neither a code with one correct translation nor something a listener can assert without constraints. The recording, the song abstracted from it, and the artist's biography are different objects of inquiry.
@@ -20,6 +20,8 @@ Keep analysis of a sounding configuration separate from claims about an originat
 An instrument can perform several jobs, a layer can be absent, and a departure can become expressive. Map entries, withdrawals and transfers of function before calling an arrangement “busy” or “minimal.” These are descriptive norms, not a four-part prescription. *Locator: ch. 2, “Texture: Layers.”*
 
 The **soundbox** models perceived recorded space: lateral position, vertical/register placement, and proximity/depth. It concerns the illusion experienced by a listener, not a reconstruction of where musicians physically stood. Inspect centrality, spread, foreground/background, and changes over time. **Diagonal**, **cluster** and **triangular** mixes are historically useful configurations; do not treat them as timeless templates. Timbre and the distribution of spectral energy help constitute content rather than merely decorate notes. No soundbox can be drawn reliably from lyrics or album metadata alone. *Locator: ch. 2, “Texture: Soundbox” and “Timbre.”*
+
+**Revelation and movement.** In Fleetwood Mac’s “Little Lies,” the withdrawal of the parallel voice exposes a plucked synthesizer figure immediately behind it at the same lateral position. The figure was present under the singing. In the stereo account of “A Day in the Life” here, Lennon’s voice begins on the left and moves toward the right, freeing the left for the orchestra. In one case withdrawal discloses a sounding part. In the other, movement prepares space for an entrance. *Moore, ch. 2, pp. 40–41.*
 
 ### 3. Form: time and harmony working together
 Distinguish beat, metre, hypermetre, phrase grouping and syncopation. A drum groove alone does not establish the whole temporal organization; bass, melody and harmonic changes can reinforce or resist it. Track whether a repeated unit changes function at a formal boundary.
@@ -60,10 +62,10 @@ Ask **who is authenticated**, rather than whether the recording contains an obje
 These are different possible achievements. Studio construction, borrowing or a cover version cannot by themselves disqualify them. **Intertextuality** opens a recording to other texts and practices; recognize a resemblance before claiming quotation, and document contact before claiming direct influence. *Locator: ch. 9.*
 
 ### 10–11. Syntheses and questions: selective integration
-A full reading selects the relationships that explain the track, rather than mechanically reporting every analytical category. The final questions turn the method into prompts for hearing and interpretation. For Aural-Cartographer, the operational sequence is: identify version and evidence, sketch the significant relations, propose an interpretation, state its strongest rival, then justify an evaluation separately. This sequence is a project synthesis, not a named Moore framework. *Locator: chs. 10–11.*
+A full reading selects the relationships that explain the track. The interpretive question governs which details deserve close attention. *Chs. 10–11.*
 
 ## Worked Example
-In Roy Orbison's “Oh Pretty Woman,” formal events participate in the protagonist's changing situation. [Moore's interpretation] The verses move from seeing the woman to attempting an encounter; the extended bridge temporarily inhabits an imagined successful exchange; the return confronts failure before the final reversal. The recurring harmonic material and guitar hook help make continuity and transformation perceptible. The lesson is to explain how musical timing participates in the narrative, not to retell lyrics and append chord names. This is a reconstruction of Moore's analysis, not a claim of fresh listening. *Locator: ch. 10, “Pretty Woman,” printed pp. 316–319.*
+In Roy Orbison’s “Oh Pretty Woman,” seeing the woman and trying to engage her occupy only the first third of the track. The long bridge can be heard as an imagined successful encounter. The return has to accommodate both the protagonist’s resignation and his surprise when she turns back. The distribution of time among these events helps explain the form’s dramatic effect. *Ch. 10, “Pretty Woman,” pp. 316–319.*
 
 ## Decision Rules & Judgment
 - When “production” seems incidental, test whether changing proximity, timbre or layer balance would change the persona encounter.

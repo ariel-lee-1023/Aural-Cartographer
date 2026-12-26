@@ -1,0 +1,26 @@
+{
+  "ohriner": {
+    "unique_lines": 663,
+    "repeated_lines": 34,
+    "input_tokens": 30753,
+    "unresolved": [],
+    "coverage_fraction": 0.1794316644113667,
+    "budget_alert": false
+  },
+  "schloss": {
+    "unique_lines": 1780,
+    "repeated_lines": 3,
+    "input_tokens": 24154,
+    "unresolved": [],
+    "coverage_fraction": 0.166854143232096,
+    "budget_alert": false
+  },
+  "ripani": {
+    "unique_lines": 1906,
+    "repeated_lines": 2,
+    "input_tokens": 28389,
+    "unresolved": [],
+    "coverage_fraction": 0.15378408907535904,
+    "budget_alert": false
+  }
+}

@@ -1,26 +1,34 @@
 {
-  "ohriner": {
-    "unique_lines": 663,
-    "repeated_lines": 34,
-    "input_tokens": 30753,
+  "adler": {
+    "unique_lines": 1916,
+    "repeated_lines": 95,
+    "input_tokens": 28625,
     "unresolved": [],
-    "coverage_fraction": 0.1794316644113667,
+    "coverage_fraction": 0.07680590074561051,
     "budget_alert": false
   },
-  "schloss": {
-    "unique_lines": 1780,
-    "repeated_lines": 3,
-    "input_tokens": 24154,
+  "delmar": {
+    "unique_lines": 27,
+    "repeated_lines": 0,
+    "input_tokens": 1098,
     "unresolved": [],
-    "coverage_fraction": 0.166854143232096,
+    "coverage_fraction": 0.002104278700023381,
     "budget_alert": false
   },
-  "ripani": {
-    "unique_lines": 1906,
-    "repeated_lines": 2,
-    "input_tokens": 28389,
+  "moore": {
+    "unique_lines": 7,
+    "repeated_lines": 0,
+    "input_tokens": 1749,
     "unresolved": [],
-    "coverage_fraction": 0.15378408907535904,
+    "coverage_fraction": 0.0014144271570014145,
+    "budget_alert": false
+  },
+  "zak": {
+    "unique_lines": 21,
+    "repeated_lines": 0,
+    "input_tokens": 3840,
+    "unresolved": [],
+    "coverage_fraction": 0.005801104972375691,
     "budget_alert": false
   }
 }

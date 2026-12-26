@@ -25,13 +25,13 @@ Explain why practices and musical relations became possible and important, rathe
 
 **Chant and literacy:** the surviving sacred, liturgical, monophonic corpus cannot establish that other musical activities did not exist. In “The Curtain Goes Up,” transmission and writing develop through political and ecclesiastical circumstances; music is not invented ex nihilo. For an origin claim, distinguish the first surviving witness, a documented practice and the unknown earlier history. Locator: volume 1, chapter 1, “Literacy.”
 
-**Theory and practice:** modal and contrapuntal categories belong to historically changing practices. Do not translate a medieval mode into a modern major/minor key simply because some notes coincide. Technical claims need the relevant period's resources; Laitz's common-practice toolkit is not sufficient to adjudicate every early notation or theory.
+**Theory and practice:** modal and contrapuntal categories belong to historically changing practices. Do not translate a medieval mode into a modern major/minor key simply because some notes coincide. Technical claims need the relevant period's resources.
 
 **Emulation, patronage and print:** musical relationships can be acts of homage and competitive display within an institutional tradition. Josquin's treatment of the *L'Homme armé* mass is connected to earlier composers and to Petrucci's 1502 printed volume of his masses in this lineage account. Printing and single-composer presentation change circulation and stature as well as preserve notes. Locator: volume 1, chapter 12, concluding Josquin/Petrucci discussion; chapter 13 supplies the larger print route.
 
 **Reformation and humanist routes:** use chapters 14–19 to investigate changing relationships among text, intelligibility, musical craft, confessional institutions and publics. Claims about a particular council, doctrine or composer's response require direct chapter/document verification. Do not adopt a one-cause tale in which textual expressiveness inevitably produces opera.
 
-**Cross-round use:** Katz asks how recording changes practice; this volume supplies a historically different case of a medium changing practice and evidence. Similar explanatory questions do not make notation and phonography equivalent technologies.
+**Who assigns a part?** In some early concerted publications, text under all the parts left the distribution between voices and instruments to the director. In Giovanni Gabrieli’s *In ecclesiis* the three groups distinguish vocal soloists, chorus and specifically assigned instruments. The organ bass belongs to another evidential layer than the right hand supplied by the modern editor in ex. 18-13. A printed modern score can combine original assignments and a later realization. *Vol. 1, ch. 18, “The Art of Orchestration Is Born.”*
 
 ### Volume 2 — Music in the Seventeenth and Eighteenth Centuries
 
@@ -41,15 +41,15 @@ Explain why practices and musical relations became possible and important, rathe
 
 **Class and classicism:** the Naples discussion relates conservatories' origins as institutions housing and training children to the conditions of musical labor and operatic production. “Conservatory” does not always name the same institution across centuries. Do not infer musical abundance directly from a prosperous or humane society. Locator: volume 2, chapter 4, “Naples.”
 
-**Tonality-driven form:** treat the rise of new tonal organizations as a historical question about genres, practices and institutions, not the discovery of a universal natural law. Chapters 5–10 provide the path from concerto practice and tonal procedure toward new instrumental roles. Laitz explains local syntax; Caplin explains a more narrowly delimited later Classical repertoire.
+**Tonality-driven form:** treat the rise of new tonal organizations as a historical question about genres, practices and institutions, not the discovery of a universal natural law. Chapters 5–10 provide the path from concerto practice and tonal procedure toward new instrumental roles.
 
-**Canon and voice:** later audiences and critics can hear autonomy or personal revelation in works whose original occasions and functions were different. Track when such a hearing becomes influential. Rosen's close account of Classical dramatic syntax and Taruskin's institutional history can illuminate the same work while making different claims.
+**Canon and voice:** later audiences and critics can hear autonomy or personal revelation in works whose original occasions and functions were different. Track when such a hearing becomes influential.
 
 ### Volume 3 — Music in the Nineteenth Century
 
 **Route:** 14 chapters include Romantic consciousness, character pieces and song, national identification, virtuosity and criticism, opera, nationalism, changing forms and the return/international spread of the symphony.
 
-**The music trance:** an account of subjective consciousness and musical absorption helps explain a new way of valuing experience. It is a historical aesthetic, not a timeless description of all listening. Ask which spaces, instruments and practices sustain it; pair with Hennion and DeNora to investigate the actual encounter. Locator: volume 3, chapter 2, “The I and the We.”
+**The music trance:** an account of subjective consciousness and musical absorption helps explain a new way of valuing experience. It is a historical aesthetic, not a timeless description of all listening. Ask which spaces, instruments and practices sustain it. *Vol. 3, ch. 2, “The I and the We.”*
 
 **Conservatories, textbook forms and the work-concept:** retrospective codification helps establish a Classical period and repertoire as standards to preserve. The chapter on virtuosos relates sonata-form textbooks and standardized education to the distinction between an avant-garde and an establishment. Do not assume a later textbook diagram was the composer's own explicit rule. Locator: volume 3, chapter 5, discussion of Reicha, Marx and canonization.
 
@@ -57,15 +57,13 @@ Explain why practices and musical relations became possible and important, rathe
 
 **Museum culture:** the symphony's renewed prestige is connected to public concert life, halls, orchestras, associations and preserved repertoire, not explained by the arrival of talented composers alone. A canon has institutions that repeat and authorize it. Map those mechanisms alongside the musical achievement; do not replace one with the other. Locator: volume 3, chapter 13, “Museum Culture.”
 
-**Cross-round use:** Brackett studies relational categories and their changing audiences; Wald asks what later canons erase. Apply both questions to art music without assuming that concert canonization and popular chart categories operate identically.
-
 ### Volume 4 — Music in the Early Twentieth Century
 
 **Route:** 13 chapters organize competing modernisms through limits, discontinuity, maximalism, transcendental claims, nationalism, neoclassicism, the commonplace, American identities, utopian projects and totalitarian society.
 
 **Maximalism:** intensifying inherited resources can involve extension, compression, expressive pressure and competition. It is not synonymous with “large orchestra,” nor simply an inevitable path toward atonality. In “Reaching (for) Limits,” increasingly dense sonorities can retain contextual connections even when a conventional chord name becomes inadequate.
 
-**Harmony as contextual action:** In the Strauss *Rêverie* discussion, a chromatic-neighbor collection acquires meaning through its action over a tonic pedal and its return. An unusual verticality can have clear immediate voice-leading while larger coherence requires another account. Use this as a question for Laitz/Straus, not as permission to force one chord label across the whole repertoire. Locator: volume 4, chapter 1, example 1-8 and surrounding discussion.
+**Harmony as contextual action:** In the Strauss *Rêverie* discussion, a chromatic-neighbor collection acquires meaning through its action over a tonic pedal and its return. An unusual verticality can have clear immediate voice-leading while larger coherence requires another account. *Vol. 4, ch. 1, ex. 1-8.*
 
 **Plural modernisms:** the volume's chapter architecture refuses to make all difference equivalent to one emancipatory tonal history. Specify a composer's technique, rhetoric, institution and contemporaries. A common date or dissonant sound does not establish shared aims or documented influence.
 
@@ -91,9 +89,7 @@ Explain why practices and musical relations became possible and important, rathe
 - Separate source survival from historical existence; technical novelty from importance; canonization from merit; contemporary reception from later reputation.
 - Ask whose categories are being used and when they became authoritative. “Classical,” “national,” “modern” and “popular” have histories.
 - Pair technical relations with conditions of production and reception. Neither side should erase the other.
-- Attribute Taruskin's interpretations and polemics; compare them with Rosen, Ross and documentary evidence where conclusions diverge.
-- Use the chapter routes to locate deeper evidence. This one reference is intentionally selective and cannot answer every detailed question across five volumes.
-- Keep the archive on demand: load this reference for a historical problem, not to impose a large Western timeline on every musical encounter.
+- When later accounts disagree, establish the date and circumstances of the documents on which each depends.
 
 ## Key Takeaways
 

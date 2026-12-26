@@ -14,7 +14,7 @@ Early Romantic invention transforms relationships among sound, notation, form, p
 - **Imagining the sound / conception and realization:** a score can prescribe, imply or leave open different aspects of a performance. Do not assume that an ideal realization mechanically reproduces a fully specified sound in a composer's mind. In the Handel discussion, a written line may invite ornamentation rather than exhaust the work's possible realization. Source: pp. 27–38.
 - **The absent melody:** Schumann can make an unsounded inner line function as an imagined relation between sounding parts. Distinguish absent attack, sustained resonance, implied voice and a notated instruction. A reduction of pitches alone can miss the conception of sound that makes the device significant.
 - **Classical and Romantic pedal:** pedal changes relation among attack, decay, resonance, harmony and register. Ask whether a passage's identity depends on blurred or fused sonorities rather than treating all sustained dissonance as something to “clean up.” Actual instrument, acoustic and pedaling practice remain necessary evidence for performance claims.
-- **Tone color and structure:** if timbre and resonance determine continuity or contrast, they are structural evidence. This is an immediate bridge to Zak's recorded poetics: a harmonic skeleton need not contain everything compositionally decisive. Historical piano technique and studio production are different means; resemblance does not prove genealogy.
+- **Tone color and structure.** In Schumann’s “Eusebius” from *Carnaval*, the two recurrent melodic phrases do not by themselves give the larger three-part grouping. Dry outer spans frame a central expansion in register, doubling, density and pedal. The outer sonority’s return marks a boundary across the pattern of melodic repetitions. Pedal can both prolong struck notes and release other strings to resonate sympathetically. These functions can matter in different proportions. *Rosen’s reading, ch. 1, pp. 12–13 and the section “Classical and Romantic pedal.”*
 
 ### 2. Fragments
 
@@ -92,9 +92,9 @@ Artistic projects have achievements and limits, including difficulty sustaining 
 
 ## Worked Example
 
-**Schumann, Humoreske: the unplayed inner voice** (chapter 1, “Romantic paradoxes: the absent melody,” pp. 7 onward). In the three-stave passage, the middle melody is not to be played; sounding upper and lower parts embody it indirectly, like a displaced resonance. The musical idea includes the relation between the imagined voice and what is actually sounded.
+**The unplayed inner voice in Schumann’s *Humoreske*** (chapter 1, “Romantic paradoxes: the absent melody,” pp. 7 onward). In the three-stave passage, the middle melody is not to be played; sounding upper and lower parts embody it indirectly, like a displaced resonance. The musical idea includes the relation between the imagined voice and what is actually sounded.
 
-This changes the analytical question. Transcribing all sounding pitches does not exhaust the conception; “missing melody” is not automatically a defect. A performance may make the relation more or less available through voicing and timing, but the book's interpretation cannot establish how a particular recording does so. The bridge to recorded popular music is the question of how a perceptual object is constructed, not a claim that Schumann anticipated a specific studio technique.
+At bar 17 the sounding parts return almost unchanged, yet the middle staff is blank for a measure. The inner voice resumes in the next bar. The instruction to leave that staff silent still holds. *Ch. 1, pp. 7–9.*
 
 ## Decision Rules & Judgment
 

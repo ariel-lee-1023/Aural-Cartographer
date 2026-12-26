@@ -74,11 +74,13 @@ Group evaluation follows the whole texture and relationships, not merely the mos
 
 Personnel and leadership shape the possibilities of a band. Democratic ideals coexist with unequal authority, competing preferences and negotiation; chemistry is not proof of social equality. The venue and audience accounts establish contextual limits, but this reference does not reconstruct the full venue typology or every career history.
 
+**Recording as a performance setting.** Players separated by acoustic screens may lose sight of one another while still hearing and adjusting to each other through headphones. A musician overdubbing to an earlier take can respond to it, but the recorded performance is fixed. A click track likewise cannot accommodate the group’s changing pulse. Minimal separation preserves the blend of instruments in the room while making a misplaced microphone or an imbalance harder to correct later. *Ch. 16, “Recording Studios as Performance Settings.”*
+
 ## Worked Example
 
 **An equipment failure becomes a constraint** (chapter 8, “The Teller's Trials” and “Musical Saves”). During the reported Village Gate performance, a valve on Miles Davis's trumpet stuck during an improvisation. Davis continued while avoiding the pitches made unavailable by the failure.
 
-The useful sequence is: an established performing resource changes → the player recognizes a reduced field → subsequent choices preserve the solo's continuity within it. This is evidence for adaptation, not a claim that the accident improved the music. Berliner supplies the event; this reference supplies the compact analytical reconstruction. The account does not identify every omitted pitch, the intended solo or the other musicians' responses. Those details cannot be recovered from this report alone. For ensemble consequences, bring in Monson and suitable performance evidence.
+A mechanical failure narrows the available pitches. Davis makes the remaining possibilities the basis of the continuing solo. The account identifies neither every pitch lost nor the other players’ responses. *Ch. 8, p. 209.*
 
 ## Decision Rules & Judgment
 
@@ -89,7 +91,6 @@ The useful sequence is: an established performing resource changes → the playe
 - When the soloist changes, check who maintains the reference and who changes with them. Stability is a contribution.
 - When comparing takes, identify recurring resources and changed relations without treating similarity as proof of a wholly prewritten solo.
 - Keep participant judgments attributed. Different ideals of invention do not collapse into a single score for freshness.
-- Pair Berliner with Monson for distributed response, with Laitz/Caplin/Straus for justified structural constraints, and with Zak/Katz when recorded evidence or editing mediates the result. These pairings are Aural Cartographer's synthesis.
 
 ## Key Takeaways
 

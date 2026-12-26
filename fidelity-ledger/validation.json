@@ -12,61 +12,87 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 4479,
-    "master_budget": 6100,
+    "master_body_tokens": 4487,
+    "master_budget": 6175,
     "master_capabilities": 8,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
     "references": {
-      "reference-berliner-improvisational-practice.md": {
-        "tokens": 3711,
+      "reference-adler-orchestration.md": {
+        "tokens": 3871,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 19,
+        "budget": 9838
+      },
+      "reference-berliner-improvisational-practice.md": {
+        "tokens": 3666,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 16,
         "budget": 9300
       },
       "reference-brackett-genre-categories.md": {
-        "tokens": 2200,
+        "tokens": 2209,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 9,
         "budget": 7800
       },
       "reference-caplin-formal-functions.md": {
-        "tokens": 3236,
+        "tokens": 3312,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 17,
         "budget": 9485
       },
       "reference-cook-analytical-methods.md": {
-        "tokens": 2803,
+        "tokens": 2776,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 10,
         "budget": 8043
       },
       "reference-danielsen-funk-groove.md": {
-        "tokens": 3631,
+        "tokens": 3360,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 11,
         "budget": 8275
       },
       "reference-del-mar-orchestral-realization.md": {
-        "tokens": 3649,
+        "tokens": 3701,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 6,
         "budget": 6974
       },
       "reference-denora-music-in-use.md": {
-        "tokens": 2048,
+        "tokens": 2031,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 6,
@@ -74,173 +100,215 @@
       },
       "reference-eriksson-streaming-mediation.md": {
         "tokens": 2252,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 4,
         "budget": 6300
       },
       "reference-frith-popular-valuation.md": {
-        "tokens": 2660,
+        "tokens": 2638,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 13,
         "budget": 8708
       },
       "reference-hennion-mediation-and-taste.md": {
-        "tokens": 2359,
+        "tokens": 2340,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 9,
         "budget": 7800
       },
       "reference-huron-musical-expectation.md": {
-        "tokens": 2837,
+        "tokens": 2822,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 17,
         "budget": 9485
       },
       "reference-katz-phonograph-effects.md": {
-        "tokens": 2183,
+        "tokens": 2267,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 8,
         "budget": 7543
       },
       "reference-laitz-tonal-analysis.md": {
-        "tokens": 3325,
+        "tokens": 3324,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 32,
         "budget": 11785
       },
       "reference-lena-genre-communities.md": {
-        "tokens": 2007,
+        "tokens": 1998,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 5,
         "budget": 6654
       },
       "reference-meyer-emotion-and-meaning.md": {
-        "tokens": 3240,
+        "tokens": 3228,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 8,
         "budget": 7543
       },
       "reference-monson-ensemble-interaction.md": {
-        "tokens": 3293,
+        "tokens": 3291,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 6,
         "budget": 6974
       },
       "reference-moore-song-means.md": {
-        "tokens": 2811,
+        "tokens": 2771,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 11,
         "budget": 8275
       },
       "reference-ohriner-rap-flow.md": {
-        "tokens": 3890,
+        "tokens": 3856,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 8,
         "budget": 7543
       },
       "reference-ripani-rnb-historical-grammar.md": {
-        "tokens": 4559,
+        "tokens": 4536,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 8,
         "budget": 7543
       },
       "reference-rosen-classical-style.md": {
-        "tokens": 2931,
+        "tokens": 2898,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 7,
         "budget": 7269
       },
       "reference-rosen-romantic-generation.md": {
-        "tokens": 3343,
+        "tokens": 3299,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 12,
         "budget": 8496
       },
       "reference-ross-twentieth-century-routes.md": {
-        "tokens": 2593,
+        "tokens": 2585,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 15,
         "budget": 9109
       },
       "reference-schloss-sample-based-beatmaking.md": {
-        "tokens": 4135,
+        "tokens": 4126,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 8,
         "budget": 7543
       },
       "reference-straus-post-tonal-analysis.md": {
-        "tokens": 3368,
+        "tokens": 3363,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 6,
         "budget": 6974
       },
       "reference-taruskin-western-music-history.md": {
-        "tokens": 3656,
+        "tokens": 3404,
+        "guideline": 8500,
         "cap": 8500,
+        "budget_kind": "advisory",
         "depth": "reference",
         "type": "text",
         "sections": 5,
         "budget": 4122
       },
       "reference-wald-alternative-pop-history.md": {
-        "tokens": 2386,
+        "tokens": 2394,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 18,
         "budget": 9664
       },
       "reference-wilson-taste-and-criticism.md": {
-        "tokens": 2139,
+        "tokens": 2134,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 27,
         "budget": 11094
       },
       "reference-zak-record-poetics.md": {
-        "tokens": 2285,
+        "tokens": 2393,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 7,
         "budget": 7269
       }
     },
-    "books": 28
+    "books": 29
   }
 }

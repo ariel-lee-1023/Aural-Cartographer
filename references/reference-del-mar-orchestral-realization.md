@@ -7,7 +7,7 @@ Faber & Faber, first published 1981; supplied first paperback edition with revis
 
 A score's instrumental assignments become sound through instruments with unequal capacities, players making practical judgments and an ensemble balancing relationships. Register, technique, numerical strength and acoustic circumstances affect which functions emerge, fuse or disappear. The same harmonic inventory can therefore have different expressive and formal force under different orchestral realizations.
 
-Del Mar writes as a conductor examining the practical life of scores, including ambiguities and problematic conventions. His preferences and historical claims remain attributed, especially where practice varies across periods and orchestras. The analytical procedures connecting his details to formal function and recorded presentation below are Aural Cartographer's synthesis.
+The performance judgments below reflect a conductor’s experience of scores, editions and orchestras in the periods discussed.
 
 ## Frameworks & Structure
 
@@ -25,6 +25,8 @@ Del Mar writes as a conductor examining the practical life of scores, including 
 
 **Bowing, plucking and resonance:** the manner of initiating and sustaining a note shapes the line's rhythmic and textural function. Pizzicato, sustained bowing and tremolo are not interchangeable colors on otherwise identical sound. Use a verified technique marking or suitable audio evidence before describing a particular realization; the full inventory of bow strokes is outside this reference. *Locators: section I, bowing and non-bowed-style chapters.*
 
+**One phrase across several bows.** A string slur may indicate the span of a phrase. Mahler combines slurs with explicit changes of bow in the Andante of the Sixth Symphony. Staggered changes can conceal a break in a long line. Extending this freedom to general practice can cost the section unanimity of phrasing, even when the resulting sound gains warmth. *Section I, pp. 75–77, including Stokowski’s Philadelphia practice.*
+
 **Muting:** con sordini changes timbre as well as level. It can remain significant in a loud passage. Missing or disputed instructions to remove mutes create an interpretive question, not permission to infer a standard unmuted climax. *Locator: pp. 123–125.*
 
 ### Section II: Woodwind — family identity is conditional on register
@@ -40,6 +42,8 @@ Del Mar writes as a conductor examining the practical life of scores, including 
 **Blend is negotiated:** woodwind chords require adjustment of pitch, attack, tone and sometimes vibrato among unlike instruments. Arranging timbres by a tidy abstract formula does not guarantee the result. Experienced players can make momentary adjustments that a score does not explicitly encode. An analytically simple chord may be difficult to balance or tune. *Locator: pp. 210–213.*
 
 **Attack and audibility:** a written simultaneous onset is not a complete description of the achieved ensemble attack. Exposure, readiness of the instrument, breath and individual production enter the result. Describe audible alignment or testimony without diagnosing an unheard player's mistake. *Locator: pp. 211–213.*
+
+**Breath and the slur.** A new woodwind slur normally calls for a fresh tongue attack. Players aim to carry the slur in one breath, though an extended phrase or wide leap can force a break. Doubling lets players stagger their breaths. The continuity of the line can thus outlast any one player’s air supply. *Section II, pp. 201–202.*
 
 ### Section III: Horns — connecting and differentiating families
 
@@ -96,7 +100,6 @@ The critical problem has three stages: determine the edition's instruction; esta
 - Treat mutes, articulation and damping as changes in temporal/timbral behavior, not only volume controls.
 - If equal notes produce unequal results, investigate player balance, attack, intonation, seating and acoustic conditions before concluding the composition changed.
 - Distinguish written orchestration, performed realization and recorded presentation. A mix can expose an inner part without proving that the orchestral balance in the hall was identical.
-- Pair Rosen for historically situated sonority and formal/expressive judgment; Moore/Zak for layering and the recorded object; structural sources for the harmonic or formal event being realized. These bridges do not turn Del Mar into a production manual.
 
 ## Key Takeaways
 

@@ -13,7 +13,7 @@ Harmonic, rhythmic, textural and proportional conventions make dramatic action p
 
 - **Style as a working language:** ask which contrasts can carry force within this repertoire and how a composition makes them intelligible. A period label identifies neither every composer's practice nor every work written at that date. The source concentrates on three composers; this is not a census of eighteenth-century music.
 - **Tonic–dominant polarity:** tonic and an established secondary key form a large-scale tension in Rosen's account. His description of modulation as dissonance at the level of the whole is an aesthetic analogy about tonal organization, not an acoustic assertion that all non-tonic chords are rough or unpleasant. Source: Part I.1, pp. 23–29.
-- **Sonata as a way of writing:** later descriptions emphasizing two themes and a fixed three-part plan can obscure the earlier practice. Tonal articulation, texture, direction and proportion matter; the number of tunes is not the defining engine. Do not confuse this broad critical account with Caplin's more finely specified formal functions. Source: Part I.2, pp. 30–42.
+- **Sonata as a way of writing:** later descriptions emphasizing two themes and a fixed three-part plan can obscure the earlier practice. Tonal articulation, texture, direction and proportion matter. The number of tunes is not the defining engine. *Part I.2, pp. 30–42.*
 - **Historical formation:** the style emerges from a field of heterogeneous mid-century practices and public/private genres. Rosen's contrasts with Baroque and later Romantic procedures are claims to test in specific music, not permission to treat those traditions as uniform foils.
 
 ### II. Coherence, dramatic process, structure and ornament
@@ -21,7 +21,7 @@ Harmonic, rhythmic, textural and proportional conventions make dramatic action p
 - **Periodic phrase and asymmetry:** balanced units establish expectations that can be expanded, redirected or interrupted. Symmetry is an active relationship in time, not necessarily equal counts everywhere. An exact repetition acquires a new function through its position.
 - **Rhythmic transition:** unlike mere alternation of blocks, a passage can transform one pulse or texture into another while making the change feel continuous. Follow accompaniment, melody, phrase size and accent separately; their differing rates of change can create the transition.
 - **Tonal stability and resolution:** a stable frame makes departure and return dramatically consequential. The new key must become an event, not just appear in an analyst's labels. A lyrical subordinate theme can intensify the movement through harmonic pace, bass direction or chromaticism despite sounding softer.
-- **Recapitulation:** returning material is reinterpreted through changed tonal conditions. Restoring tonal stability may require recomposition, omission or material already recovered in the development. At printed p. 74, “recapitulation” broadly includes what follows the final tonic return, including a coda; do not silently use that claim as if it employed Caplin's separate coda function.
+- **Recapitulation:** returning material is reinterpreted through changed tonal conditions. Restoring tonal stability may require recomposition, omission or material already recovered in the development. At printed p. 74, “recapitulation” broadly includes what follows the final tonic return, including a coda.
 - **Conventional material:** ordinary gestures and familiar formulas can be the basis of originality when their timing, scale or relation changes. Novel vocabulary is not a prerequisite for invention. To call a passage witty, show the expectation and the consequential turn.
 - **Structure / ornament:** what seems ornamental can acquire structural force. Conversely, removing decoration may erase the very means of expression. Performance conventions vary with genre, movement and texture; evidence that Mozart supplied ornaments for one passage does not prove unrestricted ornamentation everywhere. Source: Part II.2, pp. 99–109.
 
@@ -33,11 +33,13 @@ Harmonic, rhythmic, textural and proportional conventions make dramatic action p
 
 **Symphonic style:** orchestra, scale, introduction, texture and audience-facing gesture enlarge possibilities without simply enlarging chamber forms. Rosen's assessments of early rhythmic organization and later clarity are aesthetic comparisons. They do not establish a universal progress chart from immature to perfected music.
 
+**Color and formal function.** At the opening of Haydn’s Symphony No. 88 slow movement, solo oboe and cello an octave apart give the melody its identity from within the ensemble. In No. 89, first movement, the modulating development closely retraces the exposition’s melodic order. The tonic recapitulation fragments and regroups those themes. The full opening theme now follows the second theme and changes color through violas and bassoon. Melodic resemblance, tonic resolution and instrumental return point to different aspects of the design. *Part III.2, p. 157.*
+
 ### IV. Serious opera: Evaluate a criterion without universalizing it
 
 Local inspiration must integrate into convincing large dramatic action under this evaluative criterion. The severe assessments of opera seria, Gluck and particular Mozart operas arise from that standard. [Rosen's critical judgments] Attribute those judgments and identify their premise; neither repertoire's present viability nor an opera's worth is settled by his verdict.
 
-For a new case, distinguish musical continuity, theatrical pacing, textual convention and performance realization. An aria can achieve a local project within a larger work organized by conventions different from instrumental sonata drama. Pair this argument with Taruskin's institutions/audience history and Frith/Wilson's scrutiny of evaluative criteria.
+An aria can achieve local coherence within a larger work whose theatrical conventions differ from the demands of instrumental sonata drama.
 
 ### V. Mozart: Concerto, quintet and comic opera
 
@@ -68,13 +70,13 @@ For a new case, distinguish musical continuity, theatrical pacing, textual conve
 
 **Mozart, Piano Concerto in E♭, K. 271, opening** (Part II.1, pp. 59–60; score visually checked in supplied PDF, p. 71). The balanced first three measures and their repetition include an unexpected early reply of the soloist to the orchestra. The orchestra's broader pulse and the piano's more articulated motion create a contrast; ensuing orchestral material brings those rhythmic characters into relation.
 
-The score supports discussion of entrances, register and rhythmic pattern. The exchange is interpreted as witty and the transition as a distinctive Classical achievement. [Rosen, Part II.1] Those are further critical steps. To compare recordings, inspect actual tempo, articulation, balance and recorded space before claiming that either realizes the exchange more persuasively. The printed example alone cannot settle that comparison.
+The wit of the premature answer depends on the contrast between the orchestral opening and the piano’s intervention. Their rhythmic integration gives the exchange its larger significance in this account.
 
 ## Decision Rules & Judgment
 
 - Ask how a convention gives a specific gesture force. Identify what the work does with it before praising originality.
 - Separate tonal departure from acoustic dissonance, formal return from literal repetition, and rhetorical contrast from a fictional program.
-- Use Rosen for aesthetic understanding of syntax; use Laitz/Caplin for technical distinctions while preserving their different terminology.
+- Specify the scale of the return. A broad recapitulation can include the coda.
 - Attribute broad historical generalizations and strong negative judgments. A useful critical argument need not become the expert's unquestioned verdict.
 - Treat performance, instruments and recording as part of the encountered work. A score is neither silent irrelevance nor a self-sufficient experience.
 - Keep listener response conditional on attention, familiarity, performance and context. Style knowledge supports an interpretation, not certainty about one person.
