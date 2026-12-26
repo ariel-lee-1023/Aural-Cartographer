@@ -1,26 +1,26 @@
 {
-  "relative_links_checked": 187,
+  "relative_links_checked": 227,
   "broken_links": [],
   "archive_link_base": "Historical root snapshots resolve links relative to the original ledger root.",
   "references": 29,
   "source_works": 29,
   "reference_changes": {
-    "retained": 18,
-    "revised": 10,
-    "added": 1
+    "revised": 18,
+    "retained": 11,
+    "added": 0
   },
+  "revised_worked_examples_reviewed": 18,
   "verified_markdown_hashes": 29,
   "required_sections": true,
   "core_and_readme_routes": 29,
   "preserved_round_four_pairings": 6,
   "discovery_alias": ".agents/skills/aural-cartographer",
   "symlink_target": "../..",
-  "runtime_hash": "sha256:e6cbb0309ea8c9b7b51420a4d3d8c338f235522021bf4f72a41f54f8bd4bade7",
-  "previous_root_files_preserved": 13,
-  "previous_scenarios_preserved": 40,
+  "runtime_hash": "sha256:2df4fa58902ea36edb6b482d63849121be567dc2e2bdf3beb6d51986f7e49c5b",
+  "previous_scenarios_preserved": 48,
   "partitions": {
-    "development": 24,
-    "final": 24
+    "development": 28,
+    "final": 28
   },
   "strict_scans_clear": true,
   "behavioral_acceptance": "unrun",

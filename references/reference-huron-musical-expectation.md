@@ -1,5 +1,5 @@
 # Sweet Anticipation: Music and the Psychology of Expectation — David Huron
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 17 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 477 in the companion PDF | **Sections**: 17 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 Expectation prepares an organism for possible futures; musical experiences recruit those processes in learned and culturally situated ways. Several responses are distinct despite being collapsed into “tension” or “surprise” in everyday descriptions. The proposed mechanisms explain possible sources of feeling, not a universal standard of musical value or an infallible model of one listener.
@@ -65,6 +65,8 @@ Repeated listening can change kinds of response differently. Musical humor may d
 ### 15. Creating tension
 A delayed expected outcome can prolong preparation and intensify tension. Suspensions, anticipations, uncertain continuations, premonitions and climaxes offer different temporal configurations. Before invoking this account, identify an expected outcome and the evidence that it was expected.
 
+**Before or after the expected moment?** A goal that arrives early can interrupt the buildup of preparation. If it arrives late, preparation may already have peaked and can persist through the wait. The model predicts a particularly strong effect when the listener is confident about the goal. Compare passages with similar lengths of delay but different certainty about what should follow. *Ch. 15, “Emotional Effect of Delay,” pp. 314–315.*
+
 An increase in volume or density may contribute without proving a prediction mechanism. Keep a sonic description, a listener's report and the proposed mechanism separate. *Locator: ch. 15, “Emotional Effect of Delay.”*
 
 ### 16–17. Expecting the unexpected; aesthetic boundaries
@@ -73,7 +75,12 @@ Contracadential, contratonal and contrametric practices can systematically resis
 The conclusion returns to the distinction between psychological mechanisms and musical purposes. Cross-cultural access to a sound does not establish understanding of its ritual, social, linguistic or musical significance. Contemporary empirical status and population generality need research beyond this 2006 book. *Locator: chs. 16–17.*
 
 ## Worked Example
-In the delay account, a listener anticipates an outcome at a particular moment. Preparatory tension builds toward that moment; postponement can sustain it until the outcome arrives. The explanation changes if the listener did not expect that event, did not hear the timing the same way, or was attending elsewhere. In the book's discussion of appoggiatura and suspension, the value of the analysis is this temporal differentiation, not a universal equation between dissonance and emotion. A proposed listening test should compare first and familiar hearings while recording the expected event, reported tension and alternative explanations. The test is a project adaptation. *Locator: ch. 15, including the appoggiatura discussion near printed p. 315.*
+**A dissonance can make the next event easier to predict.** In the comparison between an appoggiatura and an inserted oddball, both dissonances narrow expectations about what follows. First ask what continuation each event suggests. Then evaluate two consequences of the actual continuation separately.
+
+- After the appoggiatura, the consonant resolution also fulfills the prediction. Both the immediate reaction to consonance and the prediction response can be positive.
+- After the oddball, a consonant outcome can miss the newly expected continuation. Relief from dissonance can coexist with a negative prediction response.
+
+The contrast tests a specific account of expectation. The word “resolution” alone would conceal the failed prediction. *Ch. 15, pp. 312–314, oddball and appoggiatura analyses.*
 
 ## Decision Rules & Judgment
 - When “surprise” explains everything, separate prediction, immediate reaction and later appraisal.

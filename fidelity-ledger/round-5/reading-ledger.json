@@ -1,0 +1,891 @@
+{
+  "sources": {
+    "adler": {
+      "lines": 24946,
+      "output_budget": 13253
+    },
+    "delmar": {
+      "lines": 12831,
+      "output_budget": 6974
+    },
+    "moore": {
+      "lines": 4949,
+      "output_budget": 8275
+    },
+    "zak": {
+      "lines": 3620,
+      "output_budget": 7269
+    }
+  },
+  "reads": [
+    {
+      "source": "adler",
+      "start": 1,
+      "end": 106,
+      "tokens": 767,
+      "reason": "Edition, structure, chapter sequence and stated aim"
+    },
+    {
+      "source": "adler",
+      "start": 112,
+      "end": 435,
+      "tokens": 2375,
+      "reason": "Edition, structure, chapter sequence and stated aim"
+    },
+    {
+      "source": "adler",
+      "start": 15405,
+      "end": 15443,
+      "tokens": 1312,
+      "reason": "Large form, octave tutti, plane assignments, chord weight and distributed gestures"
+    },
+    {
+      "source": "adler",
+      "start": 15647,
+      "end": 15663,
+      "tokens": 653,
+      "reason": "Large form, octave tutti, plane assignments, chord weight and distributed gestures"
+    },
+    {
+      "source": "adler",
+      "start": 15715,
+      "end": 15719,
+      "tokens": 170,
+      "reason": "Large form, octave tutti, plane assignments, chord weight and distributed gestures"
+    },
+    {
+      "source": "adler",
+      "start": 15745,
+      "end": 15799,
+      "tokens": 989,
+      "reason": "Large form, octave tutti, plane assignments, chord weight and distributed gestures"
+    },
+    {
+      "source": "adler",
+      "start": 16653,
+      "end": 16813,
+      "tokens": 1745,
+      "reason": "Large form, octave tutti, plane assignments, chord weight and distributed gestures"
+    },
+    {
+      "source": "adler",
+      "start": 15927,
+      "end": 15985,
+      "tokens": 712,
+      "reason": "Doubling, differentiation in counterpoint, shifting primary voices"
+    },
+    {
+      "source": "adler",
+      "start": 16293,
+      "end": 16303,
+      "tokens": 507,
+      "reason": "Doubling, differentiation in counterpoint, shifting primary voices"
+    },
+    {
+      "source": "adler",
+      "start": 16579,
+      "end": 16589,
+      "tokens": 766,
+      "reason": "Doubling, differentiation in counterpoint, shifting primary voices"
+    },
+    {
+      "source": "adler",
+      "start": 3755,
+      "end": 3801,
+      "tokens": 556,
+      "reason": "String independence, layer definitions and overlap with contrapuntal and homophonic writing"
+    },
+    {
+      "source": "adler",
+      "start": 3903,
+      "end": 3943,
+      "tokens": 318,
+      "reason": "String independence, layer definitions and overlap with contrapuntal and homophonic writing"
+    },
+    {
+      "source": "adler",
+      "start": 4265,
+      "end": 4303,
+      "tokens": 411,
+      "reason": "String independence, layer definitions and overlap with contrapuntal and homophonic writing"
+    },
+    {
+      "source": "adler",
+      "start": 4505,
+      "end": 4581,
+      "tokens": 583,
+      "reason": "String independence, layer definitions and overlap with contrapuntal and homophonic writing"
+    },
+    {
+      "source": "adler",
+      "start": 4779,
+      "end": 4795,
+      "tokens": 214,
+      "reason": "String independence, layer definitions and overlap with contrapuntal and homophonic writing"
+    },
+    {
+      "source": "adler",
+      "start": 7015,
+      "end": 7083,
+      "tokens": 719,
+      "reason": "Wind distribution, voicing methods, blend and exceptions to doubling"
+    },
+    {
+      "source": "adler",
+      "start": 7515,
+      "end": 7641,
+      "tokens": 1083,
+      "reason": "Wind distribution, voicing methods, blend and exceptions to doubling"
+    },
+    {
+      "source": "adler",
+      "start": 7847,
+      "end": 7865,
+      "tokens": 176,
+      "reason": "Wind distribution, voicing methods, blend and exceptions to doubling"
+    },
+    {
+      "source": "adler",
+      "start": 8039,
+      "end": 8069,
+      "tokens": 336,
+      "reason": "Wind distribution, voicing methods, blend and exceptions to doubling"
+    },
+    {
+      "source": "adler",
+      "start": 8173,
+      "end": 8217,
+      "tokens": 440,
+      "reason": "Wind distribution, voicing methods, blend and exceptions to doubling"
+    },
+    {
+      "source": "adler",
+      "start": 16919,
+      "end": 16989,
+      "tokens": 551,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 16997,
+      "end": 17009,
+      "tokens": 124,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 17057,
+      "end": 17075,
+      "tokens": 37,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 17333,
+      "end": 17367,
+      "tokens": 61,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 17399,
+      "end": 17415,
+      "tokens": 131,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 17467,
+      "end": 17481,
+      "tokens": 84,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 17587,
+      "end": 17607,
+      "tokens": 92,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 17679,
+      "end": 17699,
+      "tokens": 532,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 18211,
+      "end": 18227,
+      "tokens": 134,
+      "reason": "Solo and ensemble roles, balance, text and choral independence"
+    },
+    {
+      "source": "adler",
+      "start": 18447,
+      "end": 18541,
+      "tokens": 917,
+      "reason": "Transcription, part evidence, wind medium and irreducible differences"
+    },
+    {
+      "source": "adler",
+      "start": 20123,
+      "end": 20151,
+      "tokens": 509,
+      "reason": "Transcription, part evidence, wind medium and irreducible differences"
+    },
+    {
+      "source": "adler",
+      "start": 20639,
+      "end": 20651,
+      "tokens": 132,
+      "reason": "Transcription, part evidence, wind medium and irreducible differences"
+    },
+    {
+      "source": "adler",
+      "start": 20693,
+      "end": 20701,
+      "tokens": 226,
+      "reason": "Transcription, part evidence, wind medium and irreducible differences"
+    },
+    {
+      "source": "adler",
+      "start": 20763,
+      "end": 20793,
+      "tokens": 402,
+      "reason": "Transcription, part evidence, wind medium and irreducible differences"
+    },
+    {
+      "source": "adler",
+      "start": 20903,
+      "end": 20945,
+      "tokens": 583,
+      "reason": "Transcription, part evidence, wind medium and irreducible differences"
+    },
+    {
+      "source": "adler",
+      "start": 21129,
+      "end": 21145,
+      "tokens": 417,
+      "reason": "Transcription, part evidence, wind medium and irreducible differences"
+    },
+    {
+      "source": "adler",
+      "start": 531,
+      "end": 531,
+      "tokens": 141,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 831,
+      "end": 831,
+      "tokens": 173,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 1031,
+      "end": 1031,
+      "tokens": 49,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 1071,
+      "end": 1075,
+      "tokens": 112,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 1097,
+      "end": 1101,
+      "tokens": 137,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 2161,
+      "end": 2161,
+      "tokens": 189,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 2767,
+      "end": 2767,
+      "tokens": 59,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 3041,
+      "end": 3041,
+      "tokens": 121,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 3223,
+      "end": 3223,
+      "tokens": 154,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 3417,
+      "end": 3417,
+      "tokens": 78,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 5229,
+      "end": 5231,
+      "tokens": 170,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 5257,
+      "end": 5257,
+      "tokens": 39,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 5589,
+      "end": 5589,
+      "tokens": 250,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 6029,
+      "end": 6029,
+      "tokens": 105,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 6333,
+      "end": 6333,
+      "tokens": 189,
+      "reason": "Instrument and register limits, cues to actual pitch, divisi, phrasing, resonances"
+    },
+    {
+      "source": "adler",
+      "start": 8669,
+      "end": 8669,
+      "tokens": 122,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 8927,
+      "end": 8927,
+      "tokens": 65,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 9021,
+      "end": 9021,
+      "tokens": 99,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 9465,
+      "end": 9465,
+      "tokens": 137,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 10363,
+      "end": 10363,
+      "tokens": 56,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 10715,
+      "end": 10719,
+      "tokens": 146,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 11933,
+      "end": 11933,
+      "tokens": 166,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 12029,
+      "end": 12029,
+      "tokens": 89,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 12061,
+      "end": 12061,
+      "tokens": 135,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 12355,
+      "end": 12363,
+      "tokens": 228,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 12447,
+      "end": 12447,
+      "tokens": 109,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 13605,
+      "end": 13605,
+      "tokens": 164,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 13679,
+      "end": 13679,
+      "tokens": 59,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 14321,
+      "end": 14335,
+      "tokens": 191,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 14749,
+      "end": 14751,
+      "tokens": 227,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 15035,
+      "end": 15035,
+      "tokens": 103,
+      "reason": "Dynamic exceptions and endurance, brass deployment, percussion and keyboard functions"
+    },
+    {
+      "source": "adler",
+      "start": 14317,
+      "end": 14319,
+      "tokens": 56,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 11935,
+      "end": 11935,
+      "tokens": 17,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 20921,
+      "end": 20921,
+      "tokens": 68,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 20937,
+      "end": 20937,
+      "tokens": 96,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 18541,
+      "end": 18541,
+      "tokens": 110,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 17339,
+      "end": 17339,
+      "tokens": 103,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 15963,
+      "end": 15965,
+      "tokens": 48,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 15753,
+      "end": 15761,
+      "tokens": 83,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 16709,
+      "end": 16709,
+      "tokens": 18,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 16725,
+      "end": 16733,
+      "tokens": 76,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 16771,
+      "end": 16785,
+      "tokens": 63,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 4283,
+      "end": 4283,
+      "tokens": 21,
+      "reason": "verification",
+      "question": "What limits the summarized rule or distinguishes these examples?",
+      "resolution": "Retain the stated conditions for chord weighting, handoffs, keyboard transfer, percussion and forces."
+    },
+    {
+      "source": "adler",
+      "start": 16823,
+      "end": 16835,
+      "tokens": 303,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 16843,
+      "end": 16849,
+      "tokens": 109,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 16889,
+      "end": 16889,
+      "tokens": 117,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 18563,
+      "end": 18565,
+      "tokens": 132,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 18621,
+      "end": 18633,
+      "tokens": 597,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 18653,
+      "end": 18653,
+      "tokens": 173,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 20601,
+      "end": 20611,
+      "tokens": 462,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 20839,
+      "end": 20839,
+      "tokens": 52,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 20849,
+      "end": 20849,
+      "tokens": 109,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 20859,
+      "end": 20859,
+      "tokens": 128,
+      "reason": "Limits of Klangfarben usage, transcribing duration and emphasis, edition and digital notation exceptions"
+    },
+    {
+      "source": "adler",
+      "start": 1113,
+      "end": 1113,
+      "tokens": 144,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 2773,
+      "end": 2773,
+      "tokens": 5,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 7041,
+      "end": 7041,
+      "tokens": 24,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 7573,
+      "end": 7573,
+      "tokens": 40,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 10645,
+      "end": 10649,
+      "tokens": 222,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 15717,
+      "end": 15717,
+      "tokens": 114,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 15947,
+      "end": 15961,
+      "tokens": 140,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 15985,
+      "end": 15985,
+      "tokens": 64,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 16735,
+      "end": 16739,
+      "tokens": 33,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 16961,
+      "end": 16961,
+      "tokens": 2,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 17073,
+      "end": 17073,
+      "tokens": 72,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 17811,
+      "end": 17811,
+      "tokens": 146,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 18289,
+      "end": 18289,
+      "tokens": 76,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 20127,
+      "end": 20135,
+      "tokens": 77,
+      "reason": "verification",
+      "question": "Which subsidiary parts, resonances or forces qualify an apparent foreground?",
+      "resolution": "Keep distinctions between reinforcement, harmonic support, countergesture, doubling and redistribution. Retain explicit limits on choral, low-brass and solo balance."
+    },
+    {
+      "source": "adler",
+      "start": 1103,
+      "end": 1103,
+      "tokens": 51,
+      "reason": "Exceptions in parts, wind assignments and coloring a pitch"
+    },
+    {
+      "source": "adler",
+      "start": 5547,
+      "end": 5557,
+      "tokens": 226,
+      "reason": "Exceptions in parts, wind assignments and coloring a pitch"
+    },
+    {
+      "source": "adler",
+      "start": 5575,
+      "end": 5577,
+      "tokens": 114,
+      "reason": "Exceptions in parts, wind assignments and coloring a pitch"
+    },
+    {
+      "source": "adler",
+      "start": 7033,
+      "end": 7043,
+      "tokens": 96,
+      "reason": "Exceptions in parts, wind assignments and coloring a pitch",
+      "question": "Which wind roles are explicitly enumerated?",
+      "resolution": "Solo material, harmonic support, color contrast or exchange, and doubling."
+    },
+    {
+      "source": "adler",
+      "start": 16787,
+      "end": 16793,
+      "tokens": 13,
+      "reason": "Exceptions in parts, wind assignments and coloring a pitch",
+      "question": "Does the figure supply clean prose about recoloring one note?",
+      "resolution": "Only labels. Use the prose at line 16843 and omit uncertain notes."
+    },
+    {
+      "source": "adler",
+      "start": 16841,
+      "end": 16841,
+      "tokens": 199,
+      "reason": "Exceptions in parts, wind assignments and coloring a pitch"
+    },
+    {
+      "source": "delmar",
+      "start": 1881,
+      "end": 1881,
+      "tokens": 220,
+      "reason": "Check phrasing, reveals, thickness and stereo directions against the source"
+    },
+    {
+      "source": "delmar",
+      "start": 1913,
+      "end": 1925,
+      "tokens": 532,
+      "reason": "Check phrasing, reveals, thickness and stereo directions against the source"
+    },
+    {
+      "source": "delmar",
+      "start": 4771,
+      "end": 4783,
+      "tokens": 346,
+      "reason": "Check phrasing, reveals, thickness and stereo directions against the source"
+    },
+    {
+      "source": "moore",
+      "start": 636,
+      "end": 642,
+      "tokens": 1749,
+      "reason": "Check phrasing, reveals, thickness and stereo directions against the source"
+    },
+    {
+      "source": "zak",
+      "start": 657,
+      "end": 663,
+      "tokens": 1184,
+      "reason": "Check phrasing, reveals, thickness and stereo directions against the source"
+    },
+    {
+      "source": "zak",
+      "start": 769,
+      "end": 775,
+      "tokens": 1313,
+      "reason": "Check phrasing, reveals, thickness and stereo directions against the source"
+    },
+    {
+      "source": "zak",
+      "start": 1256,
+      "end": 1262,
+      "tokens": 1343,
+      "reason": "Check phrasing, reveals, thickness and stereo directions against the source"
+    }
+  ],
+  "measurement_note": "Round five. Line numbers in pre-repair Markdown, identified by the working_markdown.before_sha256 fields in the manifest. Estimated cost of the bounded prose selections emitted for inspection. This is an upper bound where display was truncated. Spans include filtered material and page furniture. Structural probes, repaired-text checks, independent spot checks and PDF inspections are separate. See coverage-audit.md."
+}

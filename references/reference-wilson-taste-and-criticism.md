@@ -1,10 +1,10 @@
 # Let’s Talk About Love: Why Other People Have Such Bad Taste — Carl Wilson, with contributors
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 27 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 312 in the companion PDF | **Sections**: 27 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 A critic's aversion can disclose the critic's social commitments as well as properties of the music. Investigating a disliked object and its admirers can reveal what sustains their pleasure and the critic's resistance. Understanding another pleasure need not produce conversion, erase discrimination or make all works equally successful.
 
-The supplied expanded edition contains the original twelve-chapter essay, an introduction and thirteen responses in Part Two, and Wilson's afterword. This reference concentrates on the original argument and two dissenting responses. Other contributors are not silently attributed to Wilson; the edition's broader response collection is not fully distilled here.
+The expanded edition includes Wilson’s original twelve chapters, thirteen responses and his later afterword. Four responses below address different weaknesses in an account of how judgment forms.
 
 ## Frameworks & Structure
 ### 1–2. Hate, pop and its critics: make aversion answerable
@@ -42,17 +42,23 @@ Evaluation of the record remains necessary; research is not complete when it mer
 ### 12. Love without compulsory conversion
 At the end of the immersion, Wilson does not claim to have become an ordinary Dion fan or to like her as he likes his own familiar music. What changes includes his understanding of the work involved in not being a fan. That is a substantive outcome.
 
-Do not turn openness into an obligation to enjoy. A revised judgment may become more precise, less contemptuous and still negative. Aural-Cartographer should support that outcome rather than optimizing every inquiry toward approval. *Locator: Part One, ch. 12.*
+A revised judgment can be more precise and less contemptuous while remaining negative. Wilson finds some of the music enjoyable and becomes more conscious of the particular way he likes what he calls his own music. *Part One, ch. 12.*
 
-### Part Two: preserve the dissenting voices
+### Part Two. Who gets to set the terms of judgment?
 **Marco Roth and the editors of n+1, “Too Much Sociology”:** challenges the ease with which talk about art becomes talk about class, status and careers. This response offers a counterbalance to the main essay while remaining in disagreement with it. Retain the objection: social explanation can become another way of not examining a work's aesthetic claims.
 
 **Jonathan Sterne, “Giving Up on Giving Up on Good Taste”:** questions the self-congratulation that can accompany compulsory pluralism. An invitation to include other tastes can itself perform privilege or authority. Openness needs attention to its social position, not a certificate of innocence.
 
-These are separate contributions. They qualify a simplistic reading of the book as “all criticism is snobbery.” Other response essays and Wilson's later afterword are recorded as outside this reference's detailed coverage. *Locator: Part Two, the named essays.*
+**Ann Powers, “If the Girls Were All Transported.”** A critic can date the beginnings of her taste to the scenes in which she rebelled against home. Powers revises that story when a song unexpectedly reveals a part of her mother’s musical life. Daily selections and judgments at home helped teach the daughter how to discriminate long before anyone called those choices criticism.
+
+**Jason King, “Compared to What?”** Opening a canon to previously excluded artists need not end the discussion of mastery. Ask what a particular performance demands, whom it makes sense to compare and what distinguishes the achievements. A canon kept open to revision can make such differences discussable while leaving the authority of any single judge in question. *Especially pp. 202–203.*
+
+### Part Three. What recommendations leave out
+
+A recommendation can surprise a listener with an unfamiliar pleasure and still leave an aversion untouched. A revealing question concerns the music that listener no longer has to encounter. Which kinds of music disappear from view before the listener can ask what makes them uncomfortable? A competing possibility in the 2014 afterword is the rapid change of perspectives made available by online video and remix. The freedom to move among those identities also depends on access and familiarity. *Wilson, “Let’s Talk Later.”*
 
 ## Worked Example
-Wilson begins with strong resistance to Dion and investigates cultural context, vocal and sentimental conventions, fans' experiences and his own reactions. He returns to the recording with a more differentiated account, without claiming a total conversion. The reproducible lesson is a sequence of self-examination and renewed criticism: name the aversion, find its musical and social components, encounter alternative pleasures, then restate the judgment with its surviving reasons. This is a project reconstruction of the book's inquiry, not a formal protocol named by Wilson. *Locator: Part One, especially chs. 7–12.*
+Wilson’s embarrassment about the neighbors hearing the record survives even as he begins to take pleasure in parts of it. The embarrassment concerns what this public sign might say about him. His return to reviewing still calls for a judgment about the music. He can now describe some of the effort it takes to remain outside Dion’s audience. *Part One, chs. 10–12.*
 
 ## Decision Rules & Judgment
 - When rejecting a work as cheesy, manufactured or uncool, identify an audible failure and examine the social term separately.
@@ -61,7 +67,7 @@ Wilson begins with strong resistance to Dion and investigates cultural context, 
 - When empathy improves understanding, do not pretend it necessarily changes enjoyment.
 - When sociology explains everything, return to the recording and the reasons being offered.
 - When recommending outside taste, present an invitation with a question, not a moral lesson or cultural test.
-- When negative evidence survives fair reconsideration, keep it in the listener model.
+- Ask which dislikes a steady supply of agreeable discoveries leaves unexamined.
 
 ## Key Takeaways
 1. Contempt can conceal a poorly examined criterion.

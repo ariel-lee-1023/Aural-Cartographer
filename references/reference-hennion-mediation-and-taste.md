@@ -1,5 +1,5 @@
 # The Passion for Music: A Sociology of Mediation — Antoine Hennion
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 9 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 352 in the companion PDF | **Sections**: 9 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 Music becomes present through mediators: bodies, instruments, notation, recordings, teachers, institutions, other listeners and practical arrangements. Taste is something people do, test and cultivate with responsive objects. Neither an autonomous work simply causing pleasure nor a work merely reflecting an already determined social identity adequately explains taste.
@@ -27,6 +27,8 @@ The revival of Baroque performance involves surviving objects, treatises, embodi
 
 An appeal to origins can itself create new musical possibilities. Evaluate a revival by identifying the historical evidence and the present work of reconstruction. Do not choose between “faithful copy” and “modern fake” before examining the mediations. This gives a genealogy of attachment, not an automatic endorsement of any authenticity claim. *Locator: ch. 6, especially “Were the ‘Ancients’ More Innovative than the ‘Moderns’?”*
 
+**An edition can decide the question in advance.** In the dispute over unequal notes, the conventions that let players turn equal written values into uneven rhythms may have fallen out of use. An edition that regularizes ornaments and rhythms can make an even performance seem the obvious consequence of fidelity. Compare the older notation, the editor’s interventions and the playing convention separately. *Ch. 6, discussion of the Ancients and the Moderns, notes 40–43 and surrounding text.*
+
 ### 7. “What Can You Hear?”: becoming able to listen
 The solfège lesson shows musical attention being achieved. Children, teacher, piano, bodily orientation, memory, notation and relations among classmates change together. The classroom does not begin with music fully present and pupils merely failing to receive it.
 
@@ -42,6 +44,10 @@ Treat the listener as an active starting point of musical experience, not the fi
 
 **Discomorphosis** names the transformation of music and its listeners around recorded repertories and record-oriented listening. Historical music becomes available as a collection of objects; this access can also obscure the practices that produced it. Intimate listening may feel uniquely personal while depending on widely shared formats and equipment.
 
+**A well-loved record can stay on the shelf.** A collector’s choice for this evening can run counter to the hierarchy the collector would defend. Follow individual records through discovery, learning, fatigue, return or stable familiarity. These are possible histories. A low play count fits several of them. *Ch. 9, “A Discomorphosis of Music,” p. 271.*
+
+**Recognition without names.** On regular Paris–Lyon train journeys, a listener begins with familiar recordings and borrows unfamiliar ones. The passing landscape becomes part of the listening. When the commute ends, occasional train trips fail to restore the practice. He knows music by heart while struggling to identify its composer or genre. Naming, recognizing and being able to recreate the occasion can develop independently. *Ch. 9, “The Creative Capacities of the Music Lover,” ABK interview.*
+
 **Taste as a reflexive performance** means that attachments and the capacities to experience them emerge through practical trials. Objects remain responsive: a passage, interpretation or sound can resist an expectation and change a listener. Social construction does not mean musical irrelevance.
 
 The concert, too, is a trial in **making something happen**. Attention, reluctance, neighboring listeners, expectation and performance develop rather than arriving as a guaranteed effect. A disappointing encounter is evidence about an event, not necessarily a final verdict on a work or a person. *Locator: ch. 9, “A ‘Discomorphosis’ of Music,” “Making Something Happen,” “Taste as a Reflexive Performance.”*
@@ -50,7 +56,7 @@ The concert, too, is a trial in **making something happen**. Attention, reluctan
 The opposition between a pure musical object and external mediation prevents an account of how music comes to matter. Examine the made arrangements through which an experience becomes possible. Artifice can be productive without being beyond criticism. The relevant question is what a mediation accomplishes, for whom, under which conditions. *Locator: Conclusion, “The Representation of Music.”*
 
 ## Worked Example
-In the solfège lesson, an initially indifferent group becomes a class able to distinguish and reproduce musical relations. The teacher's movements, piano, stave, memory tasks and students' responses progressively reorganize attention. The effects of the teacher and tune become possible through this series of mediations; charisma or musical appeal alone does not explain them. For listener research, the analogous question is which concrete change in the listening arrangement enabled something previously unnoticed to matter. This analogy is a project application, not a tested training protocol. *Locator: ch. 7.*
+In the solfège lesson, initially indifferent children become a class able to recognize pitches, remember a sequence and place notes on a stave. Each task depends on the attention and bodily skills secured in earlier tasks. The teacher, the piano, the children’s relations with each other and the paper all participate. The tune can hold the children’s attention by the end, once they have acquired the means of following it. *Ch. 7, “A Structural Change: From a Crowd to a Class.”*
 
 ## Decision Rules & Judgment
 - When someone says “I just like it,” investigate how that liking becomes available without treating the report as ignorance.

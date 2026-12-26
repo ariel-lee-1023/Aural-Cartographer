@@ -1,5 +1,5 @@
 # Categorizing Sound: Genre and Twentieth-Century Popular Music — David Brackett
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 9 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 385 in the companion PDF | **Sections**: 9 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 Genres are historical relations among sounds, names, institutions and social identifications. A category can organize listening and commerce without containing a uniform sound or a uniform population. Trace how distinctions are made, repeated and changed; do not let later labels silently explain earlier music.
@@ -49,11 +49,15 @@ When archival data has a gap, investigate the publication's category decision an
 
 The *Urban Cowboy* discussion makes class, gender and country substyles visible together. The Michael Jackson discussion belongs to a changing racial and mainstream category system. Do not use commercial breadth as proof that social boundaries have disappeared. Nor does a cross-chart hit imply that every listener heard it under the same genre. *Locator: ch. 8.*
 
+**How distinctive was the alleged crossover device?** In the early 1980s comparison, funk rhythms and synthesizers already circulated widely in the mainstream. A conspicuous guitar part could signal a different relation to that market in a recording by a Black artist. Compare what the target format already played, who had crossed over before and which performers with similar material obtained access. The asymmetry in access complicates any prediction based on instrumentation alone. *Ch. 8, pp. 311–313, fig. 14 and discussion.*
+
 ### 9. Notes Toward a Conclusion
 Media formats, visual representations and new ways of tracking popularity change the evidence through which categories are known. The methodological lesson survives particular technologies: study classification as an ongoing practice. Contemporary streaming categories need present evidence; this history does not specify their current operation. *Locator: ch. 9.*
 
 ## Worked Example
-If an archive shows no Billboard R&B chart during the 1963–65 gap, a naive database might infer no R&B hits or a fully integrated market. Comparison with other publications, radio and public discourse places the chart in its institutional setting. The corrected conclusion is about a classification decision requiring historical explanation, not the extinction of an audience. For the record librarian, preserve the gap and its institutional cause; do not fill it with invented ranks or reinterpret it as musical absence. *Locator: ch. 7, “The Disappearance” and “The Reappearance.”*
+**A break in the R&B chart.** Trace the interval from the November 23, 1963 issue of *Billboard* to the chart’s reappearance on January 30, 1965. A broadly sampled retail survey could miss concentrated sales in a few specialty stores. Radio programmers and manufacturers might therefore report activity that the printed rankings poorly represented.
+
+The returning chart explicitly acknowledged help from disc jockeys, program directors and retailers. Check what population and channels each series captured before comparing ranks across the break. Why the magazine suspended the chart instead of revising it at once remains uncertain. The interruption alone establishes neither a fully integrated market nor the disappearance of an audience. *Ch. 7, pp. 237, 249–251, 254–255.*
 
 ## Decision Rules & Judgment
 - When classifying a recording, record label, date, classifier and level of category.

@@ -1,5 +1,5 @@
 # Music in Everyday Life — Tia DeNora
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 6 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 204 in the companion PDF | **Sections**: 6 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 Investigate what people do with music and what music helps them do in actual situations. Music can organize feeling, bodily action, memory, identity and social interaction, but its powers do not reside in sound alone. An account needs the practical connection between musical material, a situated person and an unfolding activity.
@@ -26,6 +26,10 @@ Music can work as an **aide-memoire**: its temporal unfolding helps reactivate a
 
 The interview study discussed here involved fifty-two British and American women and was exploratory. It supplies situated mechanisms and examples, not a universal demographic map of musical behavior. *Locator: ch. 3, “Knowing what you need,” “Aesthetic reflexivity,” “Musical memories and the choreography of feeling.”*
 
+**Familiar enough to recede.** A recording can be peripheral to a listener’s strongest attachments and familiar from repeated use at work. It may mask unpredictable distractions without inviting memories or singing along. Comprehensible words, novelty or a much-loved passage can draw attention back to the music. Some trained musicians in these interviews found background listening itself difficult. Check the listener’s associations and habits before crediting a genre with a power to improve concentration. *Ch. 3, “Music and mental concentration,” pp. 59–61.*
+
+**How much music does the work?** A listener may draw on fragments and associations from several pieces. Ask whether a particular moment is enough to produce the reported shift, or whether the sequence and duration are part of what the listener uses. *Ch. 3, “Relevant units of affect,” pp. 61–62.*
+
 ### 4. Music and the body
 **Musical entrainment** describes bodily processes and movements becoming aligned and organized in relation to music. It includes overt coordination and subtler bodily orientation. A tempo match alone cannot explain a successful bodily practice; phrasing, emphasis, learned choreography and setting also matter.
 
@@ -45,10 +49,10 @@ Investigate selection, volume, spatial reach, opportunities to leave or change t
 ### 6. Music's social powers: specify the catalyst
 A claim about music's power needs an account of how music and action become connected. **Latching** names an entry point into this local process. [Chapter 6] The body, the material and the social setting cannot be treated as independent variables simply added after a universal sonic effect.
 
-Aural-Cartographer's adaptation is a modest episode record: situation → musical material → engagement → experienced consequence → rival explanations. This is an operational research aid, not DeNora's named experimental design or proof of causality. *Locator: ch. 6, “Musical power and its mechanisms.”*
+A useful observation begins before the music takes effect. Identify what the person was doing, which feature became relevant, how the person engaged with it and what happened next. *Ch. 6, “Musical power and its mechanisms.”*
 
 ## Worked Example
-Lucy describes Schubert's Impromptus helping her become less stressed. Quietness, songlike phrasing, musical ambiguity and a gentle manner of performance contribute within Lucy's perception and circumstances. These features are contributors to a particular realignment, not an independently sufficient calming stimulus. To apply the case, record whether a similar effect survives a different context or version; do not prescribe Schubert as universally relaxing. The musical description here belongs to DeNora's account, not a new listening analysis. *Locator: ch. 2, printed pp. 41–44.*
+Lucy describes becoming less stressed while listening to Schubert’s Impromptus. Quiet playing and songlike phrasing matter to her. So does the memory of hearing her father play these pieces as she fell asleep. On the morning in question she has a quiet room, time to listen and a rocking chair between the speakers. These details help explain how the music restores a familiar sense of herself. A different opportunity to hear the same performance need not bring these conditions together. *Ch. 2, pp. 41–44.*
 
 ## Decision Rules & Judgment
 - When a reaction changes, first ask what changed in the activity, setting or listening aim.

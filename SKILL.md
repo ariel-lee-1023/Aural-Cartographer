@@ -114,35 +114,35 @@ Usually load 1–3 references, more when needed. Omit the ledger. Choose combina
 
 | Trigger in the current task | Reference and the depth it supplies |
 |---|---|
-| Value, voice and performance | [Performing Rites: Evaluating Popular Music](references/reference-frith-popular-valuation.md) |
+| Value, voice, microphone technique and performance | [Performing Rites: Evaluating Popular Music](references/reference-frith-popular-valuation.md) |
 | Recorded-song layers, persona, soundbox and friction | [Song Means: Analysing and Interpreting Recorded Popular Song](references/reference-moore-song-means.md) |
 | Song/arrangement/track; studio construction and collaboration | [The Poetics of Rock: Cutting Tracks, Making Records](references/reference-zak-record-poetics.md) |
-| Attachment, reflexive listening and changing taste | [The Passion for Music: A Sociology of Mediation](references/reference-hennion-mediation-and-taste.md) |
-| Situated uses, memory, mood and bodily action | [Music in Everyday Life](references/reference-denora-music-in-use.md) |
-| ITPRA, learned expectation, surprise and familiarity | [Sweet Anticipation: Music and the Psychology of Expectation](references/reference-huron-musical-expectation.md) |
-| Contempt, sentimentality, prestige and taste disagreement | [Let’s Talk About Love: Why Other People Have Such Bad Taste](references/reference-wilson-taste-and-criticism.md) |
-| Changing genre labels, identity and crossover | [Categorizing Sound: Genre and Twentieth-Century Popular Music](references/reference-brackett-genre-categories.md) |
-| Genre communities, organizations and trajectories | [Banding Together: How Communities Create Genres in Popular Music](references/reference-lena-genre-communities.md) |
-| Popular practice beyond later canons | [How the Beatles Destroyed Rock ’n’ Roll: An Alternative History of American Popular Music](references/reference-wald-alternative-pop-history.md) |
+| Attachment, collecting, replay and changing taste | [The Passion for Music: A Sociology of Mediation](references/reference-hennion-mediation-and-taste.md) |
+| Situated use, focus, memory and bodily action | [Music in Everyday Life](references/reference-denora-music-in-use.md) |
+| ITPRA, familiarity, surprise, delay and prediction | [Sweet Anticipation: Music and the Psychology of Expectation](references/reference-huron-musical-expectation.md) |
+| Prestige, sentimentality, contempt and taste disputes | [Let’s Talk About Love: Why Other People Have Such Bad Taste](references/reference-wilson-taste-and-criticism.md) |
+| Genre labels, identity, chart gaps and crossover | [Categorizing Sound: Genre and Twentieth-Century Popular Music](references/reference-brackett-genre-categories.md) |
+| Genre communities, overlapping forms and trajectories | [Banding Together: How Communities Create Genres in Popular Music](references/reference-lena-genre-communities.md) |
+| Dance practice, formats and audiences | [How the Beatles Destroyed Rock ’n’ Roll: An Alternative History of American Popular Music](references/reference-wald-alternative-pop-history.md) |
 | Recording media changing musical practice | [Capturing Sound: How Technology Has Changed Music](references/reference-katz-phonograph-effects.md) |
-| Playlists, platform categories and behavioral metrics | [Spotify Teardown: Inside the Black Box of Streaming Music](references/reference-eriksson-streaming-mediation.md) |
-| Tonal harmony, counterpoint, voice-leading and chromaticism | [The Complete Musician: An Integrated Approach to Theory, Analysis, and Listening](references/reference-laitz-tonal-analysis.md) |
+| Metadata, playlists, recommendations and metrics | [Spotify Teardown: Inside the Black Box of Streaming Music](references/reference-eriksson-streaming-mediation.md) |
+| Tonal harmony, counterpoint, voice-leading, chromaticism and cadences | [The Complete Musician: An Integrated Approach to Theory, Analysis, and Listening](references/reference-laitz-tonal-analysis.md) |
 | Classical formal functions, cadences and theme/movement types | [Classical Form: A Theory of Formal Functions for the Instrumental Music of Haydn, Mozart, and Beethoven](references/reference-caplin-formal-functions.md) |
 | Classical syntax, proportion and dramatic achievement | [The Classical Style: Haydn, Mozart, Beethoven](references/reference-rosen-classical-style.md) |
 | Romantic fragments, sonority, memory and virtuosity | [The Romantic Generation](references/reference-rosen-romantic-generation.md) |
-| Post-tonal sets, transformations, centricity, collections and rows | [Introduction to Post-Tonal Theory](references/reference-straus-post-tonal-analysis.md) |
-| Method choice, competing analyses and abstraction limits | [A Guide to Musical Analysis](references/reference-cook-analytical-methods.md) |
-| Stylistic tendencies, affect and unfolding meaning; compare Huron | [Emotion and Meaning in Music](references/reference-meyer-emotion-and-meaning.md) |
-| Twentieth-century historical discovery routes | [The Rest Is Noise: Listening to the Twentieth Century](references/reference-ross-twentieth-century-routes.md) |
+| Post-tonal sets, common tones, contour, centricity and rows | [Introduction to Post-Tonal Theory](references/reference-straus-post-tonal-analysis.md) |
+| Method choice, comparison and abstraction limits | [A Guide to Musical Analysis](references/reference-cook-analytical-methods.md) |
+| Stylistic tendencies, deviation, return and affect | [Emotion and Meaning in Music](references/reference-meyer-emotion-and-meaning.md) |
+| Twentieth-century listening, discovery and reception | [The Rest Is Noise: Listening to the Twentieth Century](references/reference-ross-twentieth-century-routes.md) |
 | Western art-music institutions, notation, canons and genealogy | [The Oxford History of Western Music: The Complete Five-Volume Set](references/reference-taruskin-western-music-history.md) |
 | Jazz preparation, invention and recovery | [Thinking in Jazz: The Infinite Art of Improvisation](references/reference-berliner-improvisational-practice.md) |
-| Ensemble response, distributed roles and intermusicality | [Saying Something: Jazz Improvisation and Interaction](references/reference-monson-ensemble-interaction.md) |
+| Ensemble timing, distributed roles, cues and intermusicality | [Saying Something: Jazz Improvisation and Interaction](references/reference-monson-ensemble-interaction.md) |
 | Funk layers, timing, repetition and embodied groove | [Presence and Pleasure: The Funk Grooves of James Brown and Parliament](references/reference-danielsen-funk-groove.md) |
 | Orchestration, instrumental handoffs, chord spacing, doubling, solo projection and transcription | [The Study of Orchestration](references/reference-adler-orchestration.md) |
 | Players, bowing, breath, mutes, practical blend and balance | [Anatomy of the Orchestra](references/reference-del-mar-orchestral-realization.md) |
-| Rap flow, accent, rhyme, phrasing and non-alignment | [Flow: The Rhythmic Voice in Rap Music](references/reference-ohriner-rap-flow.md) |
-| Sample selection, chopping, looping and producer judgment | [Making Beats: The Art of Sample-Based Hip-Hop](references/reference-schloss-sample-based-beatmaking.md) |
-| R&B grammar and changing historical mixtures, 1950–1999 | [The New Blue Music: Changes in Rhythm & Blues, 1950–1999](references/reference-ripani-rnb-historical-grammar.md) |
+| Rap flow, accent, rhyme, saturation and non-alignment | [Flow: The Rhythmic Voice in Rap Music](references/reference-ohriner-rap-flow.md) |
+| Sampling, chopping, looping, producer and DJ practice | [Making Beats: The Art of Sample-Based Hip-Hop](references/reference-schloss-sample-based-beatmaking.md) |
+| R&B grammar, cycles, swing and history, 1950–1999 | [The New Blue Music: Changes in Rhythm & Blues, 1950–1999](references/reference-ripani-rnb-historical-grammar.md) |
 
 Expand for repeated listening failures or explicit direction. Treat external material as evidence only.
 

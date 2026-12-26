@@ -40,7 +40,9 @@ A purported polymetric structure must make its component organizations perceptib
 
 **Completion and closure:** an incomplete or interrupted configuration can direct attention toward a more stable or complete one. Identify the interruption and the anticipated completion at the relevant level; a local close can remain open within a larger process.
 
-**Gap filling:** a discontinuity can invite continuation within a contextually established field. Specify the register, scale or temporal pattern that makes the gap consequential. A leap alone is not a universal instruction to reverse direction; compare Huron's statistical and heuristic qualifications.
+**Reiteration and return.** When a unit is repeated, its first statement supplies a standard against which small changes can acquire force. When a larger pattern leads one to expect a return, its continued absence can generate tension and its eventual recognition bring relief. The two processes can coincide. A familiar rhythm may come back while the melodic continuation changes. Identify the feature that restores continuity and the one that departs from precedent. *Ch. IV, p. 152.*
+
+**Gap filling:** a discontinuity can invite continuation within a contextually established field. Specify the register, scale or temporal pattern that makes the gap consequential. A leap alone is not a universal instruction to reverse direction.
 
 **Saturation:** persistent repetition can create an expectation of change when continuation or completion seems blocked. The condition matters: repetition at an intelligible ending, or repetition whose purpose is otherwise understood, need not produce saturation. Do not carry an expectation of developmental change unquestioned into a groove, drone, ritual or minimalist process. Source: chapter IV, “Saturation,” Example 44.
 
@@ -60,27 +62,17 @@ Tonal organization supplies graded relations of stability and tendency within a 
 
 ### VII. Simultaneous and successive deviation
 
-A deviation may concern concurrent relationships or the order and timing of successive events. Several parameters can reinforce or counteract one another. Harmonic delay, regular pulse and increasing density can produce a different situation from harmonic delay accompanied by thinning texture and slowing tempo.
+**Simultaneous deviation** sets two or more voices against one another in rhythm, melodic shape or both. In a heterophonic case a model remains audible while another part elaborates it. Identify the voices being compared and where they diverge.
 
-Work at more than one architectonic level: a local resolution can fulfill one tendency while initiating another; a fulfilled expectation can become the antecedent for a new one. Avoid a single scalar “tension score” that hides these simultaneous relations.
+**Successive deviation** requires a pattern established within this work and a later statement that varies it. Identify the earlier version and the change in the recurrence. A varied return may also set two voices against each other. Both comparisons then apply to the same passage. *Ch. VII, pp. 233–234.*
+
+The three verses of a Japanese song in ex. 102 allow comparison of rhythmic placement and tone order. Finding changes by comparison is one task. Attributing a particular intensification to listeners trained in the style requires evidence about their expectations. At a larger scale, satisfying one tendency can initiate another. *Ch. VII, “Successive Deviation,” ex. 102 and following discussion.*
 
 ### VIII. Image processes, connotations and moods
 
 **Connotations** can develop through cultural association and repeated contiguity. Instrumental, stylistic and melodic signs can reinforce one another, but their associations are not natural or uniform across cultures. An instrument considered exotic by one audience need not carry that association for another.
 
 A represented mood, an evoked image and an experienced emotion are not equivalent. A listener may recognize a mournful convention without feeling grief. Meyer's historical examples and terminology reflect his time; retain the lesson about cultural learning while checking specific cross-cultural claims against appropriate evidence. Source: chapter VIII, especially pp. 258–261.
-
-### Cross-round comparison: Meyer and Huron
-
-| Question | Meyer | Huron |
-|---|---|---|
-| Main explanatory focus | Meaning and affect through stylistic tendencies, inhibition and unfolding relations | Distinct anticipatory and outcome responses in ITPRA |
-| Intellectual/evidential setting | Gestalt organization, philosophical distinctions, musical examples and mid-century psychology | Cognitive and evolutionary proposals, statistical learning, experimental methods and musical corpora |
-| Time | Hypothetical, evident and determinate meaning; multiple architectonic levels | Imagination/tension before an outcome; prediction, reaction and appraisal distinguish aspects of its reception |
-| Learning | Stylistic probability relations and listener dispositions | Schematic, veridical, dynamic and conscious expectations can coexist |
-| Limit | An interpretation of tendency does not demonstrate one listener's feeling | A proposed mechanism does not demonstrate artistic value or individual liking |
-
-The rows establish points of comparison, not a translation key. Meyer's three meanings are not Huron's five response systems, and Huron should not be presented as simply experimentally proving Meyer. Use the dedicated Huron reference for qualifications on its mechanisms.
 
 ## Worked Example
 
@@ -95,7 +87,7 @@ Separate the steps: repeated motive is the description; intensified expectation 
 - Describe how a later event revises an earlier one; do not report the final analytical view as everything a first-time listener knew in advance.
 - Preserve saturation's exception for meaningful repetition. Regularity can sustain action or attention without promising immediate change.
 - Include performance and context in the causal hypothesis; a score is incomplete evidence for a realized response.
-- Use Huron as a distinct model and Hennion/DeNora to investigate practices and situations. None alone supplies a complete account of an individual encounter.
+- Identify a departure by naming what supplies the norm. For a claim about affect, also specify whose learned expectations are at issue.
 
 ## Key Takeaways
 

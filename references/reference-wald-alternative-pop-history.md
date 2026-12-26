@@ -1,5 +1,5 @@
 # How the Beatles Destroyed Rock ’n’ Roll: An Alternative History of American Popular Music — Elijah Wald
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 18 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 358 in the companion PDF | **Sections**: 18 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 Reconstruct the musical world people actually inhabited, including dance work, ordinary repertory, best-sellers and performers later critics discounted. A history of enduring masterpieces is not the same as a history of popular music. A canon-centered account of progress is inadequate; the provocative title is not a literal claim that one band single-handedly ruined music.
@@ -19,6 +19,8 @@ Ask whether the relevant musical object was a song people played, a band's perfo
 “The Ragtime Life,” “Everybody's Doin' It,” “Alexander's Got a Jazz Band Now,” and “Cake Eaters and Hooch Drinkers” situate musical changes among dance, entertainment, commerce and changing audiences. Genre words can have a period-specific breadth that later histories narrow.
 
 Recover what a band had to play for a working audience, not just the selections that later became emblematic. Treat surviving records as partial evidence of repertory and employment. These chapters' many performers and repertory details are compressed into a method for historical reconstruction; the reference is not a complete chronological discography. *Locator: chs. 2–5.*
+
+**What survives on one side?** Early acoustic capture could leave a dance band’s bass and drums poorly represented. The duration of a side could also change the performance. Rudi Blesh attributed the Original Dixieland Jazz Band’s faster recorded tempi to fitting complete arrangements on a side. Treat this as testimony about a particular band. Check the medium, arrangement and accounts of dancing before estimating live forces or tempo. *Ch. 4, pp. 53–54.*
 
 ### 6. The King of Jazz
 Paul Whiteman's importance cannot be assessed by asking only whether he satisfies a later ideal of jazz authenticity. His orchestral, dance, concert and popular-entertainment roles belong to a musical world whose boundaries differed from later ones.
@@ -45,6 +47,8 @@ The long-playing record supported adult listening and mood-oriented programming 
 
 Do not give later rock albums exclusive credit for coherence, close listening or a sustained atmosphere without examining prior popular practices. Equally, common market placement does not erase musical distinctions among those records. *Locator: ch. 14.*
 
+**One performer, two markets.** During 1955–60, Sinatra placed nine albums in the top two chart positions and six singles in the top ten. Those two groups shared no tracks. Compare the same performer’s releases across formats in the same years before generalizing about the singer’s public. Separate buying constituencies are a plausible inference. The charts do not identify individual buyers. *Ch. 14, p. 190.*
+
 ### 15–16. Teen Idyll; Twisting Girls Change the World
 Teen audiences did not uniformly choose one side of the later opposition between rebellious rock and respectable pop. Recover the variety of artists listeners could enjoy together. Stars' audiences and careers can cross the categories used to tell their story.
 
@@ -61,7 +65,7 @@ Rock-centered accounts can overshadow continuing dance-oriented popular music. I
 Preserve the author's evaluative commitment as an argument, not a neutral inevitability. Greater specialization can also yield valued work. For discovery, deliberately seek the historically important dance or commercial practice omitted by the canonical route. *Locator: Epilogue.*
 
 ## Worked Example
-Sinatra's *In the Wee Small Hours* belongs alongside the adult mood-album market in this historical comparison. Its distinctive achievement does not require pretending that its late-night atmosphere came from nowhere or that surrounding mood records were culturally irrelevant. A librarian should maintain both relations: the shared listening setting and the critic's reasons for differentiating the work. This yields a discovery route through a musical function and its history rather than through a retrospective list of masterpieces. *Locator: ch. 14, discussion of Sinatra and mood music.*
+Nelson Riddle’s arrangements on Sinatra’s *In the Wee Small Hours* invite comparison with the mood records of Paul Weston and George Shearing. The album can sustain a late-night atmosphere and also reward close attention. Compare the arrangements and the listening occasion each record invites. What any buyer actually did while it played is a separate question. Concentrated listening was possible long before the LP. *Ch. 14, pp. 189–190.*
 
 ## Decision Rules & Judgment
 - When describing “the music of an era,” check ordinary consumption and performance alongside the later canon.

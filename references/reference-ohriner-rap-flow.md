@@ -1,5 +1,5 @@
 # Flow: The Rhythmic Voice in Rap Music — Mitchell Ohriner
-**Format**: md | **Pages**: approximately 383 (extraction estimate, not print pagination) | **Sections**: 8 | **Depth**: study | **Type**: technical
+**Format**: md | **Pages**: 290 in the companion PDF | **Sections**: 8 | **Depth**: study | **Type**: technical
 
 Oxford University Press, 2019. Eight chapters in two parts, Representing Flow and Three Flows. Locators below use the source's numbered sections and printed page labels. The supplied Markdown has damaged notation and tables; this reference preserves the prose-defined method, not a verified score or an independently measured corpus.
 
@@ -63,15 +63,16 @@ A **limit-3 accent** is an actual or inferred accent under the model's requireme
 
 **Adaptive listening** changes the heard groove as the pattern changes; **persistent listening** maintains it across small discrepancies. Neither should be used to erase what actually sounds. Report the literal pattern first, then the pattern that a proposed hearing sustains and the deviations it tolerates.
 
-Ohriner's vocal-groove construct and Danielsen's broader account of figures, gestures, timbre, bodily participation and repetition overlap without being interchangeable. Use the former to describe the MC's pattern against the backing; use the latter to ask how the whole sounding relation is experienced.
+A recurring accent pattern describes one aspect of vocal organization. Compare it with the backing before deciding how it articulates the meter.
 
 *Locators: §§4.2–4.4, especially pp. 83–98; glossary pp. 211–215.*
 
 ### Chapter 5: Comparing flows without collapsing dimensions
 
 - **Syllable speed** concerns the rate of syllables, operationalized from ISIs with phrase/line endings excluded. Report the denominator and segmentation when measuring it.
-- **Metric saturation** is the proportion of grid positions occupied; **change in saturation** compares successive measures. Tempo, saturation and speed are different variables.
-- Phrase length, its variability, and phrase-ending positions reveal how spans reinforce or cross metrical boundaries.
+- **Metric saturation.** Count the occupied positions in each measure on a sixteen-position grid. Project finer grids onto those sixteen positions first and count coincident syllables only once. Report the mean count or divide by sixteen to express the occupied proportion. Several syllables can increase speed while occupying the same position.
+- **Change in saturation.** Take the absolute difference between successive measures’ occupied counts, then average those differences. Alternating sparse and dense measures can share a mean with a steady verse while varying far more. *Ch. 5, pp. 107–108, including note 6.*
+- **Boundary positions.** Treat positions cyclically. On a sixteen-position grid, endings at 14 and 2 cluster around 0. An arithmetic mean puts them halfway across the bar at 8. One annotated line per measure also favors beginnings near the downbeat. Compare breath-defined phrases when that annotation convention could explain the result. *Ch. 5, p. 108, notes 8–9.*
 - Rhyme-class size, rhyme-instance length, mixture and IRI variation characterize different kinds of rhyme organization.
 - **Grooviness**, in this model, concerns the share of a verse sustaining grooves for at least two measures under persistent listening. **Groove adherence** compares the stricter and more tolerant hearings; **groove typicality** compares class usage with the corpus. None is a general score for an enjoyable groove.
 
@@ -85,7 +86,7 @@ The Eminem analyses propose a **complexity–competency nexus**: changing metric
 
 The Black Thought analyses distinguish **flow–beat divergence**, **convergence on a formal process**, and **convergence with a temporal difference**. Voice and backing can become more active through different means, or present related processes at different times. They need not duplicate accents to be related. Conversely, independence is not necessarily failed coordination.
 
-Recorded convergence does not identify production order: an instrumental layer may have been added after the vocal. With Moore/Frith, ask how audible articulation and rhythmic choices support persona; with Zak, separate the relation heard in the finished track from the collaboration that made it.
+Convergence in the finished track leaves production order open. An instrumental layer may have been added after the vocal.
 
 *Locators: §§6.3–6.4; §§7.1–7.5, pp. 160–181.*
 
@@ -103,6 +104,8 @@ Use **combined transcription** to distinguish quantized positions from continuou
 These can combine. They do not exhaust every passage: residual non-alignment may resist an economical grid-based explanation. A locally loose passage does not make someone globally an incompetent or “off-beat” rapper. Contrast between tighter hooks and freer passages can have formal or expressive work to do.
 
 For actual measurement, resolve the version, reference pulse and syllable-onset convention. Separate vocal and mixed files can differ in offset and duration; uncorrected drift can masquerade as performance timing. Ohriner's optimal adjustments explain a representation, not instructions to “repair” the performance. Exact millisecond, phase or swing-ratio claims require appropriate audio and analysis, not descriptive adjectives.
+
+**Which beat is the voice behind?** In the spiral display one rotation equals one beat. A “minute” equals one sixtieth of that beat, so its duration in milliseconds depends on tempo. In “Get By” the backing streams themselves spread around the grid. Compare the voice to each stream as well as to the ideal pulse. Syllables can occupy gaps in the accompaniment even when they look late against the grid. Filling musical time in this way is an interpretation of this performance. Its prevalence elsewhere is open. *Ch. 8, exs. 8.3 and 8.10, §8.3.1, pp. 192–193.*
 
 *Locators: §§8.2–8.5, pp. 184–204; Appendix 2.*
 

@@ -29,7 +29,9 @@ A community is neither homogeneous nor free of conflict. Musicians occupy inters
 - **Grooving as aesthetic achievement:** the pleasurable, negotiated relation among musicians and parts. Naming a pattern does not establish that a particular performance realizes this ideal. Tempo, compatibility and the local course of playing can change the result.
 - **Active listening:** attention becomes audible in fitting responses, openings made for others or correction of a developing difficulty. Yet a restrained or unchanged part need not indicate inattention; it may be what sustains the ensemble's reference.
 
-*Locators: ch. 2, pp. 26–35 for functions and bass interaction; pp. 67–71 for groove and the soloist. The evaluation of unchanged support is a synthesis with Berliner.*
+*Ch. 2, pp. 26–35 for functions and bass interaction, pp. 67–71 for groove and the soloist.*
+
+**What holds the time together?** A drummer may compensate for a bassist’s placement behind the beat by pushing ahead. Compare their relation over a span before equating coordination with simultaneous attacks. Where and how the stick touches the ride cymbal also affects the fit. Billy Higgins describes the sizzle sustaining the sound while he plays other figures. These reports identify things to listen for without measuring a particular offset. *Ch. 2, pp. 56, 62–63.*
 
 ### Chapter 3: Improvisation as conversation
 
@@ -73,11 +75,11 @@ The closing theoretical discussion situates interaction within ethnomusicology a
 
 ## Worked Example
 
-**Recovering a common chorus in “Bass-ment Blues”** (chapter 5, especially printed pp. 157–158 and 169–171; PDF p. 182 visually checked for p. 170).
+**Recognizing a turnaround in “Bass-ment Blues”** · Ch. 5, pp. 169–173.
 
 Tucker's bass and his accompanists' sense of the chorus fall out of phase in the documented analysis. Byard's simpler accompaniment offers clearer rhythmic/harmonic orientation. A two-measure turnaround in Tucker's line then provides a recognizable opportunity: Byard and Dawson adjust their cycle, and the trio reaches the seventh chorus together. With the shared cycle restored, the accompaniment becomes freer again.
 
-This reconstruction separates the resource (a familiar chorus framework and turnaround), the contributions (Tucker's signal, Byard's accompaniment and Dawson's adjustment), and the emerging possibility (renewed freedom over a common formal position). Monson's detailed interpretation supports the account; it is not fresh listening by this expert. Her suggestions about what an accompaniment was designed to accomplish remain interpretations. Do not generalize the specific adjustment to every apparent displacement or claim access to all three musicians' thoughts.
+Compare the later attempt. Tucker plays a turnaround early at m. 105. Byard and Dawson take m. 107 as the top. Tucker repeats the turnaround where it would have fallen in the previous count, leaving him two measures behind the others. Byard’s later count at m. 126 and sustained dominant make the approach to chorus 12 clearer. The evidence of agreement lies in where the players go next. The significance of the cue for each player at the time remains an interpretation.
 
 ## Decision Rules & Judgment
 
@@ -88,7 +90,7 @@ This reconstruction separates the resource (a familiar chorus framework and turn
 - When players disagree about form, examine the musical means of orientation and repair before equating discrepancy with collapse.
 - When calling a gesture a quotation or allusion, identify the likely reference and the cultural knowledge needed to recognize it. Resemblance alone does not prove transmission or intention.
 - Keep audible coordination separate from ethical claims about the band's social relationships.
-- Pair Berliner for available vocabulary and preparation; Danielsen for heard gestures and groove experience; Zak/Katz for the recording's mediation; Brackett/Lena for category and community questions. These are project pairings, not a unified theory asserted by Monson.
+- After a proposed repair, compare the next formal boundary in each part. A familiar cue can help two players agree while the third continues on a different count.
 
 ## Key Takeaways
 

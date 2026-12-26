@@ -29,13 +29,16 @@ Post-tonal music can organize pitch through recurring intervallic ideas, transpo
 
 ### Chapter 3: Relations beyond common membership
 
-- **Common tones under T/I:** calculate actual intersections after transformation. An interval-class vector predicts aggregate common-tone behavior under transposition, but the exact shared pitches require the specific set. State whether tones stay fixed, exchange or recur in another register.
+- **Common tones under transposition.** For a nonzero transposition by *n* semitones modulo 12, use the interval-class vector entry for the smaller of *n* and *12 − n*. Double that entry for T6. Each tritone contributes both of its members because they exchange places. At T0 the whole set remains.
+- **Common tones under inversion.** For inversion with index *n*, find unordered pairs whose sum modulo 12 is *n*. Each pair of distinct members contributes two common pitch classes. Each self-pair contributes one. Check the result against the actual intersection. Full retention shows symmetry of the set. Sustained notes, octave transfers and exchanges between voices are separate questions. *§§3.1–3.3, especially exs. 3-3 and 3-10.*
 - **Transpositional symmetry:** a nonzero T operation maps a set onto itself. **Inversional symmetry:** an I operation maps a set onto itself. Equal division of the octave can reduce the number of distinct transpositions; it does not compel an uncentered perceptual result.
 - **Z-relation:** different set classes can share an interval-class vector without being T/I-equivalent. The all-interval tetrachords (0146) and (0137) both have `[111111]`. Similar inventory is not identity of structure. Source: §3.6, pp. 112–114.
 - **Complement:** the remaining pitch classes in the twelve-note aggregate. Distinguish literal complementary collections from an abstract relationship between their set classes. A complement calculation alone does not show that the music presents or emphasizes it.
 - **Inclusion:** a literal subset is contained in an actual set; abstract inclusion concerns members of set classes. State which relationship is asserted. Repeated subsets can bind larger, otherwise different collections.
 - **Transpositional combination (TC):** combining transposed copies of a smaller collection generates a larger one. Identify source collection, operation and union; test whether the music articulates this construction rather than merely permitting it mathematically.
 - **Contour relations / CSEG:** replace pitches by their relative rank to compare rising/falling profiles despite different interval sizes. A contour relation answers another question than T/I-equivalence. The approach can also describe ordinal patterns of duration or dynamics, without claiming their perceptual effects are identical. Source: §§3.1–3.10.
+
+**Which dimensions admit an ordering?** In music with indefinite pitches, relative register or duration can still define a contour. In the Feldman example (3-40), a contour shared by pitch and duration supplies a connection. In the Cage example (3-41), the notation permits ordering timbre by overtone richness. The louder events have fewer overtones, so the dynamic and timbral contours invert one another. The relation only makes sense once the timbral dimension and its order have been specified. *§3.10.3, exs. 3-40–41.*
 
 ### Chapter 4: Motive, voice leading and harmony
 
@@ -66,7 +69,7 @@ Post-tonal music can organize pitch through recurring intervallic ideas, transpo
 
 Reconstruct the numerical check: the six distinct pairs in {0,1,4,6} yield interval classes 1,4,6,3,5,2; those in {0,1,3,7} yield 1,3,5,2,6,4. Both therefore give `[111111]`, yet no T or I maps one entire set onto the other. The interpretation must return to Carter's distribution across instruments and time. The calculation alone establishes neither an audible emotion nor the quartet's aesthetic success.
 
-For comparison, the project illustration `{0,1,4} → {3,4,7}` is exactly T3, and `{0,1,4} → {0,8,11}` is I0. These examples demonstrate the operations only; they are not additional claims about Carter.
+In the first Carter passage the second violin’s thirds and the viola’s tritones combine vertically. In the second, one collection unfolds in the second violin while the other three players jointly produce the other collection. The shared vector leaves that difference in presentation open. *§3.6.2, ex. 3-20a–b, pp. 113–114.*
 
 ## Decision Rules & Judgment
 

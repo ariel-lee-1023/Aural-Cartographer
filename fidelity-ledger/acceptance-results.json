@@ -1,8 +1,8 @@
 {
   "status": "unrun",
-  "reason": "No evaluation endpoint and model configured for independent baseline, core and core-with-references predictions and grading. Editorial walkthroughs are recorded separately.",
-  "suite_hash": "sha256:e69e6dc3429e3b0a05c991952ef98e739ab2cc573d6ad952fc6bf1a34d41d060",
-  "content_hash": "sha256:e6cbb0309ea8c9b7b51420a4d3d8c338f235522021bf4f72a41f54f8bd4bade7",
+  "reason": "No evaluation endpoint or model selected for independent predictions and grading. Editorial review and structural checks are separate.",
+  "suite_hash": "sha256:671b242dc8d8a8386e0d1e6d3c643a4d71ab7e23696db6a57b597593f673160a",
+  "content_hash": "sha256:2df4fa58902ea36edb6b482d63849121be567dc2e2bdf3beb6d51986f7e49c5b",
   "scores": null,
   "reference_gain": null,
   "core_gain": null,

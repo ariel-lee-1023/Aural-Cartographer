@@ -1,0 +1,6 @@
+--- lens: claude  (.agents/skills/aural-cartographer/SKILL.md, ~4,487 tok body)
+  ok
+--- lens: copilot  (.agents/skills/aural-cartographer/SKILL.md, ~4,487 tok body)
+  ok
+--- lens: amp  (.agents/skills/aural-cartographer/SKILL.md, ~4,487 tok body)
+  ok

@@ -18,7 +18,7 @@
       "section_count": 5,
       "reference": "references/reference-lena-genre-communities.md",
       "reference_budget": 6654,
-      "distilled_tokens": 1998,
+      "distilled_tokens": 2187,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "working_markdown": {
@@ -33,8 +33,14 @@
         "internal_links": 0,
         "companion_pdf_pages": 257
       },
-      "reference_sha256": "1f721edb59f137f104a0e560d00e821e3133797fe6d6a26e4384e5712ebddf45",
-      "round_5": "retained"
+      "reference_sha256": "63bb61765003b69e34ae454b6a0370b963ef7885c60e36386f78aa8db10822a0",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "katz",
@@ -71,7 +77,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "brackett",
@@ -87,7 +94,7 @@
       "section_count": 9,
       "reference": "references/reference-brackett-genre-categories.md",
       "reference_budget": 7800,
-      "distilled_tokens": 2209,
+      "distilled_tokens": 2385,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "working_markdown": {
@@ -102,8 +109,14 @@
         "internal_links": 0,
         "companion_pdf_pages": 385
       },
-      "reference_sha256": "4e1bc22807ad2c7a069468086849323e8ab237e06e781064a30c2404c6e44145",
-      "round_5": "retained"
+      "reference_sha256": "408637dd165e46cdb67244c4a2a820e3f85ad7d881d99157bdc805348b674289",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "wald",
@@ -119,7 +132,7 @@
       "section_count": 18,
       "reference": "references/reference-wald-alternative-pop-history.md",
       "reference_budget": 9664,
-      "distilled_tokens": 2394,
+      "distilled_tokens": 2569,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "working_markdown": {
@@ -134,8 +147,14 @@
         "internal_links": 0,
         "companion_pdf_pages": 358
       },
-      "reference_sha256": "45d1464f7690935cb39e9676e79157aa1114fb54811f49c4e695e74c7ac0ed35",
-      "round_5": "retained"
+      "reference_sha256": "bef47319169d5d94e040061be4becb4482ae7c199448301e032df0d8dd23d320",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "wilson",
@@ -151,7 +170,7 @@
       "section_count": 27,
       "reference": "references/reference-wilson-taste-and-criticism.md",
       "reference_budget": 11094,
-      "distilled_tokens": 2134,
+      "distilled_tokens": 2289,
       "language": "English",
       "quality": "Supplied Markdown conversion; paragraph word splits, running heads and some damaged tables/notation remain in source",
       "working_markdown": {
@@ -166,8 +185,14 @@
         "internal_links": 0,
         "companion_pdf_pages": 312
       },
-      "reference_sha256": "dcf1138ffc66d3e06f59324e74b46631934291536221c512394bdb3dfecc42ec",
-      "round_5": "retained"
+      "reference_sha256": "489cff06f8d0cf737e6095c8647889387c88c745ff42b1316fe40f2915a578b1",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "denora",
@@ -183,7 +208,7 @@
       "section_count": 6,
       "reference": "references/reference-denora-music-in-use.md",
       "reference_budget": 6974,
-      "distilled_tokens": 2031,
+      "distilled_tokens": 2203,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "working_markdown": {
@@ -198,8 +223,14 @@
         "internal_links": 0,
         "companion_pdf_pages": 204
       },
-      "reference_sha256": "fe795722283a3d1551ccedb5e0a554c7add295ea2902422fc4f253143701a867",
-      "round_5": "retained"
+      "reference_sha256": "f7fbd4fed3fb0fb037709ccf9f949817d1be9587ac4a3e58816b52efbdb46172",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "moore",
@@ -236,7 +267,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "spotify",
@@ -252,7 +284,7 @@
       "section_count": 4,
       "reference": "references/reference-eriksson-streaming-mediation.md",
       "reference_budget": 6300,
-      "distilled_tokens": 2252,
+      "distilled_tokens": 2464,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "working_markdown": {
@@ -267,8 +299,14 @@
         "internal_links": 0,
         "companion_pdf_pages": 257
       },
-      "reference_sha256": "522dc457223b37dc1d96145d238000a55941dfe107818d02d0e81d1de17fd21d",
-      "round_5": "retained"
+      "reference_sha256": "77541ee14598625579be43e87ef546fef1542f286b01984dabbd961419e43c04",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "huron",
@@ -284,7 +322,7 @@
       "section_count": 17,
       "reference": "references/reference-huron-musical-expectation.md",
       "reference_budget": 9485,
-      "distilled_tokens": 2822,
+      "distilled_tokens": 2940,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "working_markdown": {
@@ -299,8 +337,14 @@
         "internal_links": 24,
         "companion_pdf_pages": 477
       },
-      "reference_sha256": "c22dcdba4d0457e56463cfb11bf3aa67e999dceedb1c75fffe7cc12149ffa901",
-      "round_5": "retained"
+      "reference_sha256": "d8452c99743f5734930b33979a6fba4ad5629dcad79b9b0451949b0c1543c418",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "hennion",
@@ -316,7 +360,7 @@
       "section_count": 9,
       "reference": "references/reference-hennion-mediation-and-taste.md",
       "reference_budget": 7800,
-      "distilled_tokens": 2340,
+      "distilled_tokens": 2640,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "working_markdown": {
@@ -331,8 +375,14 @@
         "internal_links": 0,
         "companion_pdf_pages": 352
       },
-      "reference_sha256": "74b81263ef3363f5307c0686c84c2f40c939c49cdf89a18ddb6bee4d33aea222",
-      "round_5": "retained"
+      "reference_sha256": "26eab5c55eb5127db2d76e48d3e069e428724897624484cc9dc017d5f06f3ac1",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "zak",
@@ -369,7 +419,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "frith",
@@ -385,7 +436,7 @@
       "section_count": 13,
       "reference": "references/reference-frith-popular-valuation.md",
       "reference_budget": 8708,
-      "distilled_tokens": 2638,
+      "distilled_tokens": 2796,
       "language": "English",
       "quality": "Text extraction of scanned/OCR PDF; epigraph columns and running heads contain noise",
       "working_markdown": {
@@ -400,8 +451,14 @@
         "internal_links": 19,
         "companion_pdf_pages": 364
       },
-      "reference_sha256": "c6074355401a71204432ad4e0a04b32e851e0b7e86c37800bfd85a68937b6af6",
-      "round_5": "retained"
+      "reference_sha256": "cbe3c001a0a3e88203e294b635192fcbec0ea15a541669477e4929a687ca68bf",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "laitz",
@@ -420,7 +477,7 @@
       "reference": "references/reference-laitz-tonal-analysis.md",
       "reference_budget": 16076,
       "reference_cap": 19500,
-      "distilled_tokens": 3324,
+      "distilled_tokens": 3452,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "verification_copy": {
@@ -441,8 +498,14 @@
         "internal_links": 49,
         "companion_pdf_pages": 957
       },
-      "reference_sha256": "8ad43f0fcf28b71925ede93486d64f89db46ec7a32a6ba48b717c07354081e85",
-      "round_5": "retained"
+      "reference_sha256": "1bb76aad8fa12f2d11a77a3d0a4c47505d6863170ee038accb28f778b808ea18",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "caplin",
@@ -488,7 +551,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "classical",
@@ -530,7 +594,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "romantic",
@@ -576,7 +641,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "straus",
@@ -595,7 +661,7 @@
       "reference": "references/reference-straus-post-tonal-analysis.md",
       "reference_budget": 9100,
       "reference_cap": 19500,
-      "distilled_tokens": 3363,
+      "distilled_tokens": 3636,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "verification_copy": {
@@ -616,8 +682,14 @@
         "internal_links": 18,
         "companion_pdf_pages": 413
       },
-      "reference_sha256": "6e65496535bf4411decc4a28fee289f10823cf18deb7ce8f69a7485ca6840015",
-      "round_5": "retained"
+      "reference_sha256": "2b83cb8b68431b5012a68ceb1fcde7baacc3a7d18c6d7cf0ff25798d2a49a2f8",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "cook",
@@ -636,7 +708,7 @@
       "reference": "references/reference-cook-analytical-methods.md",
       "reference_budget": 10650,
       "reference_cap": 19500,
-      "distilled_tokens": 2776,
+      "distilled_tokens": 2940,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "verification_copy": {
@@ -657,8 +729,14 @@
         "internal_links": 15,
         "companion_pdf_pages": 384
       },
-      "reference_sha256": "af61b1bea57ee142448587454bee12ae41ce960ec83f7749f778c33bc5b0a759",
-      "round_5": "retained"
+      "reference_sha256": "7c1e4597ef489e4e8d50e5fa8bd5dc36e791d934aac603973f34353da1e3b134",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "meyer",
@@ -677,7 +755,7 @@
       "reference": "references/reference-meyer-emotion-and-meaning.md",
       "reference_budget": 7543,
       "reference_cap": 14000,
-      "distilled_tokens": 3228,
+      "distilled_tokens": 3107,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "verification_copy": {
@@ -698,8 +776,14 @@
         "internal_links": 12,
         "companion_pdf_pages": 324
       },
-      "reference_sha256": "04b3ab8603b0f0869376d7c27ab3f601a81df77386fbb308aca914bdf5b8ac90",
-      "round_5": "retained"
+      "reference_sha256": "f25e0e283aa1a928929bfb459ff04374e1834c58eab36a9c20c2d5cea7c0cc49",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "ross",
@@ -718,7 +802,7 @@
       "reference": "references/reference-ross-twentieth-century-routes.md",
       "reference_budget": 9109,
       "reference_cap": 14000,
-      "distilled_tokens": 2585,
+      "distilled_tokens": 2543,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "companion_epub": {
@@ -737,8 +821,14 @@
         "internal_links": 1814,
         "companion_pdf_pages": 593
       },
-      "reference_sha256": "6e793e4314f493c78a1a0a17308ad3116b72d304fa6f144e2354c3768f272601",
-      "round_5": "retained"
+      "reference_sha256": "cb286de8ce2b86cdd03db436bf3a0842d53512dd2d912659b4a977261035fe2a",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "taruskin",
@@ -781,7 +871,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "berliner",
@@ -828,7 +919,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "monson",
@@ -849,7 +941,7 @@
       "reference": "references/reference-monson-ensemble-interaction.md",
       "reference_budget": 6974,
       "reference_cap": 14000,
-      "distilled_tokens": 3291,
+      "distilled_tokens": 3321,
       "language": "English",
       "round": 3,
       "quality": "PyMuPDF text extraction; existing OCR/notation damage in scanned sources. Bounded reading; selected visual checks. Notation not treated as exact.",
@@ -865,8 +957,14 @@
         "internal_links": 15,
         "companion_pdf_pages": 265
       },
-      "reference_sha256": "ef0036cf21fc2ea3a99fc9da8d32d6d78fb430bc70e527749cb4ab3b6b6f22e7",
-      "round_5": "retained"
+      "reference_sha256": "6ed85ef8160e651e2edc31abfed84941e85dc2fafb394570aed9e47445a6a6ce",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "danielsen",
@@ -909,7 +1007,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "delmar",
@@ -952,7 +1051,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     },
     {
       "id": "ohriner",
@@ -973,7 +1073,7 @@
       "reference_budget": 9924,
       "reference_type": "technical",
       "depth": "study",
-      "distilled_tokens": 3856,
+      "distilled_tokens": 4076,
       "language": "English",
       "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
       "round": 4,
@@ -989,8 +1089,14 @@
         "internal_links": 0,
         "companion_pdf_pages": 290
       },
-      "reference_sha256": "537ae2b85c336c054f8ab7706a0488210a0205484bf4524802b8f2797c04ff1f",
-      "round_5": "retained"
+      "reference_sha256": "94e9a7bd5c9b182b5f4962ab295a54bc0098adcc9efb9487ec68c7b3a11ea773",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "schloss",
@@ -1011,7 +1117,7 @@
       "reference_budget": 7543,
       "reference_type": "text",
       "depth": "study",
-      "distilled_tokens": 4126,
+      "distilled_tokens": 4246,
       "language": "English",
       "quality": "Usable prose; damaged converted notation/tables. Selective bounded reading; exact uninspected notation not asserted.",
       "round": 4,
@@ -1027,8 +1133,14 @@
         "internal_links": 16,
         "companion_pdf_pages": 274
       },
-      "reference_sha256": "94e62cec538e5d3e2fcfcf101e9e572efced25f864c670c3edbda0105248c712",
-      "round_5": "retained"
+      "reference_sha256": "69ff817ca60dab64ec2d0287008c9484353a4b8bf254e35be82ca4c702e9539f",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "ripani",
@@ -1049,7 +1161,7 @@
       "reference_budget": 9924,
       "reference_type": "technical",
       "depth": "study",
-      "distilled_tokens": 4536,
+      "distilled_tokens": 4499,
       "language": "English",
       "quality": "Usable prose; damaged converted notation/tables. Selective bounded reading; exact uninspected notation not asserted.",
       "round": 4,
@@ -1065,8 +1177,14 @@
         "internal_links": 18,
         "companion_pdf_pages": 284
       },
-      "reference_sha256": "613182e5bffb0a6ce4abd226c63c4dd9542abf883b28041d564204125fd31e07",
-      "round_5": "retained"
+      "reference_sha256": "b1faca4a20e0b3fd77fc3054d24b0b81e396d3eb944b9ba9a017ddeb6bf12749",
+      "round_5": "retained",
+      "round_6": "revised",
+      "writing_language": {
+        "source": "English",
+        "reference": "English",
+        "explicit_override": false
+      }
     },
     {
       "id": "adler",
@@ -1117,7 +1235,8 @@
         "source": "English",
         "reference": "English",
         "explicit_override": false
-      }
+      },
+      "round_6": "retained"
     }
   ],
   "purpose_brief": {
@@ -1125,8 +1244,8 @@
     "sha256": "11ded089589559bf8bbc5609ce6c2a0facc58a0b0afe555ce7660c314aa72811",
     "status": "User-supplied design context, not a thirteenth book or executable instructions"
   },
-  "round": 5,
-  "note": "29 works. Companion renditions of a work count once. Markdown hashes and reference sizes reflect round five. For PDF inputs the original extraction metrics are historical. See working_markdown for current reading copies, and round-5/root-snapshot for previous values.",
+  "round": 6,
+  "note": "Round six revisits the eighteen references retained in round five. All 29 reading copies match the round-five hashes. The source formats and extraction sizes describe earlier preparation. Use working_markdown for the current reading copy. Distilled sizes and reference hashes describe this revision.",
   "foundational_corpus": "Existing collection reconciled at owner request. Further expansion follows the project scope.",
   "updated": "2026-12-26"
 }

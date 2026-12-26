@@ -39,7 +39,7 @@
         "budget": 9300
       },
       "reference-brackett-genre-categories.md": {
-        "tokens": 2209,
+        "tokens": 2385,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -59,7 +59,7 @@
         "budget": 9485
       },
       "reference-cook-analytical-methods.md": {
-        "tokens": 2776,
+        "tokens": 2940,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -89,7 +89,7 @@
         "budget": 6974
       },
       "reference-denora-music-in-use.md": {
-        "tokens": 2031,
+        "tokens": 2203,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -99,7 +99,7 @@
         "budget": 6974
       },
       "reference-eriksson-streaming-mediation.md": {
-        "tokens": 2252,
+        "tokens": 2464,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -109,7 +109,7 @@
         "budget": 6300
       },
       "reference-frith-popular-valuation.md": {
-        "tokens": 2638,
+        "tokens": 2796,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -119,7 +119,7 @@
         "budget": 8708
       },
       "reference-hennion-mediation-and-taste.md": {
-        "tokens": 2340,
+        "tokens": 2640,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -129,7 +129,7 @@
         "budget": 7800
       },
       "reference-huron-musical-expectation.md": {
-        "tokens": 2822,
+        "tokens": 2940,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -149,7 +149,7 @@
         "budget": 7543
       },
       "reference-laitz-tonal-analysis.md": {
-        "tokens": 3324,
+        "tokens": 3452,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -159,7 +159,7 @@
         "budget": 11785
       },
       "reference-lena-genre-communities.md": {
-        "tokens": 1998,
+        "tokens": 2187,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -169,7 +169,7 @@
         "budget": 6654
       },
       "reference-meyer-emotion-and-meaning.md": {
-        "tokens": 3228,
+        "tokens": 3107,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -179,7 +179,7 @@
         "budget": 7543
       },
       "reference-monson-ensemble-interaction.md": {
-        "tokens": 3291,
+        "tokens": 3321,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -199,7 +199,7 @@
         "budget": 8275
       },
       "reference-ohriner-rap-flow.md": {
-        "tokens": 3856,
+        "tokens": 4076,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -209,7 +209,7 @@
         "budget": 7543
       },
       "reference-ripani-rnb-historical-grammar.md": {
-        "tokens": 4536,
+        "tokens": 4499,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -239,7 +239,7 @@
         "budget": 8496
       },
       "reference-ross-twentieth-century-routes.md": {
-        "tokens": 2585,
+        "tokens": 2543,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -249,7 +249,7 @@
         "budget": 9109
       },
       "reference-schloss-sample-based-beatmaking.md": {
-        "tokens": 4126,
+        "tokens": 4246,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -259,7 +259,7 @@
         "budget": 7543
       },
       "reference-straus-post-tonal-analysis.md": {
-        "tokens": 3363,
+        "tokens": 3636,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -279,7 +279,7 @@
         "budget": 4122
       },
       "reference-wald-alternative-pop-history.md": {
-        "tokens": 2394,
+        "tokens": 2569,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -289,7 +289,7 @@
         "budget": 9664
       },
       "reference-wilson-taste-and-criticism.md": {
-        "tokens": 2134,
+        "tokens": 2289,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",

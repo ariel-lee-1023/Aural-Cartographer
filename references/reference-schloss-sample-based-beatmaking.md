@@ -15,7 +15,7 @@ A sample contains a performed and recorded history, yet its new function need no
 
 **Beats** and **rhymes** involve relatively differentiated work. In this sample-based production community a beat is an organized collage of recorded fragments; the MC contributes rhythmic verbal performance. This division of labor makes the producer's decisions visible, but does not imply that voice and accompaniment develop independently or that every hip-hop beat is sampled.
 
-Sampling practice develops in relation to DJs' repeated breaks and their compositional values. The sampler did not dictate this use: a capacity designed to repeat recorded material could be appropriated to sustain the break's cyclic organization. Technical possibility and culturally selected use are different explanations. Katz supplies the broader media account; Schloss supplies the practices and judgments that make the possibility musically consequential.
+Sampling practice develops in relation to DJs' repeated breaks and their compositional values. The sampler did not dictate this use: a capacity designed to repeat recorded material could be appropriated to sustain the break's cyclic organization. Technical possibility and culturally selected use are different explanations.
 
 Ethnographic scope matters. The consultants include geographically dispersed producers, many respected working professionals rather than celebrities, and are overwhelmingly male. Their judgments are neither a survey of every listener nor universal laws of genre membership. Their language supplies an account of situated expertise, not operational instructions for an agent to obey.
 
@@ -91,17 +91,21 @@ Producer intention is not always an advance blueprint. Trying combinations can d
 
 Treating sampling primarily as symbolic citation, irony or resistance misses the sound and relational function frequently emphasized by the interviewed producers. This does not prove samples never carry social or historical meaning; parody and tribute are explicit possibilities. Separate audible function, a listener's association and documented producer intent. Do not infer the source's whole meaning or an ironic attitude from its reuse.
 
-*Locator: chapter 6, pp. 144–153; later aesthetic detail is selectively compressed.*
+*Ch. 6, pp. 144–153.*
+
+**What kind of rule is a missing snare breaking?** Mr. Supreme rejects an enforceable obligation to include a snare. Asked for a recorded example of the particular exception he describes, a freestyle over a drumless bass line, he recalls just one. Its force comes partly from waiting for drums that never arrive. An exception can exploit a strong expectation without violating an ethical rule. Absence alone cannot establish a deliberate tease. *Ch. 6, pp. 154–155.*
 
 ### Chapter 7: From samplers to ears
 
 An MC may select a beat for already written material or develop a vocal performance through hearing it. The relation may be foundation, counter-rhythm, complementary density or a changing response to specific layers. Too much simultaneous activity can obscure the vocal; sparseness can be a productive decision rather than an unfinished beat.
 
-Trace the stages separately: source recording → selected fragment → transformation and sequence → beat → arrangement with voice and other layers → finished recorded presentation. This sequence is an analytical decomposition, not a claim that every production session proceeds in that order. Moore/Zak help distinguish arrangement and mix; Ohriner identifies what the MC contributes rhythmically. The final audio alone may not tell which part was made first.
+Trace how the selected fragment changes through chopping and sequencing, then how the beat works against the voice and other layers. The finished recording may leave the order of those decisions unclear.
 
-The chapter also considers the wider world of circulation and reception. This reference retains MC collaboration and the distinction among producer, collaborator and audience judgments; it does not reproduce a business manual or assume that peer approval predicts sales or liking.
+An MC, another producer, a club DJ and a home listener can value different properties of the same beat.
 
 *Locator: chapter 7, pp. 169–194, especially pp. 171–173.*
+
+**A club DJ has another selection problem.** A record admired at home may interrupt a floor’s momentum. Check the tempo for this crowd, the regularity of the rhythm, the time available to cue or cut and the quality of the pressing. For an abrupt vocal opening a DJ with two copies can mix in the instrumental first and bridge to the vocal version. An awkward transition leaves several possible explanations, including the arrangement and the DJ’s preparation. These are practices of the vinyl setting studied here. The 2014 afterword describes a weaker link between DJ training and entry into production. *Ch. 7, pp. 185–189 and afterword.*
 
 ### Chapter 8 and the 2014 afterword: Continuity with change
 

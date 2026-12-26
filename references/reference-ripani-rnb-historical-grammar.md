@@ -15,7 +15,7 @@ The main empirical study uses 125 recordings: the twenty-five leading Billboard-
 
 R&B is a broad **trade category** containing multiple styles rather than one stable genre. Chart inclusion and musical style can diverge. Stylistically atypical chart hits show why a record's category placement cannot be read directly from its notes, and why one blues-related feature cannot prove an R&B identity.
 
-**Core style** attempts to identify recurring musical relations within that changing category. It inherits resources from earlier African American musical practices while incorporating other traditions. Use this to ask historically specific questions, not to rank racial or cultural purity. Brackett/Lena add the institutional, labeling and community processes through which categories work; Ripani adds a focused account of musical change. These explanations complement one another without becoming interchangeable.
+**Core style** attempts to identify recurring musical relations within that changing category. It inherits resources from earlier African American musical practices while incorporating other traditions. Use this to ask historically specific questions, not to rank racial or cultural purity.
 
 Separate recorded/release versions, dates, charts and analytical features. A connection by shared musical grammar is not proof that one artist heard or influenced another. A feature can participate in an R&B lineage while also belonging to gospel, blues, jazz, country or pop practice.
 
@@ -59,11 +59,11 @@ Ask what changes while the cycle persists: vocal density and inflection, articul
 
 **Offbeat phrasing** and layered rhythmic relations need a stated pulse or reference, not merely a claim of syncopation. **Swing** here broadly means intentional rhythmic “at-oddness” with the pulse, including elastic or rubato phrasing. **Triplet swing** is a narrower subdivision concept. The statistical absence of triplet swing does not mean the absence of all expressive timing or compelling groove.
 
-**Half-swing** names an intermediate feel in his discussion with James Brown. A notated approximation does not prove that the performer mentally calculated that ratio. Distinguish subdivision, accent, relative placement, the backing's tempo and vocal elasticity. Danielsen supplies the broader account of sounding gesture and embodied groove; Ohriner supplies finer distinctions for rapped delivery. Their terminology should not be silently equated with Ripani's broad use of swing.
+**Half-swing** names an intermediate feel in his discussion with James Brown. A notated approximation does not prove that the performer mentally calculated that ratio. Distinguish subdivision, accent, relative placement, the backing's tempo and vocal elasticity.
 
 Vocal resources include **melisma** (several notes on one syllable), rubato, vibrato, glissando, grain or rough timbre, falsetto, declamation and spoken delivery. Identify their particular contour, timing, location and relation to accompaniment when evidence allows. No one item is exclusive to R&B, and “soulful” is not a sufficient description.
 
-**Improvisation** uses learned stylistic resources and recombination, including altered pitches, phrasing, timbre or words. It is not invention without preparation. Berliner/Monson deepen the account of situated choices and interaction; a recorded ornament does not by itself prove spontaneous invention in that take.
+**Improvisation** draws on learned stylistic resources. A singer can vary pitch, timing, timbre or words. A recorded ornament alone cannot establish that the singer invented it during the take.
 
 *Locators: chapter 2, pp. 46–60, especially pp. 52–57; Appendix C for the Brown interview.*
 
@@ -87,7 +87,7 @@ The 1980s sustain earlier artists and practices alongside new technologies and s
 
 The 1980s sample shows both more chord types and more cyclic organization; a cycle can contain a multi-chord progression. The emergence of **new jack swing** links machine-shaped rhythmic subdivisions, R&B vocal/sectional practices and a rap-related production sensibility. Specify the rhythmic level and the recording's combination rather than identifying it solely by a singer or a machine.
 
-These are overlapping tendencies, not a decade-by-decade replacement of every older practice. Moore/Zak clarify how arrangement and recorded presentation interact with the history; Danielsen clarifies what the repeated layers do.
+The tendencies overlap. Earlier practices can persist alongside newer forms of production.
 
 *Locators: chapters 5–6, pp. 102–148, especially pp. 123–124, 130–131 and 145–148.*
 
@@ -107,7 +107,7 @@ Do not extend these findings unaided into 2000–present R&B. Use them to formul
 
 Persistence and renewal of blues-system resources explain these changes in the source's historical interpretation, contesting a simple narrative in which crossover erases the tradition. **Ambiguity** across pitch, rhythm and delivery is a central aesthetic in this account; some changes are interpreted as **re-Africanization**. [Ripani, chapter 8, in engagement with George, Baraka and Waterman] Feature counts do not independently prove cultural authenticity, artist intention, commercial causation or the emotional validity of a whole community's music.
 
-The book's broad African/European contrasts and some identity-based authenticity judgments require critical distance. Historically learned practices and institutions can be analyzed without making inherited race a musical qualification or imposing a purity ranking. Brackett/Lena help investigate category and community; Frith/Wilson keep the critic's evaluative standards open to examination.
+The book's broad African/European contrasts and some identity-based authenticity judgments require critical distance. Historically learned practices and institutions can be analyzed without making inherited race a musical qualification or imposing a purity ranking.
 
 **Measurement boundaries** matter when citing the study:
 
@@ -115,7 +115,8 @@ The book's broad African/European contrasts and some identity-based authenticity
 - “Chord types” counts root/triadic-quality distinctions, including suspended-fourth structures, but does not count sixths, sevenths, ninths, elevenths and thirteenths as additional types. It is not a full measure of harmonic richness, voicing or voice leading.
 - I/IV/V/other categories collapse some chord-quality differences; the “passing” category also contains very brief changes and chordless rhythmic sections. The category name is not a tonal-function diagnosis.
 - Blue-note presence is an ordinal rating, not a precise intonation measurement.
-- Triplet swing is distinguished from the broader expressive-timing category. A measurement convention must not become a universal definition.
+- **Cyclic form.** Identify the smallest repeating unit. For this count it must repeat at least three times within a discrete section lasting at least 10 percent of the track. Check each section before pooling the qualifying spans. A sustained chord across a boundary counts only if the repeating pattern continues. Two alternating short sections can themselves constitute a larger repeated unit. *Appendix A, VII, p. 196.*
+- **Triplet swing.** Classify the predominant eighth- or sixteenth-note subdivision. This count admits intermediate placements between even and triplet division and includes compound meters such as 6/8, 9/8 and 12/8. An isolated triplet is insufficient. A positive count alone identifies neither a precise timing ratio nor a particular production style. *Ch. 8, pp. 183–185. Appendix A, VIII, pp. 196–197.*
 - Radio/retail versions are preferred where available; different versions may change the analytical object.
 
 *Locators: chapter 8, pp. 170–192, especially pp. 186–190; Appendix A, pp. 193–198. The chord-count definitions on printed p. 193 / PDF p. 211 were visually checked.*

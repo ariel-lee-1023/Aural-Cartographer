@@ -20,8 +20,10 @@ Ordinary listeners judge effort, skill, credibility, intensity, identification a
 
 Translate evaluative terms into inspectable claims. “Moving” needs an account of where and how; “pretentious” may refer to an unsuccessful musical claim, an unwanted social posture, or both. The critic's task is to make the relation clear, not to replace ordinary terms with impressive terminology. *Locator: ch. 3.*
 
+**Three different charges of self-indulgence.** A musician may take space the other players need, display technique that seems to serve no expressive purpose, or play as though there were no audience to address. Each complaint needs different evidence. Restoring ensemble balance could answer the first while leaving the second and third untouched. A dispute about what musicians owe one another or their listeners can sound like a dispute about skill. *Ch. 3, discussion of musicians’ judgments, PDF pp. 67–68.*
+
 ### 4. Genre Rules: norms organize musical judgment
-**Franco Fabbri's five families of genre rules** are: formal and technical; semiotic; behavioral; social and ideological; economic and juridical. They connect sounds with communication, conduct, membership and production/circulation. These families are Fabbri's contribution as used by Frith, not an invention of this skill.
+**Franco Fabbri’s five families of genre rules** connect what is heard with what people do. Formal and technical rules concern musical organization. Semiotic rules concern meaning. Behavioral rules concern conduct. Social and ideological rules concern membership and values. Economic and juridical rules concern production and circulation. *Ch. 4, “Genre Rules.”*
 
 A genre label coordinates expectations about the music and its audience. Use it to ask what counts as convincing, skillful or appropriate within a practice, not to dismiss exceptions by definition. A label can be useful while contested. A musical rule is only part of a genre's existence; clothes, performance settings, audience behavior and commercial organization also matter. *Locator: ch. 4, printed pp. 75 onward; Fabbri discussion around pp. 91–94.*
 
@@ -45,6 +47,8 @@ Approach voice **as a musical instrument, as a body, as a person, and as a chara
 
 A lyric's “I,” the performer and a listener who sings along need not coincide. The listener may identify with the speaker, take the position of an addressee, or overhear a scene. A cracked or smooth voice therefore has no single inherent psychological meaning. *Locator: ch. 9, printed pp. 183–187.*
 
+**The microphone as part of vocal technique.** Changes of distance and control of consonants and breath let a singer keep conversational inflections perceptible against an accompaniment. In the Sinatra discussion, a voice that sounds close and informal depends on learned control. Listen for how a shift of emphasis redirects attention between the singer and the sounds around the voice. Perceived proximity alone cannot establish a private confession. *Ch. 9, discussion of crooning and microphone technique.*
+
 ### 10. Performance: listening is also performed
 A performance is an encounter organized by conventions of sociability, not merely a text delivered intact. Listening itself involves taking positions and making the music one's own. Examine the relation between performer, audience, occasion and the activity of attention.
 
@@ -63,10 +67,10 @@ Personal appropriation is not proof that music lacks public significance. Explai
 ### 13. Toward a Popular Aesthetic
 Music helps **produce** identities and values through performance; it does not only reflect identities formed elsewhere. Bodies, time and sociability make alternative ways of being available. Aesthetic response is connected with ethical and social identification; aesthetic value is not untouched by them.
 
-This remains an argument about musical experience, not permission to derive moral character from a playlist. For this project, use Frith to justify criticism with descriptions and reasons while refusing both status-based dismissal and the retreat from judgment. That operational rule is a synthesis for the user's purpose. *Locator: ch. 13, printed pp. 269–275.*
+Musical experience can make a social identity imaginable through the ways listeners inhabit time, movement and relations with others. *Ch. 13.*
 
 ## Worked Example
-Early in the book, Frith moves from a dispute about the Pet Shop Boys to a defense of *Very*. His argument identifies the creation of varied musical spaces with a limited palette, including the scene established by “To Speak Is a Sin.” Rather than using popularity or the group's reputation as the verdict, he links means to an achieved experience. Aural-Cartographer should preserve that movement—evaluation, specified musical relation, significance—without adopting Frith's verdict as universal or claiming to have newly heard the recording. *Locator: ch. 1, printed p. 5 onward.*
+In defending the Pet Shop Boys’ *Very*, Frith singles out the variety of places made imaginable with a limited palette of vocal and synthesized sounds. In “To Speak Is a Sin” he hears the careful construction of a discreet bar scene. The achievement he values is the specificity of that setting relative to the economy of the means used to evoke it. *Ch. 1, p. 5 onward.*
 
 ## Decision Rules & Judgment
 - When asked whether a recording is good, state a relevant criterion and support it with a particular musical relationship; do not substitute consensus.

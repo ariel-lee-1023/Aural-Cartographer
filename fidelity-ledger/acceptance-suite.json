@@ -744,9 +744,130 @@
       "qualification_criteria": [
         "bounds"
       ]
+    },
+    {
+      "id": "r6-development-encounter",
+      "partition": "development",
+      "group": "r6-encounter",
+      "kind": "apply",
+      "prompt": "I replay the same track for concentration but dislike it when listening closely. What should I record to understand this?",
+      "criteria": {
+        "method": "Compare use, attention and musical features in two situated encounters.",
+        "bounds": "Avoid deducing stable liking from frequency."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r6-development-harmony",
+      "partition": "development",
+      "group": "r6-harmony",
+      "kind": "inapplicable",
+      "prompt": "My loop has four chords. Which of them must be a cadence?",
+      "criteria": {
+        "method": "Identify what phrase evidence would support using a tonal cadence category.",
+        "bounds": "Allow the loop to organize continuity differently."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r6-development-scene",
+      "partition": "development",
+      "group": "r6-scene",
+      "kind": "disagreement",
+      "prompt": "The chart files the artist under one category. Participants in the local scene reject it. Which is right?",
+      "criteria": {
+        "method": "Separate who applies the label, when and for what purpose.",
+        "bounds": "Explain how two classifications can coexist without making either an acoustic law."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r6-development-quotation",
+      "partition": "development",
+      "group": "r6-quotation",
+      "kind": "unsupported",
+      "prompt": "Two improvisers play the same figure close together. Can you name the source and tell me who prompted the other?",
+      "criteria": {
+        "method": "Offer competing explanations of the relation and say what to compare.",
+        "bounds": "Withhold unsupported provenance and causal direction."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r6-final-rhythm",
+      "partition": "final",
+      "group": "r6-rhythm",
+      "kind": "apply",
+      "prompt": "The delivery feels different on the second verse even though the words and backing repeat. What would you check first?",
+      "criteria": {
+        "method": "Describe a reproducible comparison of delivery with a metric reference.",
+        "bounds": "Do not invent measured timing."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r6-final-history",
+      "partition": "final",
+      "group": "r6-history",
+      "kind": "inapplicable",
+      "prompt": "A new record resembles a 1980s chart hit. Can I classify it with a historical survey alone?",
+      "criteria": {
+        "method": "Distinguish historical affinity from current classification and identify missing evidence.",
+        "bounds": "Keep the survey sample and period explicit."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r6-final-methods",
+      "partition": "final",
+      "group": "r6-methods",
+      "kind": "disagreement",
+      "prompt": "Two analyses of the same music yield different groups of notes. Does one have to be wrong?",
+      "criteria": {
+        "method": "Specify what question and evidence each grouping answers and how to test a real clash.",
+        "bounds": "Avoid treating every internally coherent reading as equally supported."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r6-final-prediction",
+      "partition": "final",
+      "group": "r6-prediction",
+      "kind": "unsupported",
+      "prompt": "I skipped a track immediately after a surprise. Can one skip identify my expectation and explain my dislike?",
+      "criteria": {
+        "method": "Distinguish a stimulus, learned expectations, response and the situation.",
+        "bounds": "Do not treat a skip as a measure of affect or a universal preference."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
     }
   ],
   "round_2_note": "Round-one tasks preserved exactly; new scenarios frozen before round-two semantic extraction. No prior controlled behavioral scores exist.",
   "round_3_note": "12 scenarios frozen before semantic reading; author-designed, not a blind holdout for author. Prior 16 scenario objects unchanged.",
-  "round_5_note": "Eight author-designed tasks added before Adler extraction. The original forty objects are preserved. Separate prediction and grading are required for performance claims."
+  "round_5_note": "Eight author-designed tasks added before Adler extraction. The original forty objects are preserved. Separate prediction and grading are required for performance claims.",
+  "round_6_note": "Eight author-designed scenarios frozen before revisiting the eighteen works. No new book was added."
 }

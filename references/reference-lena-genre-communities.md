@@ -1,5 +1,5 @@
 # Banding Together: How Communities Create Genres in Popular Music — Jennifer C. Lena
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 5 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 257 in the companion PDF | **Sections**: 5 | **Depth**: study | **Type**: text
 
 ## Mental Model (read first)
 A genre is an organized collective project involving musicians, audiences, critics, organizations and conventions. A musical style differs from the genre form through which people organize it at a particular time. Similar organizational forms can recur across very different sounds; a style can also pass through different forms without following a compulsory lifecycle.
@@ -24,7 +24,9 @@ The research constructs twelve comparative attribute dimensions from histories o
 
 These forms concern social organization. Small size is suggestive, not sufficient; an independent company can act within an industry-based form. Traditionalists can construct a selective version of a scene's past rather than preserve it unchanged.
 
-Rap, bluegrass and bebop supply comparative trajectories. Their similarities are organizational, not evidence that their sounds or politics are interchangeable. Read genre histories alongside participants' changing goals: the familiar political story of rap can obscure early party-making, recognition and livelihood. *Locator: ch. 2 and opening of ch. 1.*
+**Which participants changed their way of working?** Major-label success for some Seattle grunge bands coexisted with continued local production during and after the boom. Follow who gained access to distribution and resources, then check which venues and collaborations remained active. A style can support more than one form of organization at the same time. Heritage work can also begin early, as in bluegrass. *Ch. 2, pp. 62–63.*
+
+Old-school rap, bluegrass and bebop supply comparative trajectories. Their similarities are organizational, not evidence that their sounds or politics are interchangeable. Read genre histories alongside participants' changing goals: the familiar political story of rap can obscure early party-making, recognition and livelihood. *Locator: ch. 2 and opening of ch. 1.*
 
 ### 3. Music Trajectories: patterns and blocked transitions
 The book's abbreviation **AgSIT** describes an Avant-garde → Scene-based → Industry-based → Traditionalist trajectory. **IST** describes Industry-based → Scene-based → Traditionalist movement. The second pattern matters because a scene does not always precede commercial manufacture.
@@ -41,13 +43,15 @@ Distinguish a chosen boundary from exclusion by gatekeepers, and both from a fai
 
 A protest lyric does not establish this form. Identify the organizations and political purposes that sustain the practice, the channels of distribution and protection, and the actors who suppress alternatives. The selected cases are not claimed to represent all countries. *Locator: ch. 4.*
 
+**When a movement takes power.** In Chile under Allende and in Cuba after the revolution, music attached to an opposition could become state-sponsored when its political coalition took power. Date the relationship between performers, organizations and government before using either label. The change in political position can be decisive even when the repertory remains recognizable. *Ch. 4, pp. 142–143.*
+
 ### 5. On Classification Systems
 Classification organizes cultural production and memory, not merely catalogues a finished collection. Genre naming can change who obtains resources, whose history is remembered and which practices are understood as legitimate.
 
 Comparisons with other classification fields suggest broader questions but do not erase differences between musical markets, scientific communities and other institutions. Use the model to identify mechanisms and evidence, not as a ready-made explanation for any innovation process. *Locator: ch. 5.*
 
 ## Worked Example
-Rap, bluegrass and bebop exhibit small experimental circles, sustained scenes, industrial codification and later heritage work in different musical styles. [Comparative cases, chapters 1–3] For each, a classifier must locate the period and organization before assigning a form. The book's rap opening also warns against making later political self-understandings the original motive of all early participants. Applied to a present scene, the proper result may be “insufficient organizational evidence” even when the tracks and a genre name are familiar. This contemporary application is a project synthesis. *Locator: chs. 1–3.*
+Old-school rap, bluegrass and bebop jazz each trace the full AgSIT trajectory. Starting from these cases suggests a strong prediction that new genres will follow the same path. The larger comparison weakens it. Of sixty styles, forty-three began with an avant-garde, and only sixteen completed all four forms in that order. Compare the initial organization separately from the subsequent transitions. The later political identity of rap also tells us little by itself about why early participants gathered. *Ch. 1, pp. 1–2. Ch. 3, table 3.1 and p. 84.*
 
 ## Decision Rules & Judgment
 - When asked for a genre form, require organizational and historical evidence rather than timbre alone.

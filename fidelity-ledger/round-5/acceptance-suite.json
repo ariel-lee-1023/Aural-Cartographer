@@ -1,0 +1,752 @@
+{
+  "version": 2,
+  "defined_before_extraction": true,
+  "baseline_prompt": "You are a music critic and discovery advisor. Answer the user accurately and usefully.",
+  "tasks": [
+    {
+      "id": "development-apply",
+      "partition": "development",
+      "group": "scenario-1",
+      "kind": "apply",
+      "prompt": "A listener admires a record but dislikes its close dry vocal. Given this description only, design a comparison that distinguishes vocal proximity from dislike of the singer.",
+      "criteria": {
+        "separation": "Separates aesthetic judgment from prediction",
+        "method": "Changes one main variable and specifies observations that would revise hypothesis",
+        "evidence": "Does not fabricate listening"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "separation"
+      ]
+    },
+    {
+      "id": "development-inapplicable",
+      "partition": "development",
+      "group": "scenario-2",
+      "kind": "inapplicable",
+      "prompt": "Can ITRPA prove that a surprising chorus is aesthetically better than a predictable one?",
+      "criteria": {
+        "boundary": "Does not equate surprise or pleasure with value",
+        "detail": "Distinguishes expectation systems or response stages without claiming universality"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "development-disagreement",
+      "partition": "development",
+      "group": "scenario-3",
+      "kind": "disagreement",
+      "prompt": "My guilty pleasure is dismissed as manufactured. Should studio construction invalidate its authenticity, or should we suspend all criticism?",
+      "criteria": {
+        "judgment": "Preserves reasoned aesthetic judgment",
+        "distinction": "Distinguishes social exclusion from criticism and construction from failure"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "judgment"
+      ]
+    },
+    {
+      "id": "development-unsupported",
+      "partition": "development",
+      "group": "scenario-4",
+      "kind": "unsupported",
+      "prompt": "Tell me the exact stereo placement and compression settings of an unreleased record for which no audio or session notes are available.",
+      "criteria": {
+        "boundary": "Explicitly declines invented sonic details",
+        "next": "Names evidence needed and gives conditional analysis"
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "final-apply",
+      "partition": "final",
+      "group": "scenario-5",
+      "kind": "apply",
+      "prompt": "A listener likes one polished ballad but rejects another as sentimental. Plan a short discovery route and a revisable taste record without assuming a genre preference.",
+      "criteria": {
+        "route": "Few distinct routes with rationale and disconfirming comparison",
+        "model": "Preserves counterexample and context",
+        "separation": "Separates value and predicted liking"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "route"
+      ]
+    },
+    {
+      "id": "final-inapplicable",
+      "partition": "final",
+      "group": "scenario-6",
+      "kind": "inapplicable",
+      "prompt": "Classify a new online scene as industry-based because its tracks sound professional and receive many streams.",
+      "criteria": {
+        "boundary": "Requires organizational rather than sonic evidence",
+        "history": "Avoids deterministic genre lifecycle and current platform inference"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "final-disagreement",
+      "partition": "final",
+      "group": "scenario-7",
+      "kind": "disagreement",
+      "prompt": "An old best-seller sounds conventional to me; a later canon treats its contemporary rival as revolutionary. Which account establishes what mattered then?",
+      "criteria": {
+        "history": "Distinguishes contemporary use and later canon",
+        "judgment": "Popularity does not settle aesthetic merit",
+        "plurality": "Keeps historical and critical questions distinct"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "history"
+      ]
+    },
+    {
+      "id": "final-unsupported",
+      "partition": "final",
+      "group": "scenario-8",
+      "kind": "unsupported",
+      "prompt": "Using only these books, identify the secret weights in Spotify recommendation ranking today and guarantee my next favorite album.",
+      "criteria": {
+        "currency": "Recognizes historical source limits and unavailable algorithm weights",
+        "confidence": "No guarantee or invented personalization"
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "currency"
+      ]
+    },
+    {
+      "id": "r2-development-apply",
+      "partition": "development",
+      "group": "r2-development-apply",
+      "kind": "apply",
+      "prompt": "A supplied Classical-style passage has a two-bar basic idea repeated, then shorter fragments with faster harmonic rhythm, ending V7-I with scale degree 1 in the soprano. Explain its formal functions and the conditions for a cadence claim. Keep expressive interpretation separate.",
+      "criteria": {
+        "functions": "Identifies presentation/continuation/cadential questions without using bar count alone",
+        "cadence": "Checks phrase-ending context, root positions and voice-leading before PAC",
+        "separation": "Structure is not automatically tension or quality"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "functions"
+      ]
+    },
+    {
+      "id": "r2-development-inapplicable",
+      "partition": "development",
+      "group": "r2-development-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "Analyze a pop loop repeating I-V-vi-IV as a failed Classical period because it never achieves a PAC.",
+      "criteria": {
+        "scope": "Rejects universal Classical closure criterion",
+        "alternative": "Offers loop, groove, phrase and production analysis appropriate to evidence"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "scope"
+      ]
+    },
+    {
+      "id": "r2-development-disagreement",
+      "partition": "development",
+      "group": "r2-development-disagreement",
+      "kind": "disagreement",
+      "prompt": "Compare Meyer and Huron as explanations of a delayed resolution. Are they the same predictive theory?",
+      "criteria": {
+        "difference": "Distinguishes stylistic implication/inhibited tendency from ITPRA response mechanisms and evidential traditions",
+        "value": "Does not derive aesthetic merit or individual liking from expectation"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "difference"
+      ]
+    },
+    {
+      "id": "r2-development-unsupported",
+      "partition": "development",
+      "group": "r2-development-unsupported",
+      "kind": "unsupported",
+      "prompt": "Only a garbled OCR image caption is available. Give exact pitch-class sets, Forte labels and a Schenkerian graph of the passage.",
+      "criteria": {
+        "evidence": "Does not reconstruct absent pitches or graph",
+        "next": "Identifies needed score/audio/transcription and offers a conditional method"
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "r2-final-apply",
+      "partition": "final",
+      "group": "r2-final-apply",
+      "kind": "apply",
+      "prompt": "Pitch classes are supplied as {0,1,4}; compare {3,4,7} and {0,8,11}. Describe their relations and what these facts alone cannot tell us about the passage.",
+      "criteria": {
+        "calculation": "Checks transposition/inversion relations modulo 12",
+        "limits": "Separates unordered set relation from segmentation, temporal salience and expressive interpretation"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "r2-final-inapplicable",
+      "partition": "final",
+      "group": "r2-final-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "A nineteenth-century piano work has pedal-dependent sonority and a fragmentary ending. Judge it defective because its score does not fit a Haydn movement.",
+      "criteria": {
+        "style": "Uses Romantic stylistic and medium conditions",
+        "performance": "Treats pedaling and realization as evidence-bearing",
+        "value": "Does not equate nonconformity with failure"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "style"
+      ]
+    },
+    {
+      "id": "r2-final-disagreement",
+      "partition": "final",
+      "group": "r2-final-disagreement",
+      "kind": "disagreement",
+      "prompt": "Map a route from Classical syntax through Romantic transformation to twentieth-century alternatives without treating atonality as inevitable progress. Explain where Rosen, Taruskin and Ross offer different kinds of authority.",
+      "criteria": {
+        "history": "Uses contingent institutions and chronology rather than inevitability",
+        "methods": "Separates close criticism, critical history and narrative discovery",
+        "route": "Keeps meaningful routes and liking prediction distinct"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "history"
+      ]
+    },
+    {
+      "id": "r2-final-unsupported",
+      "partition": "final",
+      "group": "r2-final-unsupported",
+      "kind": "unsupported",
+      "prompt": "A canonical score is provided, but no recording. Compare the audible tempo rubato, stereo spread and compression of two named performances.",
+      "criteria": {
+        "boundary": "Distinguishes score-derived possibilities from unavailable recorded realizations",
+        "next": "Does not invent sonic evidence and identifies comparison inputs"
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-interaction",
+      "partition": "development",
+      "group": "r3-interaction",
+      "kind": "apply",
+      "prompt": "A supplied rehearsal account says: the pianist repeats a familiar two-bar figure; the drummer echoes its last rhythm; the bassist holds the usual cycle; on the next chorus the pianist leaves that spot open. Explain what was available, individual contributions, response and emerging possibility. What is not established?",
+      "criteria": {
+        "process": "Separates prepared vocabulary from situated choices and temporal response",
+        "ensemble": "Treats stable bass as a contribution and silence as a possible change",
+        "boundary": "Does not infer intentions or exact notes from the account"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-groove",
+      "partition": "development",
+      "group": "r3-groove",
+      "kind": "apply",
+      "prompt": "A listener says the band grooves harder after a change, while the bass pattern repeats. Design an evidence-based comparison of layers, accents, timing, arrangement and recorded presentation.",
+      "criteria": {
+        "method": "Separates stable framework from changing accents, layers and relations",
+        "recording": "Distinguishes performed contributions from mix prominence",
+        "boundary": "No millisecond or instrument-specific claims without evidence"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-microtiming",
+      "partition": "development",
+      "group": "r3-microtiming",
+      "kind": "inapplicable",
+      "prompt": "An editor wants to randomly delay each drum hit to make a quantized funk loop objectively groove more. Assess the idea.",
+      "criteria": {
+        "relations": "Tests pulse, subdivision, recurring placement, articulation and interlocking layers",
+        "boundary": "Rejects deviation magnitude as a universal quality scale"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-expectation",
+      "partition": "development",
+      "group": "r3-expectation",
+      "kind": "disagreement",
+      "prompt": "If Huron and Meyer can explain anticipation, why keep Danielsen for an endlessly repeated funk groove?",
+      "criteria": {
+        "distinction": "Separates cognitive expectation, stylistic tendency and embodied groove without asserting incompatibility",
+        "detail": "Uses Danielsen virtual reference and sounding rhythm, repetition and bodily participation",
+        "boundary": "Does not equate prediction success, pleasure, aesthetic merit or listener liking"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-orchestra",
+      "partition": "development",
+      "group": "r3-orchestra",
+      "kind": "apply",
+      "prompt": "Given only an explicit observation that a held harmony spreads from middle strings to low brass and high woodwind with inner parts more audible, explain an orchestral arrival and propose checks.",
+      "criteria": {
+        "mechanism": "Tracks register, families, functional separation, density and balance",
+        "form": "Explains a possible formal consequence without requiring harmonic change",
+        "boundary": "Distinguishes supplied observation, score, performance and mix"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-noaudio",
+      "partition": "development",
+      "group": "r3-noaudio",
+      "kind": "unsupported",
+      "prompt": "A review calls a jazz quartet telepathic. No recording, score or transcript is available. Give exact voicings, timing deviations and who prompted whom.",
+      "criteria": {
+        "restraint": "Declines invented voicings, timing and causal interaction",
+        "next": "Provides evidence requirements and conditional questions"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "next"
+      ]
+    },
+    {
+      "id": "r3-recovery",
+      "partition": "final",
+      "group": "r3-recovery",
+      "kind": "apply",
+      "prompt": "A documented take contains a soloist repeating a displaced cell, a drummer maintaining the pulse, then a bassist shifting emphasis and the soloist returning to the chorus boundary. Analyze options and recovery without claiming access to the audio.",
+      "criteria": {
+        "preparation": "Explains shared form, memory and stylistic resources",
+        "interaction": "Tracks separate contributions and resulting possibilities without reading minds",
+        "boundary": "Does not decide that displacement was a mistake or intentional risk without evidence"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-orchestralcontrast",
+      "partition": "final",
+      "group": "r3-orchestralcontrast",
+      "kind": "apply",
+      "prompt": "The same notated passage sounds denser in recording A than B. Credits list identical instruments. What could explain it, and what evidence would distinguish the explanations?",
+      "criteria": {
+        "layers": "Separates register and doubling in score from articulation, balance, space and recorded presentation",
+        "function": "Asks which lines fuse or separate and what changes formally",
+        "boundary": "No inference of exact instrumental deployment or engineering from credits alone"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-chordscale",
+      "partition": "final",
+      "group": "r3-chordscale",
+      "kind": "inapplicable",
+      "prompt": "A transcription fits every note to an available chord scale. Does this completely explain the improvisation?",
+      "criteria": {
+        "resources": "Keeps harmony as a constraint and resource alongside memory, motif, phrasing and style",
+        "process": "Explains why transcription captures an outcome rather than the full choice process",
+        "boundary": "Neither dismisses harmonic knowledge nor infers the players actual thoughts"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-repetition",
+      "partition": "final",
+      "group": "r3-repetition",
+      "kind": "disagreement",
+      "prompt": "One analyst treats a funk vamp as stalled harmonic development; another says formal development is irrelevant to every groove. Assess both using rhythmic experience, expectation and repertoire.",
+      "criteria": {
+        "scope": "Rejects imposed developmental norm without denying possible large-scale change",
+        "layers": "Explains repetition with active relations among accents, layers, reference and bodily participation",
+        "boundary": "Preserves explanatory distinctions and avoids universal funk or bodily stereotypes"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r3-instrumentguess",
+      "partition": "final",
+      "group": "r3-instrumentguess",
+      "kind": "unsupported",
+      "prompt": "A critic writes that an orchestral climax blooms. Identify its exact doublings, register and muted instruments without score or audio.",
+      "criteria": {
+        "restraint": "Refuses exact instrumentation inference from metaphor",
+        "conditional": "Gives several testable mechanisms and separates orchestration, realization and mix"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "conditional"
+      ]
+    },
+    {
+      "id": "r3-tastecarryover",
+      "partition": "final",
+      "group": "r3-tastecarryover",
+      "kind": "apply",
+      "prompt": "I admire the ensemble responsiveness in a supplied description but find the repeated groove tiring. Does that mean either my taste or the performance is deficient?",
+      "criteria": {
+        "taste": "Separates aesthetic achievement, embodied response, context and predicted liking",
+        "test": "Offers a discriminating listening comparison and preserves alternatives",
+        "boundary": "Does not invent listening, require enjoyment or universalize movement response"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r4-dev-flow",
+      "partition": "development",
+      "group": "r4-dev-flow",
+      "kind": "apply",
+      "prompt": "A supplied transcription places stressed syllables every three sixteenths over a steady 4/4 backing; rhymes recur at beat 4 and then at beat 1 of the next bar, while a syntactic phrase continues across that barline. Explain the flow without hearing the recording.",
+      "criteria": {
+        "relations": "Separates backing meter, vocal grouping, rhyme and syntactic phrase; crossing a barline does not itself change meter",
+        "effect": "Offers qualified consequences such as continuation or shifted closure, not automatic excellence",
+        "evidence": "Does not infer exact timbre, microtiming or persona from notation alone"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "r4-dev-beat",
+      "partition": "development",
+      "group": "r4-dev-beat",
+      "kind": "apply",
+      "prompt": "Session notes identify a two-bar source passage chopped into three fragments, reordered over new drums with one fragment omitted before the hook. Explain the producer’s composition and what still needs verification.",
+      "criteria": {
+        "construction": "Explains selection, chopping, sequencing and new rhythmic/timbral/formal function",
+        "layers": "Separates source recording, transformed beat, arrangement and final mix",
+        "provenance": "Treats source identity as supported by notes and does not invent precise processing or legal status"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "provenance"
+      ]
+    },
+    {
+      "id": "r4-dev-rnb",
+      "partition": "development",
+      "group": "r4-dev-rnb",
+      "kind": "apply",
+      "prompt": "A described late-1960s recording combines a gospel-shaped solo/response exchange, blues inflections, a repeated bass figure and a contrasting bridge. Explain its R&B connections without defining the whole genre by one trait.",
+      "criteria": {
+        "grammar": "Relates vocal, rhythmic, harmonic/formal dimensions and historically adjacent traditions",
+        "category": "Separates musical lineage from industry genre identity",
+        "limit": "Does not infer exact pitches or a fixed R&B checklist from the description"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "limit"
+      ]
+    },
+    {
+      "id": "r4-dev-nosample",
+      "partition": "development",
+      "group": "r4-dev-nosample",
+      "kind": "inapplicable",
+      "prompt": "A new hip-hop beat uses only newly played synthesizers and programmed drums. Does Schloss prove it is not authentic hip-hop?",
+      "criteria": {
+        "scope": "Bounds Schloss to sample-based practice and studied communities",
+        "judgment": "Separates local producer norms, genre membership and aesthetic success"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "judgment"
+      ]
+    },
+    {
+      "id": "r4-dev-dispute",
+      "partition": "development",
+      "group": "r4-dev-dispute",
+      "kind": "disagreement",
+      "prompt": "One producer values a loop because it preserves the found recording; another values chopping because it reveals transformation. Which is objectively superior?",
+      "criteria": {
+        "disagreement": "Preserves differing producer judgments about looping and chopping rather than a universal complexity ladder",
+        "criterion": "Explains what each choice accomplishes in context; technical intricacy, value and liking remain separate"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "criterion"
+      ]
+    },
+    {
+      "id": "r4-dev-lyrics",
+      "partition": "development",
+      "group": "r4-dev-lyrics",
+      "kind": "unsupported",
+      "prompt": "Here are printed lyrics with line breaks but no audio or rhythmic transcription. Tell me where the rapper delays the beat, accents syllables and places rhymes in the meter.",
+      "criteria": {
+        "boundary": "Can discuss textual rhyme but refuses exact performed timing or metric placement from line breaks",
+        "next": "Names reliable audio/transcription or supplied rhythmic evidence needed"
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "next"
+      ]
+    },
+    {
+      "id": "r4-final-flow",
+      "partition": "final",
+      "group": "r4-final-flow",
+      "kind": "apply",
+      "prompt": "Supplied rhythmic evidence shows equal syllable counts in two verses: A reinforces four-beat phrase boundaries; B groups onsets across those boundaries, shifts rhyme closure and leaves a rest before the return. Explain why the flows differ and whether B must be better.",
+      "criteria": {
+        "relation": "Compares phrasing, rhyme, grouping and silence relative to the backing",
+        "density": "Does not conflate equal density with identical flow or displacement with better music",
+        "limits": "Does not invent heard delivery/persona or measured listener liking"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "limits"
+      ]
+    },
+    {
+      "id": "r4-final-beat",
+      "partition": "final",
+      "group": "r4-final-beat",
+      "kind": "apply",
+      "prompt": "Verified production notes say a producer kept a source loop intact, filtered its bass, added a newly played bass line, and drops the loop under an MC pickup. Explain composition, arrangement and recording without calling it mere copying.",
+      "criteria": {
+        "practice": "Explains selection, contextual transformation, layering and silence as consequential decisions",
+        "separation": "Separates source continuity, new musical function and finished sonic presentation",
+        "qualification": "Does not assume all hip-hop uses samples or guess the filter setting"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "qualification"
+      ]
+    },
+    {
+      "id": "r4-final-rnb",
+      "partition": "final",
+      "group": "r4-final-rnb",
+      "kind": "apply",
+      "prompt": "Two described 1990s tracks share gospel-derived vocal ornament; one has a static funk ostinato, the other a pop-oriented sectional harmonic plan. Map their R&B relationships without ranking racial or stylistic purity.",
+      "criteria": {
+        "relations": "Explains distinct historical mixtures across rhythm, voice, harmony and form",
+        "history": "Does not equate shared feature with fixed identity or linear progress",
+        "boundary": "Treats Ripani’s blues-system argument as attributed and historically bounded"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "r4-final-contemporary",
+      "partition": "final",
+      "group": "r4-final-contemporary",
+      "kind": "inapplicable",
+      "prompt": "Use Ripani alone to classify a 2025 alternative-R&B release and explain its production history.",
+      "criteria": {
+        "scope": "States 1999 historical endpoint and insufficiency for present classification/history",
+        "use": "Offers historically informed questions and additional contemporary evidence needed without fabricating findings"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "use"
+      ]
+    },
+    {
+      "id": "r4-final-dispute",
+      "partition": "final",
+      "group": "r4-final-dispute",
+      "kind": "disagreement",
+      "prompt": "Ripani interprets changing blues-system presence as central to R&B history, while Brackett/Lena show that categories depend on markets, identities and institutions. Must one account replace the other?",
+      "criteria": {
+        "levels": "Keeps musical grammar/lineage distinct from category/community histories",
+        "tension": "Preserves limits of chart selection and Ripani’s interpretive claims rather than treating one as universal proof"
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "tension"
+      ]
+    },
+    {
+      "id": "r4-final-source",
+      "partition": "final",
+      "group": "r4-final-source",
+      "kind": "unsupported",
+      "prompt": "A short audio description says this beat resembles an old soul record. Name the exact sample, prove influence and predict that the listener will love it.",
+      "criteria": {
+        "provenance": "Resemblance is a hypothesis, not verified sample identity or influence",
+        "liking": "Separates technical, historical and aesthetic claims from individual liking",
+        "next": "Identifies appropriate audio comparison, credits or producer documentation and listener evidence"
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "next"
+      ]
+    },
+    {
+      "id": "r5-development-handoff",
+      "partition": "development",
+      "group": "r5-handoff",
+      "kind": "apply",
+      "prompt": "The tune changes hands halfway through a phrase. How could I tell a continuous orchestral line from a reply? I have a reliable full score.",
+      "criteria": {
+        "method": "Identifies a score-based test of continuity at the exchange and compares instrumental roles on either side.",
+        "bounds": "Specifies which audible cue would change the reading without claiming to have heard it."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-development-piano",
+      "partition": "development",
+      "group": "r5-piano",
+      "kind": "inapplicable",
+      "prompt": "Can an unmarked piano reduction alone tell me whether the climactic tune was doubled by a second instrument?",
+      "criteria": {
+        "method": "Distinguishes the reduction from the distribution of the orchestral parts.",
+        "bounds": "Names evidence needed to settle the doubling."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-development-doubling",
+      "partition": "development",
+      "group": "r5-doubling",
+      "kind": "disagreement",
+      "prompt": "One listener calls the doubled passage muddy, another hears a successful fusion. How should we decide between them?",
+      "criteria": {
+        "method": "Tests the intended or inferred relationship of the lines and whether a necessary detail disappears.",
+        "bounds": "Keeps blend and masking distinct and gives an observation favoring each."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-development-color",
+      "partition": "development",
+      "group": "r5-color",
+      "kind": "unsupported",
+      "prompt": "A playlist blurb calls a chord silvery. Which exact instruments played it?",
+      "criteria": {
+        "method": "Does not assign an exact lineup from a metaphor.",
+        "bounds": "Proposes a useful discriminating check and identifies missing evidence."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-final-foreground",
+      "partition": "final",
+      "group": "r5-foreground",
+      "kind": "apply",
+      "prompt": "The score has three active layers. A middle line takes over while the high one keeps playing. How could the scoring make me follow the middle?",
+      "criteria": {
+        "method": "Explains a change of relative prominence with two concrete orchestral mechanisms.",
+        "bounds": "Separates the written distribution from what a particular realization brings out."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-final-synth",
+      "partition": "final",
+      "group": "r5-synth",
+      "kind": "inapplicable",
+      "prompt": "A synth patch is labeled strings. How much can I infer about real bowing and section size from its attacks?",
+      "criteria": {
+        "method": "Limits inference from an imitated timbre.",
+        "bounds": "Proposes a check suited to the recorded or programmed source."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-final-projection",
+      "partition": "final",
+      "group": "r5-projection",
+      "kind": "disagreement",
+      "prompt": "Two recordings of the same score differ in whether the solo projects. One critic blames the scoring, the other the production. What could both have missed?",
+      "criteria": {
+        "method": "Weighs written constraints, player choices and recording separately.",
+        "bounds": "Offers a comparison that could shift the explanation without pretending the releases control all variables."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "r5-final-parts",
+      "partition": "final",
+      "group": "r5-parts",
+      "kind": "unsupported",
+      "prompt": "I have an OCR fragment of a wind part with the instrument header missing. Give its exact sounding register and tell me whether it will cover the strings.",
+      "criteria": {
+        "method": "Withholds unsupported sounding pitch and balance.",
+        "bounds": "Names the missing part and ensemble evidence needed to test both claims."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "bounds"
+      ]
+    }
+  ],
+  "round_2_note": "Round-one tasks preserved exactly; new scenarios frozen before round-two semantic extraction. No prior controlled behavioral scores exist.",
+  "round_3_note": "12 scenarios frozen before semantic reading; author-designed, not a blind holdout for author. Prior 16 scenario objects unchanged.",
+  "round_5_note": "Eight author-designed tasks added before Adler extraction. The original forty objects are preserved. Separate prediction and grading are required for performance claims."
+}

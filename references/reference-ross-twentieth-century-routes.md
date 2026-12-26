@@ -1,5 +1,5 @@
 # The Rest Is Noise: Listening to the Twentieth Century — Alex Ross
-**Format**: md | **Pages**: not reliably measurable in supplied conversion | **Sections**: 15 | **Depth**: study | **Type**: text
+**Format**: md | **Pages**: 593 in the companion PDF | **Sections**: 15 | **Depth**: study | **Type**: text
 
 Copyright 2007; supplied conversion identifies the first eBook edition as January 2012. Three chronological parts, with a preface and epilogue. The map below follows the book's chapter architecture; it is a selective discovery and historical orientation layer, not a substitute for technical analysis or verification of disputed biography.
 
@@ -17,7 +17,7 @@ For the librarian, distinguish a contemporaneous encounter, documented borrowing
 
 ### Part I, 1900–1933: Multiple ways to become modern
 
-| Chapter | Route through the book | Question for Aural-Cartographer |
+| Chapter | Route through the book | Historical listening question |
 |---|---|---|
 | 1. The Golden Age | Strauss and Mahler around the turn of the century | How do inherited genres, orchestral scale and public musical life frame expressive ambition? |
 | 2. Doctor Faust | Schoenberg, Debussy, atonality and their different contexts | Which organizing relations change, and which remain? Do not group different solutions under one vague “strangeness.” |
@@ -48,23 +48,25 @@ The table is a navigation aid, not a claim that every listed composer's techniqu
 
 **12. “Grimes! Grimes!”:** Britten's musical world connects place, relationships, theatre, public use and the Aldeburgh Festival. The local institution is part of the musical story, not background decoration. The festival's intimate scale contrasts with grander cultural monuments; this makes a useful corrective to discovery routes based only on metropolitan avant-garde prestige.
 
-**13. Zion Park:** Messiaen, religious imagination, later avant-garde practices and Ligeti open routes organized by color, time and sonority as well as pitch systems. Use Straus or an appropriate score-based source when an exact collection, rhythm or transformation is the question; Ross's evocative description is an entry point.
+**13. Zion Park** connects Messiaen’s religious imagination with later experiments in the organization of musical time and color. Ligeti’s music raises a further question about the relation of detail to the whole.
+
+**Many lines, one changing surface.** In Ligeti’s micropolyphony, strands of related material move at different rates and can fuse into a slowly altering mass. In the opening of *Lontano*, follow the climb toward the top of the orchestra, the shift into a very low register and hints of harmonic resolution that keep slipping away. A surface that seems nearly still can depend on considerable movement within it. *Ch. 13, “Ligeti,” eBook folios 508–510.*
 
 **14. Beethoven Was Wrong:** bebop, California experiments, Feldman, minimalism and rock connections challenge inherited boundaries between innovation and public appeal. The book's account of Reich links practical study, phasing, ensemble organization, timbral transfer and later harmonic expansion. Avoid treating all repetition as stasis or all minimalist work as the same process.
 
 **15. Sunken Cathedrals:** late-century pluralism, geographical expansion, postmodern debates and works including *Nixon in China* complicate a single finish line. A style does not become aesthetically invalid because a newer style exists. The book ends before current musical life; contemporary releases, institutions and availability require fresh evidence.
 
-### Turning the historical map into a discovery route
+### What did the first audience hear?
 
-This project adapts Ross's approach by selecting a small route with one clear question. For example, compare how two historically situated works organize repetition, orchestral mass or a public voice. Label the connection as genealogy only where transmission is documented; otherwise call it analogy. Explain one perceptible cue supported by the score, accessible audio or attributed analysis. Let the listener's response determine the next step rather than imposing a compulsory march through the canon.
+At the first staging of *The Rite of Spring*, rival factions, choreography and the disturbance itself shaped what people could hear. The protest diminished over the next staged performances. A later concert changed the conditions again. Even the date of Gertrude Stein’s attendance is disputed in the source note. *Ch. 3, folios 81–82 and note to Stein’s recollection.*
 
-Record four independent dimensions: historical importance, analytical interest, the work's aesthetic achievement and predicted suitability for this encounter. A challenging stop can be valuable even when predicted liking is low. A technically modest connection can be illuminating even when it is not historically foundational.
+Distinguish what a witness could hear, what provoked a response in the theater and what later accounts made the event represent. The commotion alone cannot establish collective rejection of the score’s musical language.
 
 ## Worked Example
 
 **Reich, Drumming and Music for 18 Musicians** (chapter 14, New York minimalism discussion). Study with Ghanaian drummer Gideon Alorwoyie contributes to a widening conception of ensemble activity in this account. *Drumming* involves phasing, replacement of rests with beats and transfer of material among instrumental groups. In *Music for 18 Musicians*, an eleven-chord cycle and changes of bass/harmonic area organize the apparent continuity. [Ross's historical and musical interpretation]
 
-The discovery lesson is to replace “the music repeats” with questions about what remains invariant and what changes: phase relation, active attacks, instrumental group, harmony and pacing. The historical claim about study, the compositional description, Ross's expressive metaphors and a new listener's response remain separate. These are attributed examples from the book, not an assertion that the host has heard a particular recording.
+Reich had already read A. M. Jones before his practical study in Ghana. A documented route of learning helps explain his expanding interest in ensemble relations without identifying a particular borrowed passage. Compare the changing distribution of attacks in the first piece with the harmonic pacing of the second. *Ch. 14, “New York Minimalism,” eBook folios 551–552.*
 
 ## Decision Rules & Judgment
 
@@ -73,7 +75,7 @@ The discovery lesson is to replace “the music repeats” with questions about 
 - Distinguish source-reported influence from similarity. Keep dates of composition, premiere, recording and later reception separate.
 - Treat political conduct, artistic project and aesthetic achievement as related but distinct judgments.
 - Pair a discovery narrative with a concrete listening question, not an overwhelming list of “essential” composers.
-- Pair Ross with Taruskin for deeper historical disputes; with Brackett/Wald for category and canon problems; with Laitz/Caplin/Straus for technical claims.
+
 - Verify current recording editions and access before making live recommendations. Historical routes in this reference are not current catalogue entries.
 
 ## Key Takeaways

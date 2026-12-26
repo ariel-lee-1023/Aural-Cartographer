@@ -28,12 +28,14 @@ Tonal analysis joins melody, counterpoint, harmony, rhythm and hearing. A chord 
 - **Six-four chords:** separate passing, pedal/neighboring, arpeggiating and cadential uses. A cadential six-four generally elaborates dominant through accented 6–5 and 4–3 motion over the dominant bass; its tonic-triad pitch content does not make it a stable tonic arrival. Arpeggiating six-fours can belong to one sustained root-position harmony rather than constitute new functional chords. Source: chapter 11, especially pp. 303–311.
 - **Phrase extension and embedded models:** distinguish the local completion from the larger progression in which it participates. An interior cadence can be real without ending the whole theme; conversely, prolongation can make many surface chords serve one phase.
 
+**Elision or extension?** A passing seventh in the bass can turn a cadential dominant into a third-inversion seventh chord that leads to a first-inversion tonic. Follow what becomes of the expected boundary. In Mozart’s K. 114 the seam between potential phrases dissolves into one longer phrase. In the *Magic Flute* quintet, renewed approaches to the same close intensify and postpone it. These are the respective senses of phrase elision and cadential extension in this discussion. *Ch. 11, ex. 11.12A–B, pp. 312–314.*
+
 ### Part 4, chapters 13–17: More than a chain of chord roots
 
 - **Submediant and mediant:** vi/VI may bridge tonic and pre-dominant, substitute for an expected tonic or participate in a sequence; iii/III can participate in arpeggiation and fifth-related progressions. Determine role from the whole progression. Do not infer deceptive cadence from every V–vi motion.
 - **Back-relating dominant (BRD):** a dominant can prolong a preceding tonic without resolving to a following tonic. In the Bach example, the later pre-dominant and structural dominant are decisive: treating the earlier V as structural would obscure that trajectory. The idea also applies to a half-cadence boundary at a deeper level in the cited analysis. Preserve the analytical level; do not use BRD to declare that any V before ii is irrelevant. Source: chapter 14, pp. 372–374.
 - **Period:** coordinate melodic comparison with harmonic contrast between an antecedent and a more conclusive consequent. State cadence types and keys before choosing a period label. Similar melodic openings alone do not prove a period.
-- **Sentence, double period and modified period:** phrase length and repetition patterns provide clues, while continuation and closure determine how those clues work. These are specific tonal designs, not the only viable organizations of musical time. For the stricter Classical formal-function account, use Caplin rather than silently mixing terminology.
+- **Sentence, double period and modified period:** phrase length and repetition patterns provide clues, while continuation and closure determine how those clues work. These are specific tonal designs, not the only viable organizations of musical time.
 - **Harmonic sequence:** identify a model and the interval/rhythm of its repetitions; distinguish a diatonic sequence, which adjusts interval quality to the key, from chromatic versions. State the span and destination. Sequential coherence can temporarily outrank local chord-by-chord functionality, but its entrance and exit still matter.
 
 ### Parts 5–6, chapters 18–24: Chromaticism with a destination
@@ -50,13 +52,15 @@ Tonal analysis joins melody, counterpoint, harmony, rhythm and hearing. A chord 
 
 - **Ternary, rondo and sonata:** identify return, contrast, tonal plan and the transformations that make a return significant. A sonata exposition establishes a tonal departure; recapitulation changes the tonal consequences of returning material. Merely finding two tunes or A–B–A is inadequate.
 - **Nineteenth-century harmonic tendencies:** third-related tonal paths, augmented-triad/diminished-seventh symmetries and chromatic sequences can weaken the directional asymmetries of ordinary diatonic relations. Explain the particular progression; do not turn the textbook's historical trajectory into an inevitable collapse of tonality. Symmetric pitch resources can still support a center through register, duration or emphasis.
-- **Twentieth-/twenty-first-century resources:** vestiges of common practice coexist with noncentric, atonal, rhythmic and ordered pitch-class procedures. Stop importing tonic/dominant roles when the evidence no longer supports them. Use Straus for post-tonal operations and keep pitch organization distinct from rhythmic, timbral or studio organization.
+- **Twentieth-/twenty-first-century resources:** vestiges of common practice coexist with noncentric, atonal, rhythmic and ordered pitch-class procedures. Stop importing tonic/dominant roles when the evidence no longer supports them.
+
+**Test a return by following the next theme.** A return of the opening theme outside the tonic may be a false recapitulation within the development. It may also launch the recapitulation itself. In Mozart’s K. 545, beginning in the subdominant lets a rise of a fifth bring the second thematic area to the tonic. Trace the destination and the following continuation before assigning the boundary. *Ch. 27, “Harmonic Anomalies,” ex. 27.6.*
 
 ## Worked Example
 
 **Tonicization is not automatically modulation.** In Example 19.6, pp. 467–469, Beethoven's Violin Sonata in A, Op. 12 No. 2, contrasts with Haydn's E-minor Piano Sonata Hob. XVI:34. In the Beethoven analysis, local tonicizations lie inside the larger I–ii–IV–V–I progression; the strong cadence comes at the end of the excerpt. In the Haydn, a PAC in G at measures 7–8 and continuation there at measure 9 support a temporarily established new key. The larger E-minor relation remains intelligible.
 
-The procedure is to hear/inspect the bass and melody, locate cadential confirmation, test what follows, then distinguish the local key from the larger tonal plan. This source example does not license declaring every long tonicization a modulation. In a recorded song, use the same question about local versus global organization, then check whether groove, phrase placement or production gives the event a salience that a harmonic reduction omits.
+Inspect the bass and melody at the proposed cadence, then follow the next phrase. The strength of the arrival and the music’s continued commitment to the key matter more here than the duration of the preceding tonicization.
 
 ## Decision Rules & Judgment
 

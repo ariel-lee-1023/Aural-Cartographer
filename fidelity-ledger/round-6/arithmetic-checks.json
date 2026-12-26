@@ -1,0 +1,74 @@
+{
+  "method": "Independent recomputation from the stated definitions. Synthetic counts only. No audio observations or model predictions.",
+  "straus": {
+    "pitch_class_subsets": 4096,
+    "transformations_per_subset": 24,
+    "verified_intersection_counts": 98304,
+    "worked_example_vector_and_non_equivalence": true
+  },
+  "ohriner": {
+    "occupied_counts": [
+      [
+        4,
+        8,
+        4,
+        8
+      ],
+      [
+        6,
+        6,
+        6,
+        6
+      ]
+    ],
+    "mean_occupancy": [
+      6,
+      6
+    ],
+    "mean_absolute_change": [
+      4,
+      0
+    ],
+    "circular_mean_of_14_and_2_mod_16": 0
+  },
+  "ripani": {
+    "unit": "pairs of repetition count and percent of the track in each discrete section",
+    "examples": [
+      [
+        [
+          3,
+          7
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      [
+        [
+          3,
+          10
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      [
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          15
+        ]
+      ]
+    ],
+    "eligible_percentages": [
+      0,
+      10,
+      25
+    ]
+  }
+}

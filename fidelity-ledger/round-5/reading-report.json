@@ -1,0 +1,34 @@
+{
+  "adler": {
+    "unique_lines": 1916,
+    "repeated_lines": 95,
+    "input_tokens": 28625,
+    "unresolved": [],
+    "coverage_fraction": 0.07680590074561051,
+    "budget_alert": false
+  },
+  "delmar": {
+    "unique_lines": 27,
+    "repeated_lines": 0,
+    "input_tokens": 1098,
+    "unresolved": [],
+    "coverage_fraction": 0.002104278700023381,
+    "budget_alert": false
+  },
+  "moore": {
+    "unique_lines": 7,
+    "repeated_lines": 0,
+    "input_tokens": 1749,
+    "unresolved": [],
+    "coverage_fraction": 0.0014144271570014145,
+    "budget_alert": false
+  },
+  "zak": {
+    "unique_lines": 21,
+    "repeated_lines": 0,
+    "input_tokens": 3840,
+    "unresolved": [],
+    "coverage_fraction": 0.005801104972375691,
+    "budget_alert": false
+  }
+}

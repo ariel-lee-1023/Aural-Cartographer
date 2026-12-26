@@ -46,7 +46,7 @@ Use a preliminary map to expose questions: ambiguous key, unexpected boundary, r
 
 Comparison requires a common question and comparable representational choices. Counts of intervals or surface traits across cultures can obscure the roles those events play in each system. Distributions of isolated features differ from underlying relationships and transformation rules. [Discussion of Blacking's Venda-song work] Do not infer cultural kinship from a matching scale inventory.
 
-For a version comparison, hold the composition or passage constant where possible, then distinguish changes in performance, arrangement and recorded realization. That application extends Cook's discipline using Moore and Zak; it is not a method of recording analysis claimed by Cook's book.
+**What did the count assume?** In “Zaodahy” the note suggested by a familiar scale model serves as a departure. The final destination differs both from that note and from the pitch around which the melody frequently turns. Selecting a tonic by frequency settles the definition in advance. Recompute the comparison with another defensible reference point and identify what changes. A second question concerns the sample. Inferring a community’s rules for transforming related songs requires evidence of which songs its members relate. A single item cannot supply that repertory. *Ch. 5, “Zaodahy” and the comparison with Blacking’s work, PDF pp. 203–204, 212–213.*
 
 ### Chapter 6: What does analysis tell us?
 
@@ -59,15 +59,17 @@ For a version comparison, hold the composition or passage constant where possibl
 
 **Starting an analysis** works through Schumann, a canticle and Britten rather than requiring one universal opening procedure. Begin with a question that the available evidence makes concrete; make a preliminary map, test relationships and revise. The map can concern tonal motion, grouping or a conspicuous local pattern. The first successful representation need not become the final explanation.
 
-**Analyzing music in sonata form** compares Beethoven and Berlioz: locate the tonal and thematic events, then ask how the particular movement works instead of measuring it against an inflexible template. Use Caplin for more differentiated formal-function judgments, while recognizing that its question and repertoire boundary are distinct.
+**Analyzing music in sonata form** compares Beethoven and Berlioz: locate the tonal and thematic events, then ask how the particular movement works instead of measuring it against an inflexible template.
 
 **Analyzing serial music** requires identifying and checking ordered relations, then relating them to larger organization. Row discovery does not explain articulation, pacing or character. **Some problem pieces**, including Chopin, Schoenberg and Stockhausen, test where an established lens needs modification or another lens. Difficulty fitting a theory is a reason to inspect the theory–piece relation, not to declare the piece defective.
+
+**Change one feature and listen for what survives.** In the comparisons with Schoenberg’s Op. 19 No. 3, regrouping the same pitches into a waltz still yields a coherent result in Cook’s hearing. Redistributing notes across octaves causes much greater problems. In one passage a new upper part works only if it recedes almost to a resonance. A method that treats the two registral distributions as identical cannot explain that dependence on balance. The variants probe a hearing of this piece. They provide no population estimate of what listeners perceive. *Ch. 10, figs. 168–172, PDF pp. 353–358.*
 
 ## Worked Example
 
 **The opening “Tristan chord”** (chapter 6, discussion around figures 105–107). Motivic, altered-diminished-seventh and functional-harmonic interpretations offer contrasting accounts. They do not make the same claim. A sketch might support a claim about Wagner's compositional starting point without deciding which reading best explains the finished passage's effect. Conversely, a persuasive hearing does not prove a historical intention.
 
-Reconstruct the method: identify the actual sonority and continuations; specify what each account preserves; compare what each explains about local motion and the larger passage; check historical assertions separately. A hybrid answer can retain more than one question without splicing incompatible assumptions into one supposed proof. The source's damaged notation is not reproduced here as verified pitch data.
+The possible sketches in this argument are hypothetical. Their purpose is to test what evidence of compositional origin could settle. Compare that question with what each account explains about the continuation of the finished passage.
 
 ## Decision Rules & Judgment
 
@@ -77,7 +79,7 @@ Reconstruct the method: identify the actual sonority and continuations; specify 
 - When analyses disagree, identify whether they make incompatible claims or answer different questions. Preserve both only when useful and defensible.
 - Test exact calculations exactly; test historical transmission with documents; test interpretations against particular musical relations and plausible alternative hearings.
 - Do not derive merit from unity, complexity, analytic tractability or conformity to a favored method.
-- Return to the audible/performed object. Use Moore, Zak and Katz to supply dimensions this score-centered survey does not fully develop.
+- When a representation treats two versions as identical, name the differences it has discarded and test their musical consequences.
 
 ## Key Takeaways
 
