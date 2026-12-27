@@ -1,6 +1,8 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "SKILL.md body is ~4,690 tokens, above the historical 4,500 guideline. Review source-based allocation, overlap and loading cost; this is not a length failure."
+  ],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/aural-cartographer",
@@ -12,7 +14,7 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 4487,
+    "master_body_tokens": 4690,
     "master_budget": 6175,
     "master_capabilities": 8,
     "master_guideline": 4500,
