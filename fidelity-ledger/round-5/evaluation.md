@@ -15,6 +15,6 @@ The [coverage audit](coverage-audit.md) records source checks, disagreements and
 
 ## What was measured
 
-The [validation report](validation.json) checks the library structure. The [package record](package-checks.json) checks the discovery alias, references, internal links, prior scenario preservation and runtime identity. The [source ledger](../source-and-coverage-ledger.md) distinguishes local conversion checks from editorial sampling. None measures listener outcomes.
+The [validation report](validation.json) checks the library structure. The [package record](package-checks.json) checks the discovery alias, references, internal links, prior scenario preservation and runtime identity. The [source ledger](root-snapshot/source-and-coverage-ledger.md) distinguishes local conversion checks from editorial sampling. None measures listener outcomes.
 
 The [suite](acceptance-suite.json) preserves forty existing tasks and adds eight specified before extraction. The partition check covers 24 development and 24 final tasks. No controlled predictions or independent grading were run. There was no configured evaluation endpoint and model for this comparison. The [results record](acceptance-results.json) therefore leaves scores and gains unset. Per-task regressions remain unknown. The earlier evaluation remains archived under `round-5/root-snapshot/`.

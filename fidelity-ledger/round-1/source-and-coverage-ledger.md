@@ -18,73 +18,73 @@ The source text totals approximately 2.57 million script-density tokens. It was 
 
 - Retained: Genre forms; genre ideal; boundary work; AgSIT; IST; blocked trajectories; government-purposed genres.
 - Compressed or excluded: Complete coding matrix, individual trajectories and international case detail compressed; no forecast for unobserved scenes.
-- Canonical file: [reference](../../references/reference-lena-genre-communities.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-lena-genre-communities.md).
 
 ### Capturing Sound: How Technology Has Changed Music — Mark Katz
 
 - Retained: Phonograph effect; seven medium properties; jazz capture; vibrato hypothesis; Grammophonmusik; DJ battles; sampling; digital listening; user agency.
 - Compressed or excluded: Detailed musical transcriptions, legal cases and obsolete service tutorials omitted; vibrato causality retained as a proposal.
-- Canonical file: [reference](../../references/reference-katz-phonograph-effects.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-katz-phonograph-effects.md).
 
 ### Categorizing Sound: Genre and Twentieth-Century Popular Music — David Brackett
 
 - Retained: Relational genre; scale; iterability/citationality; articulation and homology; charting; foreign/race/old-time categories; swing; corny-ness; soul; crossover.
 - Compressed or excluded: Full historical chart tables, statistical reconstructions and exhaustive artist histories omitted; changing definitions retained.
-- Canonical file: [reference](../../references/reference-brackett-genre-categories.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-brackett-genre-categories.md).
 
 ### How the Beatles Destroyed Rock ’n’ Roll: An Alternative History of American Popular Music — Elijah Wald
 
 - Retained: Amateur/executant distinction; dance audiences; Whiteman; song/record/radio; working repertories; ballad and mood albums; teen plurality; twist; canon correction; rock/disco division.
 - Compressed or excluded: Seventeen numbered chapters plus substantive epilogue counted; early chapter detail compressed; exhaustive discography and monocausal title reading excluded.
-- Canonical file: [reference](../../references/reference-wald-alternative-pop-history.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-wald-alternative-pop-history.md).
 
 ### Let’s Talk About Love: Why Other People Have Such Bad Taste — Carl Wilson, with contributors
 
 - Retained: Aversion audit; schmaltz; distinction; omnivore; fan testimony; cover framing; nonconversion; Roth/n+1 dissent; Sterne pluralism critique.
 - Compressed or excluded: Twelve original chapters plus Part Two introduction and thirteen essays plus afterword counted. Eleven response essays, Part Two introduction and afterword are not analyzed in detail; they are not silently attributed to Wilson.
-- Canonical file: [reference](../../references/reference-wilson-taste-and-criticism.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-wilson-taste-and-criticism.md).
 
 ### Music in Everyday Life — Tia DeNora
 
 - Retained: Music in flight; affordance; technology of self; aesthetic reflexivity; aide-memoire; entrainment; latching; embodied awareness; breakdowns; prosthetic support; social ordering; holding forms.
 - Compressed or excluded: Interview collection and aerobics episodes compressed; clinical effects and universal demographic claims excluded.
-- Canonical file: [reference](../../references/reference-denora-music-in-use.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-denora-music-in-use.md).
 
 ### Song Means: Analysing and Interpreting Recorded Popular Song — Allan F. Moore
 
 - Retained: Functional layers; soundbox and mix configurations; modal theory; loops/periods; delivery; friction; persona; personic environment; address; proxemics; conceptual metaphor; ecological perception; three authentications; intertextuality; intention boundary.
 - Compressed or excluded: Detailed repertory survey, harmonic taxonomies, notation and most track readings compressed or omitted; no inferred audio observations or recovered score pitches.
-- Canonical file: [reference](../../references/reference-moore-song-means.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-moore-song-means.md).
 
 ### Spotify Teardown: Inside the Black Box of Streaming Music — Maria Eriksson, Rasmus Fleischer, Anna Johansson, Pelle Snickars and Patrick Vonderau
 
 - Retained: Interventionism; platform periodization; metric units; aggregation; data infrastructure; radio loop; playlist/metacommodity; normative routine; profiling; personalization; brokerage/arbitrage; verification; research limits.
 - Compressed or excluded: Four numbered chapters counted; introduction, conclusion and interventions folded into those methods. Technical replication instructions, obsolete service specifications and unsupported current weights omitted.
-- Canonical file: [reference](../../references/reference-eriksson-streaming-mediation.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-eriksson-streaming-mediation.md).
 
 ### Sweet Anticipation: Music and the Psychology of Expectation — David Huron
 
 - Retained: ITPRA; contrastive valence; expectation measurement; subjective probability/uncertainty; conditional learning; five melodic tendencies; heuristics; representation; prediction/exposure effect; tonality; temporal expectation; schemas/firewalls; veridical/schematic/dynamic/conscious expectations; predictability; garden path; delay; modernist strategies; aesthetic caveats.
 - Compressed or excluded: Detailed experimental data, equations, neural hypotheses and score examples not reproduced; mechanisms are source proposals and need current verification for scientific claims.
-- Canonical file: [reference](../../references/reference-huron-musical-expectation.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-huron-musical-expectation.md).
 
 ### The Passion for Music: A Sociology of Mediation — Antoine Hennion; translated by Margaret Rigaud and Peter Collier
 
 - Retained: Mediation; linear/circular explanatory contrast; restoring mediators; object responsiveness; critique of reduction; Baroque reconstruction; solfège; Bach reception; discomorphosis; reflexive taste; musical artifice.
 - Compressed or excluded: Nine numbered chapters counted; transitions and conclusion integrated. Detailed art-historical disputes in chapters 2–5 and epilogue are compressed rather than treated as separately extracted doctrines.
-- Canonical file: [reference](../../references/reference-hennion-mediation-and-taste.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-hennion-mediation-and-taste.md).
 
 ### The Poetics of Rock: Cutting Tracks, Making Records — Albin J. Zak III
 
 - Retained: Autographic work; song/arrangement/track; performance/timbre/echo/ambience/texture; recording chain; tracking/mixing; control/contingency; composition team; resonance.
 - Compressed or excluded: Full equipment glossary, producer interviews and discographical appendices omitted; no guessed settings, authorship or production chronology.
-- Canonical file: [reference](../../references/reference-zak-record-poetics.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-zak-record-poetics.md).
 
 ### Performing Rites: Evaluating Popular Music — Simon Frith
 
 - Retained: Valuation as practice; art/folk/pop discourse; critical vocabulary; Fabbri genre rules; learned sound meanings; bodily and temporal rhythm; performed text; voice as instrument/body/person/character; listening as performance; technology/authority; identity production.
 - Compressed or excluded: Thirteen chapters represented, examples selected. Epigraphs, extended interlocutor disputes, notes and index are not mistaken for Frith’s own propositions; OCR not corrected into a full new edition.
-- Canonical file: [reference](../../references/reference-frith-popular-valuation.md).
+- Canonical file: [reference](https://github.com/ariel-lee-1023/Aural-Cartographer/blob/e624839db0c94e95e2e1f91e925a5f605a589d47/references/reference-frith-popular-valuation.md).
 
 ## Cross-source commitments and real tensions
 

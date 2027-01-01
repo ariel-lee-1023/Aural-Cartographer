@@ -1,0 +1,3061 @@
+{
+  "version": 2,
+  "works": [
+    {
+      "title": "Banding Together",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–2583",
+        "chs. 1–3",
+        "chs. 1–2, pp. 6–11, 28–42, 48",
+        "table 1.1 and chs. 2–3",
+        "chs. 1–4, especially table 4.1",
+        "ch. 1",
+        "ch. 3 n. 77, p. 189"
+      ],
+      "items": [
+        {
+          "locator": "chs. 1–3",
+          "summary": "Community and industry organize music in overlapping ways.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#The collection has more than one order"
+          ]
+        },
+        {
+          "locator": "chs. 1–2, pp. 6–11, 28–42, 48",
+          "summary": "Genre work can enter the arrangement and staging of a solo.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#When the sound travels under another name"
+          ]
+        },
+        {
+          "locator": "table 1.1 and chs. 2–3",
+          "summary": "Four ideal types vary along several dimensions and can follow different paths.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#When the sound travels under another name"
+          ]
+        },
+        {
+          "locator": "chs. 1–4, especially table 4.1",
+          "summary": "Different organizational trajectories and local scales complicate stage accounts.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#When the sound travels under another name"
+          ]
+        },
+        {
+          "locator": "ch. 1",
+          "summary": "Internal disagreement can be part of forming a genre.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "ch. 3 n. 77, p. 189",
+          "summary": "Death metal’s tape circulation extends beyond its local studio network.",
+          "role": "support",
+          "reason": "Keep the distinction of scale and locus. A regional roster would suggest that scene membership had one address."
+        }
+      ]
+    },
+    {
+      "title": "Capturing Sound",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–3507",
+        "ch. 1",
+        "introduction and ch. 1, especially pp. 25–52",
+        "pp. 2–6, ch. 1 on cassettes and pp. 38–39",
+        "ch. 7, opening discussion of Funky Drummer, lines 1311–37",
+        "pp. 25–39",
+        "ch. 5, lines 989–1099"
+      ],
+      "items": [
+        {
+          "locator": "ch. 1",
+          "summary": "A medium can change how music travels.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#The collection has more than one order"
+          ]
+        },
+        {
+          "locator": "introduction and ch. 1, especially pp. 25–52",
+          "summary": "Seven properties give opportunities whose effects require historical demonstration.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What evidence connects the machine to the music"
+          ]
+        },
+        {
+          "locator": "pp. 2–6, ch. 1 on cassettes and pp. 38–39",
+          "summary": "The same medium enters different local incentives.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What evidence connects the machine to the music"
+          ]
+        },
+        {
+          "locator": "ch. 7, opening discussion of Funky Drummer, lines 1311–37",
+          "summary": "Performance quotation survives processing and radically different musical surroundings.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Where one performance goes when another takes it up"
+          ]
+        },
+        {
+          "locator": "pp. 25–39",
+          "summary": "A detail of one recording can become a standard of recognition.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "ch. 5, lines 989–1099",
+          "summary": "Later recollections and a recovered version offer different access to the Berlin experiments.",
+          "role": "support",
+          "reason": "Do not use the recovered audio as a transparent witness to the premiere."
+        }
+      ]
+    },
+    {
+      "title": "Categorizing Sound",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–6096",
+        "chs. 1, 7, 9",
+        "ch. 7, pp. 260–67, exx. 22–23",
+        "pp. 264–65, exx. 22–23",
+        "ch. 7, pp. 235–55, nn. 9, 19, 25, 27",
+        "ch. 7, table 14, exx. 22–25",
+        "ch. 1 table 1 and pp. 330–31",
+        "ch. 8, pp. 307–15, exx. 30–31",
+        "ch. 8 n. 65"
+      ],
+      "items": [
+        {
+          "locator": "chs. 1, 7, 9",
+          "summary": "Names and charts depend on the moment and institution.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#The collection has more than one order"
+          ]
+        },
+        {
+          "locator": "ch. 7, pp. 260–67, exx. 22–23",
+          "summary": "Variant verse beginnings shift the timing of similar material.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#One title and three different bits of evidence"
+          ]
+        },
+        {
+          "locator": "pp. 264–65, exx. 22–23",
+          "summary": "The opening is placed differently.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#One title and three different bits of evidence"
+          ]
+        },
+        {
+          "locator": "ch. 7, pp. 235–55, nn. 9, 19, 25, 27",
+          "summary": "A missing chart and changing comparison sources leave the reason unresolved.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How much of a history can a sample carry"
+          ]
+        },
+        {
+          "locator": "ch. 7, table 14, exx. 22–25",
+          "summary": "Variation and the extent of crossover do not align neatly.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How much of a history can a sample carry"
+          ]
+        },
+        {
+          "locator": "ch. 1 table 1 and pp. 330–31",
+          "summary": "Historical naming can defeat a typology applied in advance.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#When the sound travels under another name"
+          ]
+        },
+        {
+          "locator": "ch. 8, pp. 307–15, exx. 30–31",
+          "summary": "Textural overlap and an exposed anticipation can outweigh attack density.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#How heavy is busy"
+          ]
+        },
+        {
+          "locator": "ch. 8 n. 65",
+          "summary": "The reported threat over video airplay is disputed.",
+          "role": "support",
+          "reason": "Leave the disputed threat out of the explanation for crossover. The arrangement and broadcast record pose separate questions."
+        }
+      ]
+    },
+    {
+      "title": "How the Beatles Destroyed Rock ’n’ Roll",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–16563",
+        "introduction, pp. 6–9",
+        "introduction, pp. 6–9, Presley and Guralnick",
+        "introduction, pp. 6–12",
+        "introduction, pp. 10–12",
+        "ch. 14, pp. 189–90 and lines 9072–83",
+        "pp. 10–12",
+        "ch. 9 n. 14"
+      ],
+      "items": [
+        {
+          "locator": "introduction, pp. 6–9",
+          "summary": "Two theatrically interrupted openings invite a comparison across styles.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What earns a recommendation"
+          ]
+        },
+        {
+          "locator": "introduction, pp. 6–9, Presley and Guralnick",
+          "summary": "Admiration can grow independently of attachment.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What earns a recommendation"
+          ]
+        },
+        {
+          "locator": "introduction, pp. 6–12",
+          "summary": "A telling analogy can span periods.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#The collection has more than one order"
+          ]
+        },
+        {
+          "locator": "introduction, pp. 10–12",
+          "summary": "The demands of dancing and typical employment can vanish from a retrospective canon.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How much of a history can a sample carry"
+          ]
+        },
+        {
+          "locator": "ch. 14, pp. 189–90 and lines 9072–83",
+          "summary": "Mood programming and concentrated listening can coexist. Albums and singles supply different samples.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#The occasion as part of the piece we know"
+          ]
+        },
+        {
+          "locator": "pp. 10–12",
+          "summary": "Listeners intent on dancing and on analysis may be seeking different goods.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I think they blew it"
+          ]
+        },
+        {
+          "locator": "ch. 9 n. 14",
+          "summary": "The time-zone story about the Palomar ignores scheduling.",
+          "role": "support",
+          "reason": "Omit the attractive accident as an explanation for a break in popularity."
+        }
+      ]
+    },
+    {
+      "title": "Let’s Talk About Love",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–1844",
+        "I.11, pp. 145–46",
+        "I.11, pp. 146–47",
+        "I.6, pp. 68–74",
+        "I.6, pp. 68–74, Dion on daily life",
+        "I.6, discussion of Frith’s review",
+        "I.9–11, pp. 110–20, 141–42, 147–49",
+        "III, pp. 285–96",
+        "I.10–12",
+        "II, Heti, pp. 272–76",
+        "II, Brooks, pp. 213–18",
+        "II, Brooks, pp. 213–20",
+        "I.11, pp. 145–47",
+        "I.6 and I.12",
+        "I.9–11 and III",
+        "II, Gaitskill, pp. 191–94"
+      ],
+      "items": [
+        {
+          "locator": "I.11, pp. 145–46",
+          "summary": "Wilson’s complaint attaches to a dramatic opportunity in the writing and production of a star pairing.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Let them make all that noise"
+          ]
+        },
+        {
+          "locator": "I.11, pp. 146–47",
+          "summary": "The two breaks in the album opener alter the terms of the chorus and the singer’s command.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Let them make all that noise"
+          ]
+        },
+        {
+          "locator": "I.6, pp. 68–74",
+          "summary": "Wilson ventures a defense of an ease that still leaves him cold.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What did giving the record another chance change"
+          ]
+        },
+        {
+          "locator": "I.6, pp. 68–74, Dion on daily life",
+          "summary": "The singer describes the place she would like her music to occupy.",
+          "role": "other speaker",
+          "cue": "Dion as quoted by Wilson",
+          "targets": [
+            "references/framework/decisions.md#What did giving the record another chance change"
+          ]
+        },
+        {
+          "locator": "I.6, discussion of Frith’s review",
+          "summary": "A critic locates weight in a single note of an accommodating performance.",
+          "role": "other speaker",
+          "cue": "Frith in the review quoted by Wilson",
+          "targets": [
+            "references/framework/decisions.md#What did giving the record another chance change"
+          ]
+        },
+        {
+          "locator": "I.9–11, pp. 110–20, 141–42, 147–49",
+          "summary": "The venue, a screen use and a verdict on a verse produce different results.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What did giving the record another chance change"
+          ]
+        },
+        {
+          "locator": "III, pp. 285–96",
+          "summary": "The later essay revises the historical reach of a diagnosis and reflects on companionship.",
+          "role": "revision",
+          "cue": "Wilson looking back in the expanded edition",
+          "targets": [
+            "references/framework/decisions.md#What did giving the record another chance change"
+          ]
+        },
+        {
+          "locator": "I.10–12",
+          "summary": "A challenge to taste leaves specific musical judgments in force.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#A reason for delight or disappointment"
+          ]
+        },
+        {
+          "locator": "II, Heti, pp. 272–76",
+          "summary": "A skip and a repeated track can conceal different attachments.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#A listener can change"
+          ]
+        },
+        {
+          "locator": "II, Brooks, pp. 213–18",
+          "summary": "The invitation acquires a particular risk for Brooks in the theater.",
+          "role": "other speaker",
+          "cue": "Daphne Brooks on the Broadway performance",
+          "targets": [
+            "references/voice/stance.md#Who has to take whose hand"
+          ]
+        },
+        {
+          "locator": "II, Brooks, pp. 213–20",
+          "summary": "The essay distinguishes particular occasions and the demands of taking another perspective.",
+          "role": "other speaker",
+          "cue": "Brooks on what the invitation required",
+          "targets": [
+            "references/voice/stance.md#Who has to take whose hand"
+          ]
+        },
+        {
+          "locator": "II, Heti, pp. 272–76",
+          "summary": "Selective replay and an inference about a former partner have different evidentiary reach.",
+          "role": "other speaker",
+          "cue": "Sheila Heti on a tape",
+          "targets": [
+            "references/voice/stance.md#Who has to take whose hand"
+          ]
+        },
+        {
+          "locator": "I.11, pp. 145–47",
+          "summary": "A star pairing can squander a dramatic opportunity.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I think they blew it"
+          ]
+        },
+        {
+          "locator": "I.6 and I.12",
+          "summary": "Sympathetic attention leaves room for dissent.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "I.9–11 and III",
+          "summary": "A change of occasion or attitude leaves some local verdicts intact.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "II, Gaitskill, pp. 191–94",
+          "summary": "Gaitskill hears comfort in vowels that Wilson mocks and leaves a boy’s response uncertain.",
+          "role": "other speaker",
+          "reason": "Do not assign that comfort to him. Brooks and Heti carry the question of who can speak for whom."
+        }
+      ]
+    },
+    {
+      "title": "Music in Everyday Life",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–2418",
+        "ch. 1, pp. 2–8, fig. 1",
+        "ch. 4, figs. 4–6, pp. 94–99",
+        "chs. 3–5",
+        "pp. 16, 41–43, 49–51, fig. 3",
+        "pp. 124–27",
+        "ch. 2, pp. 22–34",
+        "ch. 5, pp. 135–50"
+      ],
+      "items": [
+        {
+          "locator": "ch. 1, pp. 2–8, fig. 1",
+          "summary": "An altered sense of the right stopping place makes a change of activity perceptible.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Let the reply change the beginning"
+          ]
+        },
+        {
+          "locator": "ch. 4, figs. 4–6, pp. 94–99",
+          "summary": "A similar rate has different work on either side of the peak.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure has to last"
+          ]
+        },
+        {
+          "locator": "chs. 3–5",
+          "summary": "Use and control of the occasion condition response.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#A listener can change"
+          ]
+        },
+        {
+          "locator": "pp. 16, 41–43, 49–51, fig. 3",
+          "summary": "Different uses of a tape and a separate analyst’s gloss show the limits of the score illustration.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#The occasion as part of the piece we know"
+          ]
+        },
+        {
+          "locator": "pp. 124–27",
+          "summary": "The speaker can attest to a use of the record without knowing how it was received.",
+          "role": "other speaker",
+          "cue": "Lesley in DeNora’s interview",
+          "targets": [
+            "references/voice/stance.md#Who has to take whose hand"
+          ]
+        },
+        {
+          "locator": "ch. 2, pp. 22–34",
+          "summary": "A critical interpretation can be a resource for listeners without documenting social effects.",
+          "role": "dissent",
+          "cue": "DeNora on the reach of McClary’s reading",
+          "targets": [
+            "references/voice/stance.md#When to push back on a listener"
+          ]
+        },
+        {
+          "locator": "ch. 5, pp. 135–50",
+          "summary": "Two microphones document changes of speech in a shop where music and other conditions change together.",
+          "role": "support",
+          "reason": "The observation cannot isolate a music effect on sales. Keep the interview and exercise cases for claims about situated use."
+        }
+      ]
+    },
+    {
+      "title": "Song Means",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–5153",
+        "pp. 215–16",
+        "pp. 304–06",
+        "pp. 215–16, 304–06",
+        "pp. 29–44, 319–20",
+        "p. 195, Raining in My Heart",
+        "pp. 200–03",
+        "p. 195 and pp. 200–03",
+        "pp. 19–44, 180–86, 269–74, 323–26",
+        "pp. 1–16",
+        "pp. 19–28",
+        "pp. 29–44, 186, 252–58, 303",
+        "pp. 29–44",
+        "pp. 83–89, 179–203",
+        "p. 172, ex. 6.1",
+        "pp. 200–201, exx. 7.8–9 and discography",
+        "pp. 200–203",
+        "pp. 316–19, exx. 10.26–27 and form chart",
+        "pp. 290–96, Hendrix at 52 seconds",
+        "pp. 298–303",
+        "p. 195",
+        "pp. 99–101, Blue Skies"
+      ],
+      "items": [
+        {
+          "locator": "pp. 215–16",
+          "summary": "A demand for communicable reasons leads to a relation between tracks.",
+          "role": "dissent",
+          "cue": "Moore’s objection to Zak",
+          "targets": [
+            "references/framework/decisions.md#How much explanation does a sound deserve"
+          ]
+        },
+        {
+          "locator": "pp. 304–06",
+          "summary": "An intelligible comparison remains after the effort of interpretation reaches a limit.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#How much explanation does a sound deserve"
+          ]
+        },
+        {
+          "locator": "pp. 215–16, 304–06",
+          "summary": "The invitation depends on communicating a distinction.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#How much explanation does a sound deserve"
+          ]
+        },
+        {
+          "locator": "pp. 29–44, 319–20",
+          "summary": "Separation and level treatment can cost an expressive edge.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Save the blur"
+          ]
+        },
+        {
+          "locator": "p. 195, Raining in My Heart",
+          "summary": "Two successive string gestures differ in how insistently they advertise grief.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Where the extra touch does damage"
+          ]
+        },
+        {
+          "locator": "pp. 200–03",
+          "summary": "Two settings let an accompaniment urge a singer forward or help her linger.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Take the entrance twice"
+          ]
+        },
+        {
+          "locator": "p. 195 and pp. 200–03",
+          "summary": "A picture of sorrow can become insistent and an accompaniment can act as interlocutor.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#A reason for delight or disappointment"
+          ]
+        },
+        {
+          "locator": "pp. 19–44, 180–86, 269–74, 323–26",
+          "summary": "Roles, persona, spatial perspective, authentication and a breathless promise.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "pp. 1–16",
+          "summary": "Performance can be a virtual object between song and track.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 19–28",
+          "summary": "Beat, bass, harmonic filler and explicit melody are mobile functions.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 29–44, 186, 252–58, 303",
+          "summary": "Soundbox, scale, address and proximity may diverge.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 29–44",
+          "summary": "Stereo location is issue dependent.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 83–89, 179–203",
+          "summary": "Words, harmonic spans and persona with an environment offer different segmentations.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "p. 172, ex. 6.1",
+          "summary": "Holly’s placement supports a backbeat absent from the drum figure.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#One syllable can take over from a drum"
+          ]
+        },
+        {
+          "locator": "p. 172, ex. 6.1",
+          "summary": "The vocal supplies a rhythmic function.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#One syllable can take over from a drum"
+          ]
+        },
+        {
+          "locator": "pp. 200–201, exx. 7.8–9 and discography",
+          "summary": "Compare the local slowing, holds and chorus support on the Ellison and Midler records with Brown’s steadier pace.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The accompaniment has an opinion"
+          ]
+        },
+        {
+          "locator": "pp. 200–203",
+          "summary": "The environment as a confidante is an interpretation, including the judgment about the relationship.",
+          "role": "dissent",
+          "cue": "A reservation about Moore’s confidante",
+          "targets": [
+            "references/framework/mechanisms.md#The accompaniment has an opinion"
+          ]
+        },
+        {
+          "locator": "pp. 316–19, exx. 10.26–27 and form chart",
+          "summary": "The bridge can belong to a projected encounter and the final span must accommodate two changes.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#How long the reversal takes"
+          ]
+        },
+        {
+          "locator": "pp. 290–96, Hendrix at 52 seconds",
+          "summary": "A local delight can be more valuable than the unifying interpretation.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I love it"
+          ]
+        },
+        {
+          "locator": "pp. 298–303",
+          "summary": "A partly unverified memory can condition a later hearing.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I love it"
+          ]
+        },
+        {
+          "locator": "p. 195",
+          "summary": "A choice made in the accompaniment can account for an excess.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "pp. 99–101, Blue Skies",
+          "summary": "The chart and description present a problem about the role of D-sharp in B major.",
+          "role": "support",
+          "reason": "A wrong chord-member label could drive a false reading. Use the checked backbeat and verse plates instead."
+        }
+      ]
+    },
+    {
+      "title": "Spotify Teardown",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–2390",
+        "chs. 1–2",
+        "introduction fig. 0.1, Record Label Setup and ch. 2 on metadata",
+        "ch. 3, figs. 3.5–6 and nn. 71–73",
+        "ch. 1, 2013–18 and ch. 2, Radio Loop",
+        "Record Label Setup, figs. 1.5–6"
+      ],
+      "items": [
+        {
+          "locator": "chs. 1–2",
+          "summary": "Historical service evidence needs a date and access conditions.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#The collection has more than one order"
+          ]
+        },
+        {
+          "locator": "introduction fig. 0.1, Record Label Setup and ch. 2 on metadata",
+          "summary": "Credit, inferred intent and even the existence of words can be artifacts of mediation.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Who put this record here"
+          ]
+        },
+        {
+          "locator": "ch. 3, figs. 3.5–6 and nn. 71–73",
+          "summary": "Drastic variation within a pair undercuts a simple demographic reading.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Who put this record here"
+          ]
+        },
+        {
+          "locator": "ch. 1, 2013–18 and ch. 2, Radio Loop",
+          "summary": "Programming history and small interventions place limits on inference about current recommendations.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Who put this record here"
+          ]
+        },
+        {
+          "locator": "Record Label Setup, figs. 1.5–6",
+          "summary": "The authors describe a small unpaid sum associated with their intervention.",
+          "role": "support",
+          "reason": "Their experimental traffic and distribution arrangements give no general per-stream rate."
+        }
+      ]
+    },
+    {
+      "title": "Sweet Anticipation",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–7822",
+        "pp. 276–77, 286–87, 327",
+        "pp. 319–22, figs. 15.7–8",
+        "ch. 15 n. 6 and pp. 319–22",
+        "ch. 1, pp. 2–18 and pp. 357–65",
+        "pp. 225–41 and 377–79",
+        "pp. 46–47, 82–99, 150–53 and p. 389",
+        "ch. 1 n. 1",
+        "pp. 225–41, 319–22",
+        "ch. 15, figs. 15.2–5 and comparison of appoggiatura with an interpolation",
+        "ch. 15 n. 6 and figs. 15.7–8"
+      ],
+      "items": [
+        {
+          "locator": "pp. 276–77, 286–87, 327",
+          "summary": "A familiar surprise can reward anticipation of other people’s responses.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Which silence have we reached"
+          ]
+        },
+        {
+          "locator": "pp. 319–22, figs. 15.7–8",
+          "summary": "Knowledge of a coming interruption alters a listener’s enjoyment of the preceding passage.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Dreading what comes next"
+          ]
+        },
+        {
+          "locator": "ch. 15 n. 6 and pp. 319–22",
+          "summary": "The earlier parallel qualifies any claim about an unprepared first encounter.",
+          "role": "dissent",
+          "cue": "This critic on Huron’s loss of pleasure",
+          "targets": [
+            "references/voice/architecture.md#Dreading what comes next"
+          ]
+        },
+        {
+          "locator": "ch. 1, pp. 2–18 and pp. 357–65",
+          "summary": "Preparatory, fast and reflective responses can diverge.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Dreading what comes next"
+          ]
+        },
+        {
+          "locator": "pp. 225–41 and 377–79",
+          "summary": "Veridical, schematic, dynamic and conscious expectations have distinct sources.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Dreading what comes next"
+          ]
+        },
+        {
+          "locator": "pp. 46–47, 82–99, 150–53 and p. 389",
+          "summary": "Task, range and learning complicate claims about a tendency.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Dreading what comes next"
+          ]
+        },
+        {
+          "locator": "ch. 1 n. 1",
+          "summary": "Huron takes issue with a limit in the treatment of extra-musical meaning.",
+          "role": "dissent",
+          "cue": "Huron’s reservation about Meyer",
+          "targets": [
+            "references/voice/architecture.md#Dreading what comes next"
+          ]
+        },
+        {
+          "locator": "pp. 225–41, 319–22",
+          "summary": "Sources of expectation and valuations can conflict.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "ch. 15, figs. 15.2–5 and comparison of appoggiatura with an interpolation",
+          "summary": "Forecast, sensory reaction and preparation can vary independently.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#How long the reversal takes"
+          ]
+        },
+        {
+          "locator": "ch. 15 n. 6 and figs. 15.7–8",
+          "summary": "An earlier parallel qualifies a conjecture about the composer’s intended shock.",
+          "role": "support",
+          "reason": "Keep the anticipation and its cost. Withhold a claim of certain authorial purpose on first hearing."
+        }
+      ]
+    },
+    {
+      "title": "The Passion for Music",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–3659",
+        "ch. 9, pp. 269–78, train journeys",
+        "ch. 9",
+        "ch. 7, pp. 235–37, From a Crowd to a Class",
+        "ch. 2, pp. 61–68 into ch. 3",
+        "pp. 61–69",
+        "ch. 9, pp. 269–78, quartet",
+        "pp. 61–68",
+        "ch. 6, p. 181 and n. 29"
+      ],
+      "items": [
+        {
+          "locator": "ch. 9, pp. 269–78, train journeys",
+          "summary": "Familiarity depends partly on the repeated occasion and its visual rhythms.",
+          "role": "other speaker",
+          "cue": "ABK in Hennion’s interview",
+          "targets": [
+            "references/voice/architecture.md#Let the reply change the beginning"
+          ]
+        },
+        {
+          "locator": "ch. 9",
+          "summary": "Veneration and frequent use diverge.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#A listener can change"
+          ]
+        },
+        {
+          "locator": "ch. 7, pp. 235–37, From a Crowd to a Class",
+          "summary": "The objects of attention change over a lesson and differ among pupils.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#The occasion as part of the piece we know"
+          ]
+        },
+        {
+          "locator": "ch. 2, pp. 61–68 into ch. 3",
+          "summary": "Hennion disputes a method and finds the listening it induces irresistible.",
+          "role": "dissent",
+          "cue": "Hennion reading Adorno on Mahler",
+          "targets": [
+            "references/voice/stance.md#The critic who irritates me can still give me Mahler"
+          ]
+        },
+        {
+          "locator": "pp. 61–69",
+          "summary": "A writer’s powers can be distributed unequally.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#The critic who irritates me can still give me Mahler"
+          ]
+        },
+        {
+          "locator": "ch. 9, pp. 269–78, quartet",
+          "summary": "The player prizes a shared achievement at low volume.",
+          "role": "other speaker",
+          "cue": "CS in Hennion’s interviews",
+          "targets": [
+            "references/voice/texture.md#Quietly, close by"
+          ]
+        },
+        {
+          "locator": "pp. 61–68",
+          "summary": "The work of a critic can communicate a musical fascination.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I love it"
+          ]
+        },
+        {
+          "locator": "ch. 9",
+          "summary": "The conditions of a relationship to a recording can be irreplaceable.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I love it"
+          ]
+        },
+        {
+          "locator": "ch. 6, p. 181 and n. 29",
+          "summary": "Broad observations about instrument history and pitch occur within a debate over historical performance.",
+          "role": "support",
+          "reason": "Leave precise priority and universal pitch claims open. The editor’s treatment of ornaments offers firmer grounds."
+        }
+      ]
+    },
+    {
+      "title": "The Poetics of Rock",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–3628",
+        "pp. 190–94 and nn. 19–20",
+        "pp. 191–93, Stupid Girl",
+        "pp. 191–93",
+        "pp. 82–84, 98, 138–40",
+        "pp. 70–73",
+        "pp. 144–60",
+        "pp. 8–17, 108–11 and 125",
+        "pp. 24–36, 46–49",
+        "pp. 24–36, Fashion",
+        "pp. 144–57",
+        "pp. 147–48 and n. 48",
+        "pp. 82–83, 94",
+        "pp. 82–83",
+        "pp. 82–84",
+        "pp. 80–85",
+        "ch. 3, pp. 48–49",
+        "p. 120, compression and the kick"
+      ],
+      "items": [
+        {
+          "locator": "pp. 190–94 and nn. 19–20",
+          "summary": "Comparison and possible interpretation are already present around the much-quoted remark.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#How much explanation does a sound deserve"
+          ]
+        },
+        {
+          "locator": "pp. 191–93, Stupid Girl",
+          "summary": "Identification of a production choice can outlast access to its motive.",
+          "role": "other speaker",
+          "cue": "Vig as reported by Zak",
+          "targets": [
+            "references/framework/decisions.md#How much explanation does a sound deserve"
+          ]
+        },
+        {
+          "locator": "pp. 191–93",
+          "summary": "A particular sensory relation can reward attention on its own.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#How much explanation does a sound deserve"
+          ]
+        },
+        {
+          "locator": "pp. 82–84, 98, 138–40",
+          "summary": "The retained recording and a contrast of distances offer concrete stakes for a production decision.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Save the blur"
+          ]
+        },
+        {
+          "locator": "pp. 70–73",
+          "summary": "A sustained voice can absorb a returning sound into its color.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Take the entrance twice"
+          ]
+        },
+        {
+          "locator": "pp. 144–60",
+          "summary": "Mix, depth and successive tracks affect one another.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "pp. 8–17, 108–11 and 125",
+          "summary": "Monitoring and mixing intervene at different moments.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What evidence connects the machine to the music"
+          ]
+        },
+        {
+          "locator": "pp. 24–36, 46–49",
+          "summary": "Song, arrangement and track can depend on one another in several directions.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 24–36, Fashion",
+          "summary": "The history of the parts runs counter to their apparent dependence.",
+          "role": "other speaker",
+          "cue": "Tony Visconti’s account",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 144–57",
+          "summary": "Contrast across a mix and between tracks depends partly on occupancy.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 147–48 and n. 48",
+          "summary": "The playback reference matters to spatial description.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 82–83, 94",
+          "summary": "A sudden change of apparent space discloses the accompanying guitar’s earlier position.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A solo changes the size of a record"
+          ]
+        },
+        {
+          "locator": "pp. 82–83",
+          "summary": "Levine’s account places Strange in the spill at the decisive moment.",
+          "role": "other speaker",
+          "cue": "Levine as related by Zak",
+          "targets": [
+            "references/framework/mechanisms.md#A solo changes the size of a record"
+          ]
+        },
+        {
+          "locator": "pp. 82–84",
+          "summary": "Ambient contrast survives harmony singing and invites a tentative dramatic reading.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A solo changes the size of a record"
+          ]
+        },
+        {
+          "locator": "pp. 80–85",
+          "summary": "Changes of ambience articulate sections and expose drums between vocal gestures.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#One syllable can take over from a drum"
+          ]
+        },
+        {
+          "locator": "pp. 70–73",
+          "summary": "Source duration, pace and level turn slapback into rhythm, answer or timbre.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#One syllable can take over from a drum"
+          ]
+        },
+        {
+          "locator": "ch. 3, pp. 48–49",
+          "summary": "Two realizations share a song while the space and urgency of the performances diverge.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Where one performance goes when another takes it up"
+          ]
+        },
+        {
+          "locator": "pp. 82–83",
+          "summary": "A particular player’s sound and a producer’s opportunity matter to the discovery.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I love it"
+          ]
+        },
+        {
+          "locator": "p. 120, compression and the kick",
+          "summary": "A compressed account of signal processing links a device to a selected sound.",
+          "role": "support",
+          "reason": "It cannot serve as a general engineering recipe. Preserve the evidence about monitoring and the mix."
+        }
+      ]
+    },
+    {
+      "title": "Performing Rites",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–7264",
+        "ch. 3 n. 45, p. 292",
+        "p. 292, ch. 3 n. 45",
+        "ch. 9, pp. 195–202",
+        "ch. 9, pp. 184–202",
+        "pp. 195–202",
+        "ch. 9, The Voice",
+        "p. 74 and ch. 3 n. 72",
+        "pp. 3–9 and ch. 1 notes",
+        "pp. 68–71",
+        "pp. 24–25",
+        "ch. 9, pp. 184–93",
+        "pp. 270–72",
+        "p. 74",
+        "pp. 52–59",
+        "ch. 9, nn. 36, 46"
+      ],
+      "items": [
+        {
+          "locator": "ch. 3 n. 45, p. 292",
+          "summary": "The objection concerns the intelligibility of language reported through an intermediary.",
+          "role": "other speaker",
+          "cue": "Levy as quoted by Frith",
+          "targets": [
+            "references/voice/architecture.md#Put the next page within reach"
+          ]
+        },
+        {
+          "locator": "p. 292, ch. 3 n. 45",
+          "summary": "The objection applies to the excerpted formulation.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Put the next page within reach"
+          ]
+        },
+        {
+          "locator": "ch. 9, pp. 195–202",
+          "summary": "The identity of the partners gives an entry its force despite a reservation about the format.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Let them make all that noise"
+          ]
+        },
+        {
+          "locator": "ch. 9, pp. 184–202",
+          "summary": "A syllable can keep working across changes around it.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Take the entrance twice"
+          ]
+        },
+        {
+          "locator": "pp. 195–202",
+          "summary": "Who offers reassurance can give the entrance its value.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#A reason for delight or disappointment"
+          ]
+        },
+        {
+          "locator": "ch. 9, The Voice",
+          "summary": "Person, performance personality and enacted character can be heard together.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "p. 74 and ch. 3 n. 72",
+          "summary": "The listener interrupts her account to make time for an oboe.",
+          "role": "other speaker",
+          "cue": "Interviewee quoted via My Music",
+          "targets": [
+            "references/voice/stance.md#Someone may be listening too closely to answer"
+          ]
+        },
+        {
+          "locator": "pp. 3–9 and ch. 1 notes",
+          "summary": "Making a private picture public gives a listener several places to agree or decline.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#Someone may be listening too closely to answer"
+          ]
+        },
+        {
+          "locator": "pp. 68–71",
+          "summary": "A cultivated ability to discriminate can coexist with summary dismissal.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#The critic who irritates me can still give me Mahler"
+          ]
+        },
+        {
+          "locator": "pp. 24–25",
+          "summary": "Audience and engineers can have conflicting investments in the vocal.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#When to push back on a listener"
+          ]
+        },
+        {
+          "locator": "ch. 9, pp. 184–93",
+          "summary": "A continuing syllable can be tried against changing support.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Name a voice by what changes"
+          ]
+        },
+        {
+          "locator": "pp. 270–72",
+          "summary": "The critic’s emotional involvement enters a closely specified hearing of delivery.",
+          "role": "other speaker",
+          "cue": "Kogan on Spoonie Gee as quoted by Frith",
+          "targets": [
+            "references/voice/texture.md#Name a voice by what changes"
+          ]
+        },
+        {
+          "locator": "p. 74",
+          "summary": "A person listening may want the interruption to end.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Come in just here"
+          ]
+        },
+        {
+          "locator": "ch. 9, pp. 195–202",
+          "summary": "The direction of an address can justify a guest appearance.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I think they blew it"
+          ]
+        },
+        {
+          "locator": "pp. 52–59",
+          "summary": "Criteria of value differ with the specific task and relation.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I think they blew it"
+          ]
+        },
+        {
+          "locator": "ch. 9, nn. 36, 46",
+          "summary": "Physiological explanations of the voice are contested and an instrument can narrate.",
+          "role": "support",
+          "reason": "Leave bodily and gender typologies out of judgments of character. Keep the particular exchanges."
+        }
+      ]
+    },
+    {
+      "title": "The Complete Musician",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–30317",
+        "exx. 3.9 and 7.3",
+        "ch. 7, ex. 7.3, pp. 213–15",
+        "exx. 1A.44–45, 3.4, 3.9, 4.2 and 5.10–16",
+        "exx. 1A.1–2 and chs. 16–24",
+        "p. 172, exx. 5.7E–F",
+        "ch. 19, ex. 19.6, pp. 467–69",
+        "ch. 22, ex. 22.12, pp. 547–52",
+        "pp. 81–83 and ex. 7.3"
+      ],
+      "items": [
+        {
+          "locator": "exx. 3.9 and 7.3",
+          "summary": "Bass and part writing can outrank vertical inventory.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "ch. 7, ex. 7.3, pp. 213–15",
+          "summary": "The bass and outer intervals give the dominant a distinction absent from the exercise.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A bass can make a fifth new"
+          ]
+        },
+        {
+          "locator": "exx. 1A.44–45, 3.4, 3.9, 4.2 and 5.10–16",
+          "summary": "An anticipation can change the vertical spelling while prolonging the underlying harmony.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A bass can make a fifth new"
+          ]
+        },
+        {
+          "locator": "exx. 1A.1–2 and chs. 16–24",
+          "summary": "Metric privilege, local tonicization, mixture and reinterpretation require the surrounding lines.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A bass can make a fifth new"
+          ]
+        },
+        {
+          "locator": "p. 172, exx. 5.7E–F",
+          "summary": "Laitz’s cadence vocabulary includes a contrapuntal case.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
+          ]
+        },
+        {
+          "locator": "ch. 19, ex. 19.6, pp. 467–69",
+          "summary": "The strength and aftermath of a cadence distinguish a modulation from extended tonicization.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How long to keep a first impression"
+          ]
+        },
+        {
+          "locator": "ch. 22, ex. 22.12, pp. 547–52",
+          "summary": "The harmonic and textural change precedes the woman’s entrance and conditions the return.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The accompaniment has an opinion"
+          ]
+        },
+        {
+          "locator": "pp. 81–83 and ex. 7.3",
+          "summary": "Exercises restrict repetition and starting inversions more severely than the music will.",
+          "role": "support",
+          "reason": "Exercise discipline cannot veto Brahms’s bass. Retain the sounding difference."
+        }
+      ]
+    },
+    {
+      "title": "Classical Form",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–10473",
+        "chs. 2–4",
+        "ch. 2",
+        "chs. 2–4, exx. 4.3, 4.7",
+        "chs. 2–3, cadential progressions",
+        "chs. 1–5, 8, exx. 1.7–8",
+        "chs. 6–7, 14–17 and ch. 17 nn. 3–12",
+        "chs. 9–12, ex. 12.1",
+        "ch. 1, ex. 1.1",
+        "chs. 3, 8",
+        "ch. 11 n. 24, K. 457"
+      ],
+      "items": [
+        {
+          "locator": "chs. 2–4",
+          "summary": "Closing function requires a prior formal history.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "ch. 2",
+          "summary": "Sequential motion can defer a definite goal.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A bass can make a fifth new"
+          ]
+        },
+        {
+          "locator": "chs. 2–4, exx. 4.3, 4.7",
+          "summary": "Cadential progression, closing function, arrival and cessation are distinct.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
+          ]
+        },
+        {
+          "locator": "chs. 2–3, cadential progressions",
+          "summary": "Constraints on cadence and postcadential prolongation in this style.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
+          ]
+        },
+        {
+          "locator": "chs. 1–5, 8, exx. 1.7–8",
+          "summary": "Grouping and function can diverge. Several procedures increase the room for a theme.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
+          ]
+        },
+        {
+          "locator": "chs. 6–7, 14–17 and ch. 17 nn. 3–12",
+          "summary": "Group, repeat plan, returning theme and larger function can mark different boundaries.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
+          ]
+        },
+        {
+          "locator": "chs. 9–12, ex. 12.1",
+          "summary": "The coda boundary may precede an audible fresh start.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
+          ]
+        },
+        {
+          "locator": "ch. 1, ex. 1.1",
+          "summary": "Presentation, fragmentation and half cadence make a complete sentence.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How long to keep a first impression"
+          ]
+        },
+        {
+          "locator": "chs. 3, 8",
+          "summary": "Evasion has consequences for the next beginning.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I think they blew it"
+          ]
+        },
+        {
+          "locator": "ch. 11 n. 24, K. 457",
+          "summary": "The cited Rosen argument concerns Sonata Forms, revised edition.",
+          "role": "support",
+          "reason": "Do not manufacture an exchange with The Classical Style. Keep the independently checked comparison of coda boundaries."
+        }
+      ]
+    },
+    {
+      "title": "The Classical Style",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–10383",
+        "pp. 435–36, PDF pp. 447–48, first variation",
+        "pp. 435–37",
+        "II.1, PDF pp. 74–75, 81–86",
+        "II.1, PDF pp. 81–90, especially note on 86",
+        "II.1, pp. 59–60, K. 271",
+        "introduction, PDF pp. 21–24, Figaro IV"
+      ],
+      "items": [
+        {
+          "locator": "pp. 435–36, PDF pp. 447–48, first variation",
+          "summary": "A reduced shape extends across registers and includes the work of the bass.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Put the next page within reach"
+          ]
+        },
+        {
+          "locator": "pp. 435–37",
+          "summary": "A local demonstration puts a broad claim to work.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Put the next page within reach"
+          ]
+        },
+        {
+          "locator": "II.1, PDF pp. 74–75, 81–86",
+          "summary": "Contrast and thematic interest can conflict with insistence and the weight of a close.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Where the extra touch does damage"
+          ]
+        },
+        {
+          "locator": "II.1, PDF pp. 81–90, especially note on 86",
+          "summary": "Proportional comparison and the earlier return in Haydn complicate the tally.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
+          ]
+        },
+        {
+          "locator": "II.1, pp. 59–60, K. 271",
+          "summary": "Two pulses merge as the accompaniment and violin figures exchange activity.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How long to keep a first impression"
+          ]
+        },
+        {
+          "locator": "introduction, PDF pp. 21–24, Figaro IV",
+          "summary": "Rosen, Abert and Webster differ over how the scene coheres.",
+          "role": "support",
+          "reason": "A fixed significance for E-flat would erase the surrounding tempos and disputed reading. Keep the more transferable question of proportion."
+        }
+      ]
+    },
+    {
+      "title": "The Romantic Generation",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–18460",
+        "ch. 1, PDF pp. 19–25",
+        "ch. 8, PDF pp. 500–29, discussion of Der Lindenbaum",
+        "ch. 2, PDF pp. 59–76, especially 70",
+        "ch. 1, PDF pp. 19–32",
+        "p. 25, PDF p. 43, Paganini",
+        "preface, PDF pp. 9–15"
+      ],
+      "items": [
+        {
+          "locator": "ch. 1, PDF pp. 19–25",
+          "summary": "Instrumental distinction exposes a relation that keyboard playing can both fuse and separate.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Save the blur"
+          ]
+        },
+        {
+          "locator": "ch. 8, PDF pp. 500–29, discussion of Der Lindenbaum",
+          "summary": "Disapproval of liberties coexists with the thrill of the particular sound.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Save the blur"
+          ]
+        },
+        {
+          "locator": "ch. 1, PDF pp. 19–25",
+          "summary": "Clarification can sacrifice a fused line.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#A reason for delight or disappointment"
+          ]
+        },
+        {
+          "locator": "ch. 2, PDF pp. 59–76, especially 70",
+          "summary": "A written tonic can leave the song more open than the preceding unresolved dominant.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#How long the reversal takes"
+          ]
+        },
+        {
+          "locator": "ch. 1, PDF pp. 19–32",
+          "summary": "Decay, echo and a written inner voice support different kinds of imagined persistence.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The note still there"
+          ]
+        },
+        {
+          "locator": "p. 25, PDF p. 43, Paganini",
+          "summary": "Selective resonance makes a specifically pianistic joke in a portrait of a violinist.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The note still there"
+          ]
+        },
+        {
+          "locator": "preface, PDF pp. 9–15",
+          "summary": "Rosen justifies the restricted selection partly through a history of exclusion.",
+          "role": "support",
+          "reason": "The repertory selection cannot establish a limit on the abilities of those excluded."
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Post-Tonal Theory",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–8389",
+        "§2.9",
+        "model 1.1, pp. 22–27 and §2.9",
+        "§§1.1–13, 2.2–9, 3.1–3, 3.10, ex. 2–3",
+        "§3.6, ex. 3–20, pp. 113–14",
+        "§§3.7–10, 4.4–6, 5.1, ex. 5–8 and ch. 5 collections",
+        "ch. 6, pp. 322–25 and §§6.5.3–5",
+        "model 1.2, pp. 28–31"
+      ],
+      "items": [
+        {
+          "locator": "§2.9",
+          "summary": "Grouping must survive a return to the music.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "model 1.1, pp. 22–27 and §2.9",
+          "summary": "A recurrence can disappear on one dimension and persist on another.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How far to abstract a pitch"
+          ]
+        },
+        {
+          "locator": "§§1.1–13, 2.2–9, 3.1–3, 3.10, ex. 2–3",
+          "summary": "Distance, normal order and common-tone operations abstract different features.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How far to abstract a pitch"
+          ]
+        },
+        {
+          "locator": "§3.6, ex. 3–20, pp. 113–14",
+          "summary": "Two all-interval tetrachords with the same vector differ in class and presentation.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How far to abstract a pitch"
+          ]
+        },
+        {
+          "locator": "§§3.7–10, 4.4–6, 5.1, ex. 5–8 and ch. 5 collections",
+          "summary": "Subset, smooth connection, field, symmetry and center need separate evidence.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How far to abstract a pitch"
+          ]
+        },
+        {
+          "locator": "ch. 6, pp. 322–25 and §§6.5.3–5",
+          "summary": "Aggregate completion, ordered relations and audible partitions work at different scales.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How far to abstract a pitch"
+          ]
+        },
+        {
+          "locator": "model 1.2, pp. 28–31",
+          "summary": "A sliding Sprechstimme line introduces a problem of exact pitch.",
+          "role": "support",
+          "reason": "Keep the demand for defensible segmentation. Do not assign fixed pitch classes across a slide without evidence."
+        }
+      ]
+    },
+    {
+      "title": "A Guide to Musical Analysis",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–10461",
+        "pp. 9–26",
+        "pp. 1–4, 16–26, fig. 4",
+        "pp. 60–66, 215–33, figs. 105–07",
+        "ch. 7, pp. 237–45, figs. 109, 112–14",
+        "fig. 109, mm. 14, 35–39 and p. 244 n. 1",
+        "pp. 302–12, Webern Piano Variations I"
+      ],
+      "items": [
+        {
+          "locator": "pp. 9–26",
+          "summary": "Different representations select different relationships.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Give the credit to the right music"
+          ]
+        },
+        {
+          "locator": "pp. 1–4, 16–26, fig. 4",
+          "summary": "The opening and the retrospective key reading provide different kinds of knowledge.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A bass can make a fifth new"
+          ]
+        },
+        {
+          "locator": "pp. 60–66, 215–33, figs. 105–07",
+          "summary": "A sketch, a harmonic explanation and a listener’s memory have different authority.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#How long to keep a first impression"
+          ]
+        },
+        {
+          "locator": "ch. 7, pp. 237–45, figs. 109, 112–14",
+          "summary": "The preparation of a particular accent and the deferred end of a larger descent have different spans.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The years and the wedding"
+          ]
+        },
+        {
+          "locator": "fig. 109, mm. 14, 35–39 and p. 244 n. 1",
+          "summary": "The two text placements on the plate support a different hearing from Cook’s footnote, without proving design.",
+          "role": "dissent",
+          "cue": "This critic on Cook’s reservation",
+          "targets": [
+            "references/framework/mechanisms.md#The years and the wedding"
+          ]
+        },
+        {
+          "locator": "pp. 302–12, Webern Piano Variations I",
+          "summary": "Cook takes time around particular phrase boundaries and finds aspects of the return disappointing.",
+          "role": "support",
+          "reason": "Evidence from Stadlen for shaping does not confirm each choice. Avoid turning one performance proposal into a prescription."
+        }
+      ]
+    },
+    {
+      "title": "Emotion and Meaning in Music",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–8084",
+        "pp. 48–51, ex. 2",
+        "pp. 1–4, 23–31, 39–42, 256–58, 269–72 and VIII nn. 10–11",
+        "pp. 39–51, 256–58",
+        "pp. 135–38, 151–56 and IV nn. 12, 23",
+        "pp. 48–49, 51, ex. 2",
+        "pp. 170–78, exx. 63–71",
+        "pp. 145–56, exx. 52–53",
+        "IV, ex. 44 and VII, opening and discussion of successive deviation",
+        "pp. 135–56",
+        "VII, discussion following lines 4846–48"
+      ],
+      "items": [
+        {
+          "locator": "pp. 48–51, ex. 2",
+          "summary": "Two successive convictions can be retrospectively comic.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Before the word is finished"
+          ]
+        },
+        {
+          "locator": "pp. 1–4, 23–31, 39–42, 256–58, 269–72 and VIII nn. 10–11",
+          "summary": "Expectation and association interact. Presented mood need not be shared.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Dreading what comes next"
+          ]
+        },
+        {
+          "locator": "pp. 39–51, 256–58",
+          "summary": "Implication, connotation and felt response can differ.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "pp. 135–38, 151–56 and IV nn. 12, 23",
+          "summary": "Repetition depends on attention, belief, intervening events and remembered scale.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#What has changed when the loop comes round"
+          ]
+        },
+        {
+          "locator": "pp. 48–49, 51, ex. 2",
+          "summary": "Successive convictions and retrospective change distinguish a pun from felt ambiguity.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Two certainties and a mistake"
+          ]
+        },
+        {
+          "locator": "pp. 170–78, exx. 63–71",
+          "summary": "An irregular inner part disturbs local prediction before a turn makes the goal audible.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Two certainties and a mistake"
+          ]
+        },
+        {
+          "locator": "pp. 145–56, exx. 52–53",
+          "summary": "Meyer separates register, pulse and grouping and weighs immediate comparison against return.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Which return"
+          ]
+        },
+        {
+          "locator": "IV, ex. 44 and VII, opening and discussion of successive deviation",
+          "summary": "Saturation, a local norm and interplay offer distinct accounts of rising pressure.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#How long the reversal takes"
+          ]
+        },
+        {
+          "locator": "pp. 135–56",
+          "summary": "Immediate recurrence and a distant return afford different comparisons.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "VII, discussion following lines 4846–48",
+          "summary": "The concepts of deviation accompany broad stylistic and geographic comparisons.",
+          "role": "support",
+          "reason": "Keep the distinction between simultaneous and successive deviation. The comparison does not warrant a collective psychology."
+        }
+      ]
+    },
+    {
+      "title": "The Rest Is Noise",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–9892",
+        "ch. 13, pp. 508–10",
+        "preface and chs. 4–5",
+        "preface and chs. 1–15, especially pp. 164–70, 235–58, 317–32, 461–67, 508–10",
+        "ch. 14, Drumming and Music for 18 Musicians, lines 4101–03",
+        "ch. 8, pp. 331–32 and note p. 628",
+        "ch. 8, end of Appalachian Spring discussion",
+        "ch. 12, pp. 461–67 and p. 642",
+        "ch. 14, New York and repetition"
+      ],
+      "items": [
+        {
+          "locator": "ch. 13, pp. 508–10",
+          "summary": "A change in register renews the possibility of closure before the brass intervene.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What earns a recommendation"
+          ]
+        },
+        {
+          "locator": "preface and chs. 4–5",
+          "summary": "Different modernities make different listening routes.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#The collection has more than one order"
+          ]
+        },
+        {
+          "locator": "preface and chs. 1–15, especially pp. 164–70, 235–58, 317–32, 461–67, 508–10",
+          "summary": "These are listening routes through a selective history with different institutions and publics.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Routes into a disputed century"
+          ]
+        },
+        {
+          "locator": "ch. 14, Drumming and Music for 18 Musicians, lines 4101–03",
+          "summary": "A documented encounter opens a way into two distinct kinds of continuity.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Where one performance goes when another takes it up"
+          ]
+        },
+        {
+          "locator": "ch. 8, pp. 331–32 and note p. 628",
+          "summary": "A softening of the attack has been allowed to change the distance of the address.",
+          "role": "other speaker",
+          "cue": "Copland in the May 1973 recording session reported by Ross",
+          "targets": [
+            "references/voice/texture.md#Quietly, close by"
+          ]
+        },
+        {
+          "locator": "ch. 8, end of Appalachian Spring discussion",
+          "summary": "The larger historical interpretation is Ross’s.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Quietly, close by"
+          ]
+        },
+        {
+          "locator": "ch. 12, pp. 461–67 and p. 642",
+          "summary": "A plea changes mouths and gains force, while the crowd’s naming returns in the victim’s voice.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Cover the distance with a verb"
+          ]
+        },
+        {
+          "locator": "ch. 14, New York and repetition",
+          "summary": "Ross offers a wide line of descent from experimental practice toward hip-hop.",
+          "role": "support",
+          "reason": "Shared devices alone cannot prove that path. Keep the directly specified encounter with Alorwoyie."
+        }
+      ]
+    },
+    {
+      "title": "The Oxford History of Western Music",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–94869",
+        "II.10, Anatomy of a Joke, ex. 10–6F–H",
+        "II.10, Anatomy of a Joke, first movement and finale",
+        "II, Beethoven, identification of the Emperor, line 31090",
+        "IV.5, Preludio a Colón, ex. 5–19 and discussion",
+        "IV.5, Carrillo reception, lines 69331–86",
+        "IV.9, ex. 9–23",
+        "I.8, Musica ficta through Cadences, ex. 8–6",
+        "V.8, Einstein on the Beach and n. 59",
+        "V.8, after Wilson and n. 60",
+        "V.10, Klinghoffer, nn. 85–86",
+        "III.11, Opera as Modern Drama, ex. 11–6 through m. 81",
+        "III.11, exx. 11–5 to 11–7 and end of act III",
+        "IV.9, ex. 9–23 A–B",
+        "V.8, Tabula rasa, text around ex. 8–14a–b",
+        "V.10, First Fruits, Different Trains",
+        "V.10, First Fruits and discussion of Levinson",
+        "III.11, ex. 11–6",
+        "V, index and opening of ch. 10"
+      ],
+      "items": [
+        {
+          "locator": "II.10, Anatomy of a Joke, ex. 10–6F–H",
+          "summary": "Two stops give different amounts of information and the familiar opening can serve as an ending.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Which silence have we reached"
+          ]
+        },
+        {
+          "locator": "II.10, Anatomy of a Joke, first movement and finale",
+          "summary": "Motivic work precedes the formal development. Audience hesitation completes the joke.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Which silence have we reached"
+          ]
+        },
+        {
+          "locator": "II, Beethoven, identification of the Emperor, line 31090",
+          "summary": "The Fifth Piano Concerto is op. 73.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Dreading what comes next"
+          ]
+        },
+        {
+          "locator": "IV.5, Preludio a Colón, ex. 5–19 and discussion",
+          "summary": "The apparent failure to develop an idea is an occasion to test a timbral alternative.",
+          "role": "dissent",
+          "cue": "This critic on Taruskin’s standard of development",
+          "targets": [
+            "references/framework/decisions.md#When the critic has stopped listening too soon"
+          ]
+        },
+        {
+          "locator": "IV.5, Carrillo reception, lines 69331–86",
+          "summary": "Two reactions have different circumstances and evidentiary limits.",
+          "role": "other speaker",
+          "cue": "Reviewer and Crawford as reported by Taruskin",
+          "targets": [
+            "references/framework/decisions.md#When the critic has stopped listening too soon"
+          ]
+        },
+        {
+          "locator": "IV.9, ex. 9–23",
+          "summary": "Chronology can hide a startling harmonic discovery.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#The collection has more than one order"
+          ]
+        },
+        {
+          "locator": "I.8, Musica ficta through Cadences, ex. 8–6",
+          "summary": "An entry-based account preserves the dissonance despite crossed labels and leaves the devotional interpretation open.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#When the plate and the historian part company"
+          ]
+        },
+        {
+          "locator": "V.8, Einstein on the Beach and n. 59",
+          "summary": "The flutist and conductor describes the magnitude of a change and his own bodily response.",
+          "role": "other speaker",
+          "cue": "Ransom Wilson in liner notes",
+          "targets": [
+            "references/framework/inquiry.md#Count the witnesses"
+          ]
+        },
+        {
+          "locator": "V.8, after Wilson and n. 60",
+          "summary": "The note identifies an earlier occasion for the historian’s own retort.",
+          "role": "dissent",
+          "cue": "Taruskin in his 1989 lecture",
+          "targets": [
+            "references/framework/inquiry.md#Count the witnesses"
+          ]
+        },
+        {
+          "locator": "V.10, Klinghoffer, nn. 85–86",
+          "summary": "Taruskin identifies the responding critic as himself in 1994 and qualifies the rhetoric later.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Count the witnesses"
+          ]
+        },
+        {
+          "locator": "III.11, Opera as Modern Drama, ex. 11–6 through m. 81",
+          "summary": "The stage division motivates the harmonic deflection and simultaneous contrast of articulation.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Only one side can hear the other"
+          ]
+        },
+        {
+          "locator": "III.11, exx. 11–5 to 11–7 and end of act III",
+          "summary": "The split quartet and later reprise exploit the difference between audience and character knowledge.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Only one side can hear the other"
+          ]
+        },
+        {
+          "locator": "IV.9, ex. 9–23 A–B",
+          "summary": "Thematic and tonal return separate inside a conservative idiom.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Which return"
+          ]
+        },
+        {
+          "locator": "V.8, Tabula rasa, text around ex. 8–14a–b",
+          "summary": "Widening canonic spans lengthen the wait and the basses leave the descent incomplete.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Which return"
+          ]
+        },
+        {
+          "locator": "V.10, First Fruits, Different Trains",
+          "summary": "The remembered American referent and a second resonance coexist through the order of testimonies.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#A voice on tape has a past"
+          ]
+        },
+        {
+          "locator": "V.10, First Fruits and discussion of Levinson",
+          "summary": "An immediate hearing can depend on remembered events and audible coordination.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#A voice on tape has a past"
+          ]
+        },
+        {
+          "locator": "III.11, ex. 11–6",
+          "summary": "Two kinds of articulation coexist in the quartet.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Cover the distance with a verb"
+          ]
+        },
+        {
+          "locator": "V, index and opening of ch. 10",
+          "summary": "The extracted index misattaches Sur incises to another composer.",
+          "role": "support",
+          "reason": "Use the body of the chapter for attribution. Repeating the index would compound an apparent alignment error."
+        }
+      ]
+    },
+    {
+      "title": "Thinking in Jazz",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–13123",
+        "introduction and ch. 4",
+        "chs. 3–5, 8",
+        "ch. 4, learning from records, lines 1445–51",
+        "ch. 8, The Teller’s Trials, line 2323",
+        "chs. 3–5, lines 1006–30, 1261–81, 1695–1748",
+        "lines 1677–79 and ch. 8",
+        "ch. 8, lines 2323–79",
+        "introduction, lines 530–42, 568, 582–84 and ch. 2",
+        "introduction nn. 4, 6",
+        "ch. 3, Rendering Composed Melodies, line 1012",
+        "ch. 16 n. 23"
+      ],
+      "items": [
+        {
+          "locator": "introduction and ch. 4",
+          "summary": "Reported practice and inferred execution require different evidence.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Give the credit to the right music"
+          ]
+        },
+        {
+          "locator": "chs. 3–5, 8",
+          "summary": "Learned resources and immediate solutions interact.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "ch. 4, learning from records, lines 1445–51",
+          "summary": "Hearing one pair of hands where there were two suggested an invention.",
+          "role": "other speaker",
+          "cue": "Duvivier’s recollection",
+          "targets": [
+            "references/framework/inquiry.md#What did the other player know"
+          ]
+        },
+        {
+          "locator": "ch. 8, The Teller’s Trials, line 2323",
+          "summary": "A witness reports a mechanical cause for a change in available pitches.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What did the other player know"
+          ]
+        },
+        {
+          "locator": "chs. 3–5, lines 1006–30, 1261–81, 1695–1748",
+          "summary": "Models, bodily trials and transformations give prepared material a new range of uses.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What did the other player know"
+          ]
+        },
+        {
+          "locator": "lines 1677–79 and ch. 8",
+          "summary": "Drum colors can locate form and constrain partners.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What did the other player know"
+          ]
+        },
+        {
+          "locator": "ch. 8, lines 2323–79",
+          "summary": "The accounts distinguish invention after a mishap from cleverness assigned after the fact.",
+          "role": "other speaker",
+          "cue": "Performers including Fuller in Berliner’s interviews",
+          "targets": [
+            "references/framework/inquiry.md#What did the other player know"
+          ]
+        },
+        {
+          "locator": "introduction, lines 530–42, 568, 582–84 and ch. 2",
+          "summary": "Assembly of testimony and practical relationships complicate the conversational metaphor.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What did the other player know"
+          ]
+        },
+        {
+          "locator": "introduction nn. 4, 6",
+          "summary": "A compliment carries an unwarranted comparison.",
+          "role": "other speaker",
+          "cue": "The pianist in Berliner’s note",
+          "targets": [
+            "references/voice/stance.md#Someone may be listening too closely to answer"
+          ]
+        },
+        {
+          "locator": "ch. 3, Rendering Composed Melodies, line 1012",
+          "summary": "The return and the time it takes are essential to the admired bend.",
+          "role": "other speaker",
+          "cue": "Lou Donaldson on Hodges",
+          "targets": [
+            "references/voice/texture.md#Let a pitch have a history"
+          ]
+        },
+        {
+          "locator": "ch. 16 n. 23",
+          "summary": "Acoustic-era recordings differ in the audibility of drum and cymbal work.",
+          "role": "support",
+          "reason": "Do not reduce an instrumentation history to a single capture limit. Engineering and performance choices also vary."
+        }
+      ]
+    },
+    {
+      "title": "Saying Something",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–6562",
+        "pp. 106–20, fig. 4, ex. 14",
+        "pp. 169–75",
+        "ch. 2, rhythm section",
+        "ch. 3, ex. 11 and ch. 5, ex. 17",
+        "pp. 77–80, 89, 128",
+        "pp. 77–80, exx. 11–13",
+        "pp. 78–79, 89, 128, ex. 11",
+        "ch. 5, pp. 154–74, ex. 17, mm. 71–131",
+        "ch. 5, ex. 17, mm. 139–147 and discussion",
+        "pp. 62–63 and ch. 2 n. 21",
+        "pp. 62–63, Bradley’s, 5 August 1990",
+        "pp. 62–63, question about the soloist",
+        "pp. 169, 174–75",
+        "ch. 2 nn. 14, 21 and coda pp. 216–18",
+        "pp. 62–63",
+        "introduction pp. 4–5, 19–23"
+      ],
+      "items": [
+        {
+          "locator": "pp. 106–20, fig. 4, ex. 14",
+          "summary": "A later film, earlier recording and dramatic original answer different wants.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What earns a recommendation"
+          ]
+        },
+        {
+          "locator": "pp. 169–75",
+          "summary": "Holding a reference can be a way of responding.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "ch. 2, rhythm section",
+          "summary": "Maintenance of a reference itself enables action.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How tightly do the accents belong together"
+          ]
+        },
+        {
+          "locator": "ch. 3, ex. 11 and ch. 5, ex. 17",
+          "summary": "An independent line or a longer separation can recast apparent stimulus and response.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What did the other player know"
+          ]
+        },
+        {
+          "locator": "pp. 77–80, 89, 128",
+          "summary": "Recognition and analyst association differ in authority.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What did the other player know"
+          ]
+        },
+        {
+          "locator": "pp. 77–80, exx. 11–13",
+          "summary": "Peterson sings his recognition of Allen and his answering phrase.",
+          "role": "other speaker",
+          "cue": "Peterson on playback",
+          "targets": [
+            "references/framework/mechanisms.md#Finishing somebody’s thought"
+          ]
+        },
+        {
+          "locator": "pp. 78–79, 89, 128, ex. 11",
+          "summary": "The lower piano line makes interruption a real possibility. A later answer and Monson’s allusion concern a different span.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Finishing somebody’s thought"
+          ]
+        },
+        {
+          "locator": "ch. 5, pp. 154–74, ex. 17, mm. 71–131",
+          "summary": "Two displacements have different sizes and repairs. Audience timing complicates the value placed on recovery.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Finishing somebody’s thought"
+          ]
+        },
+        {
+          "locator": "ch. 5, ex. 17, mm. 139–147 and discussion",
+          "summary": "The second preparation uses contrasting activity and a cutoff to clear the flute entrance.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Finishing somebody’s thought"
+          ]
+        },
+        {
+          "locator": "pp. 62–63 and ch. 2 n. 21",
+          "summary": "Sustaining the sound frees the hands for something else.",
+          "role": "other speaker",
+          "cue": "Higgins on his ride cymbal",
+          "targets": [
+            "references/voice/stance.md#A question for the drummer"
+          ]
+        },
+        {
+          "locator": "pp. 62–63, Bradley’s, 5 August 1990",
+          "summary": "Monson saw a long collective change while the drummer attended to his colleagues.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#A question for the drummer"
+          ]
+        },
+        {
+          "locator": "pp. 62–63, question about the soloist",
+          "summary": "The drummer redirects a question about a colleague’s attention toward his own responsibility.",
+          "role": "other speaker",
+          "cue": "Higgins in conversation with Monson",
+          "targets": [
+            "references/voice/stance.md#A question for the drummer"
+          ]
+        },
+        {
+          "locator": "pp. 169, 174–75",
+          "summary": "Refusing to adjust and maintaining a needed reference differ in their consequences.",
+          "role": "other speaker",
+          "cue": "Peterson on finding one another",
+          "targets": [
+            "references/voice/stance.md#A question for the drummer"
+          ]
+        },
+        {
+          "locator": "ch. 2 nn. 14, 21 and coda pp. 216–18",
+          "summary": "A material possibility and a participant’s vocabulary offer different kinds of precision.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Name a voice by what changes"
+          ]
+        },
+        {
+          "locator": "pp. 62–63",
+          "summary": "The continuing sound can give a player freedom elsewhere.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Come in just here"
+          ]
+        },
+        {
+          "locator": "introduction pp. 4–5, 19–23",
+          "summary": "Shared research and the interview situation affect the testimony assembled.",
+          "role": "support",
+          "reason": "Agreement with Berliner is not automatically independent corroboration. Preserve the playback witness and the unreported view of the pianist."
+        }
+      ]
+    },
+    {
+      "title": "Presence and Pleasure",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–5794",
+        "pp. 185–90, 204–18",
+        "pp. 47–55, 73–85",
+        "pp. 47–55",
+        "pp. 73–75",
+        "ch. 7, p. 122, fig. 22",
+        "pp. 76–85, figs. 8–9",
+        "ch. 5, pp. 79–85",
+        "pp. 47–55, 73–76 and ch. 5 n. 3",
+        "pp. 63–71, fig. 3 and pp. 159–60, 185–90",
+        "pp. 185–90, 199–201 and ch. 9 n. 16",
+        "pp. 146–49, 204–18 and ch. 10 n. 1",
+        "p. 122, fig. 22",
+        "ch. 9 n. 16"
+      ],
+      "items": [
+        {
+          "locator": "pp. 185–90, 204–18",
+          "summary": "A judgment inside a performance and the possibilities of sustained participation concern different spans.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure has to last"
+          ]
+        },
+        {
+          "locator": "pp. 47–55, 73–85",
+          "summary": "Gesture can combine several parts around a tacit reference.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "pp. 47–55",
+          "summary": "A recurrent figure leaves the gesture unspecified.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How tightly do the accents belong together"
+          ]
+        },
+        {
+          "locator": "pp. 73–75",
+          "summary": "Duration, attack and a historical distinction in the drum part.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#One title and three different bits of evidence"
+          ]
+        },
+        {
+          "locator": "ch. 7, p. 122, fig. 22",
+          "summary": "An early vocal attack finds a soft continuation on the bass.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Whose attack, whose sustain"
+          ]
+        },
+        {
+          "locator": "pp. 76–85, figs. 8–9",
+          "summary": "The cut of the hat, snare and guitar make a composite attack with rival placements.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Whose attack, whose sustain"
+          ]
+        },
+        {
+          "locator": "ch. 5, pp. 79–85",
+          "summary": "Vocal cutoffs, pressure and subdivision make distinct rhythmic contributions.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Whose attack, whose sustain"
+          ]
+        },
+        {
+          "locator": "pp. 47–55, 73–76 and ch. 5 n. 3",
+          "summary": "Pattern, realization, parts and downbeat experience need separate accounts.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Whose attack, whose sustain"
+          ]
+        },
+        {
+          "locator": "pp. 63–71, fig. 3 and pp. 159–60, 185–90",
+          "summary": "An answer across the seam and vocal false starts change perceived grouping.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#What has changed when the loop comes round"
+          ]
+        },
+        {
+          "locator": "pp. 185–90, 199–201 and ch. 9 n. 16",
+          "summary": "Danielsen’s judgments vary inside a performance and the ending has an editorial alternative.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#What has changed when the loop comes round"
+          ]
+        },
+        {
+          "locator": "pp. 146–49, 204–18 and ch. 10 n. 1",
+          "summary": "The experience of a groove can change under identical repetition.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#What has changed when the loop comes round"
+          ]
+        },
+        {
+          "locator": "p. 122, fig. 22",
+          "summary": "An inconspicuous bass entry can sustain a vocal gesture.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Come in just here"
+          ]
+        },
+        {
+          "locator": "ch. 9 n. 16",
+          "summary": "An abrupt ending can be an editorial intervention.",
+          "role": "support",
+          "reason": "Leave the reason for the cutoff open. The shifts within the performance can be described without it."
+        }
+      ]
+    },
+    {
+      "title": "Anatomy of the Orchestra",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–13515",
+        "pp. 121–38, string mutes",
+        "pp. 53–56, 163–83",
+        "pp. 42, 53–56, exx. 11, 29–31",
+        "pp. 109–38, 163–83, 243–71",
+        "exx. 165–66 and pp. 243–71",
+        "pp. 243–71",
+        "pp. 109–21, Verdi Te Deum"
+      ],
+      "items": [
+        {
+          "locator": "pp. 121–38, string mutes",
+          "summary": "The climax and the practical transition impose different demands on a mute change.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Save the blur"
+          ]
+        },
+        {
+          "locator": "pp. 53–56, 163–83",
+          "summary": "Physical distribution and achievable dynamics affect an audible change.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "pp. 42, 53–56, exx. 11, 29–31",
+          "summary": "A divided section and a divided melody demand different reconstructions.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "pp. 109–38, 163–83, 243–71",
+          "summary": "Transposition, initial dynamics, muting and breath have specific local limits.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "exx. 165–66 and pp. 243–71",
+          "summary": "Quiet attacks and sustained low notes can require practical redistribution.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "pp. 243–71",
+          "summary": "A low sustained horn can require relief by another player.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "pp. 109–21, Verdi Te Deum",
+          "summary": "Del Mar reports an unresolved octave across two recordings.",
+          "role": "support",
+          "reason": "A reduction cannot settle the actual sounding octave of a performance. Retain the need to verify the part."
+        }
+      ]
+    },
+    {
+      "title": "Flow",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–3929",
+        "§1.2.1, p. 7, ex. 1.1",
+        "p. 7, ex. 1.1",
+        "chs. 5, 7–8",
+        "ch. 2, ex. 2.6, p. 45",
+        "chs. 1–2 and ch. 8, exx. 8.2–3",
+        "chs. 2–3, p. 55 and pp. 108–15, nn. 8–9",
+        "ch. 5, pp. 105–15 and n. 6",
+        "pp. 125–31, table 5.2",
+        "chs. 3–4, vocal groove and rotation",
+        "ch. 4, ex. 4.16, pp. 95–96",
+        "ch. 7, The OtherSide",
+        "ch. 8, pp. 182–94, exx. 8.2–3, 8.10–12",
+        "ch. 8, pp. 188–204 and n. 21",
+        "pp. 198–204, ex. 8.16 and table 8.1",
+        "introduction, p. xxix",
+        "§7.3, pp. 167–70, exx. 7.5–6 and n. 9",
+        "pp. 71–75, 98–100, 135, exx. 4.1 and 4.19",
+        "§§6.3.5–6.4",
+        "§1.2.1, ex. 1.1",
+        "pp. 200–03, table 8.1, flow 4"
+      ],
+      "items": [
+        {
+          "locator": "§1.2.1, p. 7, ex. 1.1",
+          "summary": "A word heard in full revises a plausible earlier segmentation.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Before the word is finished"
+          ]
+        },
+        {
+          "locator": "p. 7, ex. 1.1",
+          "summary": "Correct orthography can preempt the sound of the turn.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Before the word is finished"
+          ]
+        },
+        {
+          "locator": "chs. 5, 7–8",
+          "summary": "Timing, density and rhyme supply independent evidence.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Follow the relation that carries the strain"
+          ]
+        },
+        {
+          "locator": "ch. 2, ex. 2.6, p. 45",
+          "summary": "Different evidence yields different counts over the same delivery.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Does the phrase go over the bar"
+          ]
+        },
+        {
+          "locator": "chs. 1–2 and ch. 8, exx. 8.2–3",
+          "summary": "The metric reference, discretization and continuously timed evidence answer different questions.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Does the phrase go over the bar"
+          ]
+        },
+        {
+          "locator": "chs. 2–3, p. 55 and pp. 108–15, nn. 8–9",
+          "summary": "Stress, accent, rhyme, breath and line require independent annotation and circular comparison.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Does the phrase go over the bar"
+          ]
+        },
+        {
+          "locator": "ch. 5, pp. 105–15 and n. 6",
+          "summary": "Timing, occupation, variation and rhyme intervals describe different sorts of momentum.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Does the phrase go over the bar"
+          ]
+        },
+        {
+          "locator": "pp. 125–31, table 5.2",
+          "summary": "An artist-specific comparison motivates a hypothesis of reserve with limits on precise statistical reuse.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Does the phrase go over the bar"
+          ]
+        },
+        {
+          "locator": "chs. 3–4, vocal groove and rotation",
+          "summary": "Rotational class omits phase, internal periodicity and the particular accents a listener accepts.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How tightly do the accents belong together"
+          ]
+        },
+        {
+          "locator": "ch. 4, ex. 4.16, pp. 95–96",
+          "summary": "An inferred accent and an ignored prominence jointly sustain one hearing.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How tightly do the accents belong together"
+          ]
+        },
+        {
+          "locator": "ch. 7, The OtherSide",
+          "summary": "The stable voice can anchor a variable accompaniment.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How tightly do the accents belong together"
+          ]
+        },
+        {
+          "locator": "ch. 8, pp. 182–94, exx. 8.2–3, 8.10–12",
+          "summary": "Continuous onsets and backing streams make lateness reference dependent.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Which stream is late"
+          ]
+        },
+        {
+          "locator": "ch. 8, pp. 188–204 and n. 21",
+          "summary": "The four adjustments can combine or leave an irreducible difference.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Which stream is late"
+          ]
+        },
+        {
+          "locator": "pp. 198–204, ex. 8.16 and table 8.1",
+          "summary": "Persistent local non-alignment survives uncertainty over calculated fits.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Which stream is late"
+          ]
+        },
+        {
+          "locator": "introduction, p. xxix",
+          "summary": "An unexpected placement of a remote part took time to appreciate.",
+          "role": "other speaker",
+          "cue": "Kweli on the placement of his verse",
+          "targets": [
+            "references/framework/inquiry.md#Which stream is late"
+          ]
+        },
+        {
+          "locator": "§7.3, pp. 167–70, exx. 7.5–6 and n. 9",
+          "summary": "Rhyme recurrence accelerates alongside a change in the backing without establishing order of production.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#When the rapper speeds up without going faster"
+          ]
+        },
+        {
+          "locator": "pp. 71–75, 98–100, 135, exx. 4.1 and 4.19",
+          "summary": "The contrast of demo and release makes the onset of sustained organization dramatically consequential.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#When the rapper speeds up without going faster"
+          ]
+        },
+        {
+          "locator": "§§6.3.5–6.4",
+          "summary": "The same displacement changes dramatic force and technical ranking has social stakes.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#When the rapper speeds up without going faster"
+          ]
+        },
+        {
+          "locator": "§1.2.1, ex. 1.1",
+          "summary": "Foreknowledge can spoil a small rhythmic revelation.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Come in just here"
+          ]
+        },
+        {
+          "locator": "pp. 200–03, table 8.1, flow 4",
+          "summary": "The printed raw values and fit descriptions disagree.",
+          "role": "support",
+          "reason": "Do not rank fits or reuse the conflicting figures. The residual spread in the display still matters."
+        }
+      ]
+    },
+    {
+      "title": "Making Beats",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–5570",
+        "pp. 186–88",
+        "pp. 181–93",
+        "chs. 4–6 and afterword, pp. 199–217",
+        "pp. 73–74, 137–49 and 2014 afterword",
+        "pp. 12–15, 24, 36–37, 137–40",
+        "pp. 12–15, 137–40, 166–68",
+        "chs. 4–6, especially pp. 107–18, 137–49",
+        "pp. 111–12, 140–46",
+        "pp. 73–74, 140–46",
+        "pp. 107–08, fig. 2",
+        "p. 107, response to Player’s Anthem",
+        "pp. 141–42, 155, 186 and ch. 6 n. 9",
+        "2014 afterword",
+        "p. 112 and surrounding discussion"
+      ],
+      "items": [
+        {
+          "locator": "pp. 186–88",
+          "summary": "A working DJ can value an ending as a place for the following record.",
+          "role": "other speaker",
+          "cue": "Oliver Wang on the join",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure has to last"
+          ]
+        },
+        {
+          "locator": "pp. 181–93",
+          "summary": "The uses of listening records, dance programming and playback in a car differ.",
+          "role": "other speaker",
+          "cue": "Prince Paul and Mr. Supreme",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure has to last"
+          ]
+        },
+        {
+          "locator": "chs. 4–6 and afterword, pp. 199–217",
+          "summary": "Circulation changes the force of inherited production practices.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure has to last"
+          ]
+        },
+        {
+          "locator": "pp. 181–93",
+          "summary": "A DJ and a listener can put a track to different tests.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#A reason for delight or disappointment"
+          ]
+        },
+        {
+          "locator": "pp. 73–74, 137–49 and 2014 afterword",
+          "summary": "Production choices and historically situated norms restrict what resemblance proves.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What evidence connects the machine to the music"
+          ]
+        },
+        {
+          "locator": "pp. 12–15, 24, 36–37, 137–40",
+          "summary": "Selecting loop boundaries creates a new relation and need not explain every response.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#When does a break begin to exist"
+          ]
+        },
+        {
+          "locator": "pp. 12–15, 137–40, 166–68",
+          "summary": "Discovery and prolonged attention are parts of production practice.",
+          "role": "other speaker",
+          "cue": "Producers including DJ Kool Akiem",
+          "targets": [
+            "references/framework/mechanisms.md#When does a break begin to exist"
+          ]
+        },
+        {
+          "locator": "chs. 4–6, especially pp. 107–18, 137–49",
+          "summary": "Four levels of compositional judgment include social knowledge.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#When does a break begin to exist"
+          ]
+        },
+        {
+          "locator": "pp. 111–12, 140–46",
+          "summary": "Domino, Negus I and King Otto describe distinct consequences of timing and filtering.",
+          "role": "other speaker",
+          "cue": "Domino, Negus I and King Otto",
+          "targets": [
+            "references/framework/mechanisms.md#When does a break begin to exist"
+          ]
+        },
+        {
+          "locator": "pp. 73–74, 140–46",
+          "summary": "Resampling, retained dirt and added crackle complicate identification by ear.",
+          "role": "other speaker",
+          "cue": "The Angel",
+          "targets": [
+            "references/framework/mechanisms.md#When does a break begin to exist"
+          ]
+        },
+        {
+          "locator": "pp. 107–08, fig. 2",
+          "summary": "Rearrangement keeps enough of a bass identity for a reply to be legible.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Where one performance goes when another takes it up"
+          ]
+        },
+        {
+          "locator": "p. 107, response to Player’s Anthem",
+          "summary": "A producer recognizes an answer across tracks.",
+          "role": "other speaker",
+          "cue": "Jake One in interview",
+          "targets": [
+            "references/framework/mechanisms.md#Where one performance goes when another takes it up"
+          ]
+        },
+        {
+          "locator": "pp. 141–42, 155, 186 and ch. 6 n. 9",
+          "summary": "The judgments of timing and manual control belong to different witnesses.",
+          "role": "other speaker",
+          "cue": "Supreme, Samson S. and Prince Paul on RZA",
+          "targets": [
+            "references/voice/texture.md#How heavy is busy"
+          ]
+        },
+        {
+          "locator": "2014 afterword",
+          "summary": "Community membership, discipline and production practice change.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "p. 112 and surrounding discussion",
+          "summary": "Available time increases on sampling at a higher turntable speed.",
+          "role": "support",
+          "reason": "The stated halving is unsafe. Duration going from 33⅓ to 45 rpm scales by about 0.741. Keep the artist’s practical point distinct from the arithmetic."
+        }
+      ]
+    },
+    {
+      "title": "The New Blue Music",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–9648",
+        "pp. 168–97",
+        "pp. 55–56, ex. 18 and pp. 89–91, ex. 30",
+        "pp. 89–91",
+        "pp. 21–23, 79, 148, 168–75, 177–97, tables 2, 11, 13",
+        "pp. 152–56, ex. 53, 1:12–17",
+        "ch. 2, pp. 53–56 and appendix C, p. 203",
+        "pp. 21–23, ex. 2, 0:47–53",
+        "pp. 95–96, exx. 34–35",
+        "pp. 85–86, ex. 29",
+        "pp. 162–64, 183, 190"
+      ],
+      "items": [
+        {
+          "locator": "pp. 168–97",
+          "summary": "A dated sample underlies the historical argument.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#The collection has more than one order"
+          ]
+        },
+        {
+          "locator": "pp. 55–56, ex. 18 and pp. 89–91, ex. 30",
+          "summary": "Title arrivals and the opening use different transcriptions and issues.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#One title and three different bits of evidence"
+          ]
+        },
+        {
+          "locator": "pp. 89–91",
+          "summary": "Section lengths and cycles describe another aspect of change.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#One title and three different bits of evidence"
+          ]
+        },
+        {
+          "locator": "pp. 21–23, 79, 148, 168–75, 177–97, tables 2, 11, 13",
+          "summary": "Sampling limits and counting rules constrain historical generalization.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How much of a history can a sample carry"
+          ]
+        },
+        {
+          "locator": "pp. 152–56, ex. 53, 1:12–17",
+          "summary": "Length, subdivision and simultaneous activity distinguish the jobs of several layers.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#How heavy is busy"
+          ]
+        },
+        {
+          "locator": "ch. 2, pp. 53–56 and appendix C, p. 203",
+          "summary": "The interview distinguishes accented places from the distribution of time inside the pair.",
+          "role": "other speaker",
+          "cue": "Brown’s demonstration as approximated by Ripani",
+          "targets": [
+            "references/voice/texture.md#How heavy is busy"
+          ]
+        },
+        {
+          "locator": "pp. 21–23, ex. 2, 0:47–53",
+          "summary": "Successive inflections of a degree differ within a passage.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Let a pitch have a history"
+          ]
+        },
+        {
+          "locator": "pp. 95–96, exx. 34–35",
+          "summary": "The two settings differ in cutoff, inflection and harmonic company.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Let a pitch have a history"
+          ]
+        },
+        {
+          "locator": "pp. 85–86, ex. 29",
+          "summary": "Stops, the entrance of roughness and a final run are separately audible features.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Name a voice by what changes"
+          ]
+        },
+        {
+          "locator": "pp. 162–64, 183, 190",
+          "summary": "A broad account of pitch in rap sits uneasily beside the discussion of a changing voice over a changing backing.",
+          "role": "support",
+          "reason": "Avoid a claim of pitchlessness. The accompaniment also changes, preventing attribution of the whole difference to the voice."
+        }
+      ]
+    },
+    {
+      "title": "The Study of Orchestration",
+      "scope": "full",
+      "read": [
+        "Entire reading text, lines 1–26520",
+        "ch. 2, exx. 2–23 to 25",
+        "chs. 2, 14–16, especially exx. 15–36 to 38",
+        "ch. 2, p. 20, exx. 2–23 to 25 and discussion of bowings",
+        "ch. 8, PDF pp. 260–85, distribution of winds",
+        "ch. 15, p. 566, ex. 15–14 and ch. 16",
+        "ch. 15, ex. 15–10, pp. 563–64",
+        "chs. 16–17, Carmen III no. 22 and Pictures at an Exhibition",
+        "ch. 14, finale of Symphony no. 4, PDF pp. 544–45",
+        "ex. 15–14",
+        "ch. 2, PDF pp. 22–31 and 67"
+      ],
+      "items": [
+        {
+          "locator": "ch. 2, exx. 2–23 to 25",
+          "summary": "A written bow and a sounding phrase can have different boundaries.",
+          "role": "support",
+          "targets": [
+            "references/framework/index.md#Give the credit to the right music"
+          ]
+        },
+        {
+          "locator": "chs. 2, 14–16, especially exx. 15–36 to 38",
+          "summary": "Overlap, accent, equipment and practical changeover condition distribution.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "ch. 2, p. 20, exx. 2–23 to 25 and discussion of bowings",
+          "summary": "Sounding continuity can outlast any individual bow.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "ch. 8, PDF pp. 260–85, distribution of winds",
+          "summary": "The relative positions of two pairs affect prominence and fusion.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "ch. 15, p. 566, ex. 15–14 and ch. 16",
+          "summary": "Spacing and continuity can outweigh ease of balance. Virtuoso activity can accompany.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "ch. 15, ex. 15–10, pp. 563–64",
+          "summary": "The redistribution of chord members and the whole entrance have distinct effects.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "chs. 16–17, Carmen III no. 22 and Pictures at an Exhibition",
+          "summary": "A pitch reference or sustained resonance can survive changes to the literal writing.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hands did that sound take"
+          ]
+        },
+        {
+          "locator": "ch. 14, finale of Symphony no. 4, PDF pp. 544–45",
+          "summary": "A change in damping protects a particular silence despite similar notation.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The note still there"
+          ]
+        },
+        {
+          "locator": "ex. 15–14",
+          "summary": "A difficult exposed flute belongs to a particular spacing.",
+          "role": "support",
+          "targets": [
+            "references/voice/index.md#When I think they blew it"
+          ]
+        },
+        {
+          "locator": "ch. 2, PDF pp. 22–31 and 67",
+          "summary": "A caveat on simultaneous playing sits beside allowance for a forceful triple attack.",
+          "role": "support",
+          "reason": "Keep onset, duration and dynamic separate. A blanket prohibition would remove an actual option."
+        }
+      ]
+    }
+  ]
+}

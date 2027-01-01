@@ -1,1251 +1,990 @@
 {
-  "generated": "2026-09-22",
-  "token_method": "script-density; estimates, not provider usage",
+  "rebuilt": "2027-01-01",
   "source_count": 29,
   "source_files_not_distributed": true,
+  "coverage": "All supplied reading texts. Original examples checked selectively. Prior copies and repair records in round-6/root-snapshot.",
   "sources": [
     {
       "id": "lena",
+      "short_title": "Banding Together",
       "title": "Banding Together: How Communities Create Genres in Popular Music",
       "authors": "Jennifer C. Lena",
       "edition": "2012",
       "publisher": "Princeton University Press",
-      "source_filename": "Banding-Together-How-Communities-Create-Genres-in-Popular-Music-Jennifer-C-Lena.md",
-      "sha256": "f4f15d7aabab04f455a9d1da945413ea48e51c0c8da54e017aac09ee50bd2047",
-      "format": "md",
-      "extracted_lines": 2583,
-      "extracted_estimated_tokens": 151442,
-      "section_count": 5,
-      "reference": "references/reference-lena-genre-communities.md",
-      "reference_budget": 6654,
-      "distilled_tokens": 2187,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Banding-Together-How-Communities-Create-Genres-in-Popular-Music-Jennifer-C-Lena.md",
-        "before_sha256": "ad3fa804aac2d32f6f5da327c57a96b726c9865d8deaaa1aed6c51c9c5e01e73",
         "sha256": "f4f15d7aabab04f455a9d1da945413ea48e51c0c8da54e017aac09ee50bd2047",
         "bytes": 613110,
         "lines": 2583,
         "repair": "PDF illustrations",
-        "image_placements": 4,
-        "image_files": 4,
-        "internal_links": 0,
-        "companion_pdf_pages": 257
+        "image_placements": 4
       },
-      "reference_sha256": "63bb61765003b69e34ae454b6a0370b963ef7885c60e36386f78aa8db10822a0",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "8d775aeb704365c337bb4c49fda2ba8610e34b4100eed1668fc846564f50a558",
+        "bytes": 613089,
+        "lines": 2583,
+        "blocks": 196
+      },
+      "contribution": "Hear the choreography of sharing a microphone and identify who keeps a genre going.",
+      "former_path": "references/reference-lena-genre-communities.md",
+      "destinations": [
+        "references/framework/index.md#The collection has more than one order",
+        "references/framework/lenses.md#When the sound travels under another name",
+        "references/voice/index.md#Several people may be here"
+      ]
     },
     {
       "id": "katz",
+      "short_title": "Capturing Sound",
       "title": "Capturing Sound: How Technology Has Changed Music",
       "authors": "Mark Katz",
-      "edition": "2010 revised edition; first edition 2004",
+      "edition": "2010 revised edition, first edition 2004",
       "publisher": "University of California Press",
-      "source_filename": "Capturing-Sound-Mark-Katz.md",
-      "sha256": "8f4c5713acd98a2dfc4e196b528c4271e72116c919565a27adcf00c5097303c2",
-      "format": "md",
-      "extracted_lines": 3507,
-      "extracted_estimated_tokens": 193000,
-      "section_count": 8,
-      "reference": "references/reference-katz-phonograph-effects.md",
-      "reference_budget": 7543,
-      "distilled_tokens": 2267,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Capturing-Sound-Mark-Katz.md",
-        "before_sha256": "bc7b1cbb0a0d9748803595ea9a576faef8d0f2ca1e6db4b1f282e8c66296ec85",
         "sha256": "8f4c5713acd98a2dfc4e196b528c4271e72116c919565a27adcf00c5097303c2",
         "bytes": 786061,
         "lines": 3507,
         "repair": "PDF illustrations",
-        "image_placements": 7,
-        "image_files": 7,
-        "internal_links": 0,
-        "companion_pdf_pages": 336
+        "image_placements": 7
       },
-      "reference_sha256": "791e8b7002043e26ccc287c76d3ef328726b26c4da6167b796b3b48e5826e055",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "c51f3b4d4a213dc88b8a11f93e7a15067c272781989e6193ab6ac60879692cc6",
+        "bytes": 785861,
+        "lines": 3507,
+        "blocks": 241
       },
-      "round_6": "retained"
+      "contribution": "Connect a property of recording to a changed decision and recognize a quoted performance.",
+      "former_path": "references/reference-katz-phonograph-effects.md",
+      "destinations": [
+        "references/framework/index.md#The collection has more than one order",
+        "references/framework/inquiry.md#What evidence connects the machine to the music",
+        "references/framework/mechanisms.md#Where one performance goes when another takes it up",
+        "references/voice/index.md#Several people may be here"
+      ]
     },
     {
       "id": "brackett",
+      "short_title": "Categorizing Sound",
       "title": "Categorizing Sound: Genre and Twentieth-Century Popular Music",
       "authors": "David Brackett",
       "edition": "2016",
       "publisher": "University of California Press",
-      "source_filename": "Categorizing-Sound-Genre-and-Twentieth-Century-Popular-Music-David-Brackett.md",
-      "sha256": "fbe2f01abcd585a14721d17b4a8328aa6cb38a4646262b329d899a6fd59d3cef",
-      "format": "md",
-      "extracted_lines": 6096,
-      "extracted_estimated_tokens": 278743,
-      "section_count": 9,
-      "reference": "references/reference-brackett-genre-categories.md",
-      "reference_budget": 7800,
-      "distilled_tokens": 2385,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Categorizing-Sound-Genre-and-Twentieth-Century-Popular-Music-David-Brackett.md",
-        "before_sha256": "a7fefc1b00b4d91cb01277d90269a4527990278465394bb20cc96cc056b6c704",
         "sha256": "fbe2f01abcd585a14721d17b4a8328aa6cb38a4646262b329d899a6fd59d3cef",
         "bytes": 1139592,
         "lines": 6096,
         "repair": "PDF illustrations",
-        "image_placements": 59,
-        "image_files": 59,
-        "internal_links": 0,
-        "companion_pdf_pages": 385
+        "image_placements": 59
       },
-      "reference_sha256": "408637dd165e46cdb67244c4a2a820e3f85ad7d881d99157bdc805348b674289",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "383e070ed484878239f3b54034ce2005482d9ee6163a04f3e5162c6f8509da72",
+        "bytes": 1138791,
+        "lines": 6096,
+        "blocks": 324
+      },
+      "contribution": "Check chart gaps, labels and the actual distribution of variety across a crossover.",
+      "former_path": "references/reference-brackett-genre-categories.md",
+      "destinations": [
+        "references/framework/index.md#The collection has more than one order",
+        "references/framework/inquiry.md#How much of a history can a sample carry",
+        "references/framework/inquiry.md#One title and three different bits of evidence",
+        "references/framework/lenses.md#When the sound travels under another name",
+        "references/voice/texture.md#How heavy is busy"
+      ]
     },
     {
       "id": "wald",
+      "short_title": "How the Beatles Destroyed Rock ’n’ Roll",
       "title": "How the Beatles Destroyed Rock ’n’ Roll: An Alternative History of American Popular Music",
       "authors": "Elijah Wald",
       "edition": "2009",
       "publisher": "Oxford University Press",
-      "source_filename": "How-the-Beatles-destroyed-rock-n-roll-an-alternative-history-of-American-popular.md",
-      "sha256": "685d9774658e52f6b2de662acb97b08565899ac6bff6fa270e8431709c8e3ac4",
-      "format": "md",
-      "extracted_lines": 16563,
-      "extracted_estimated_tokens": 296645,
-      "section_count": 18,
-      "reference": "references/reference-wald-alternative-pop-history.md",
-      "reference_budget": 9664,
-      "distilled_tokens": 2569,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "How-the-Beatles-destroyed-rock-n-roll-an-alternative-history-of-American-popular.md",
-        "before_sha256": "7bada5940246d6f3c94441fde6ad98e93d02188b86d102c9102796f85b3e587a",
         "sha256": "685d9774658e52f6b2de662acb97b08565899ac6bff6fa270e8431709c8e3ac4",
         "bytes": 1188195,
         "lines": 16563,
         "repair": "PDF illustrations",
-        "image_placements": 16,
-        "image_files": 16,
-        "internal_links": 0,
-        "companion_pdf_pages": 358
+        "image_placements": 16
       },
-      "reference_sha256": "bef47319169d5d94e040061be4becb4482ae7c199448301e032df0d8dd23d320",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "0d3f0e0bf2e6d9edce5291af01896fd00734e58ec3a20f96c694eb2e6d6404a4",
+        "bytes": 1101397,
+        "lines": 16563,
+        "blocks": 272
+      },
+      "contribution": "Restore dancers and everyday work to a history organized around durable favorites.",
+      "former_path": "references/reference-wald-alternative-pop-history.md",
+      "destinations": [
+        "references/framework/decisions.md#What earns a recommendation",
+        "references/framework/index.md#The collection has more than one order",
+        "references/framework/inquiry.md#How much of a history can a sample carry",
+        "references/framework/lenses.md#The occasion as part of the piece we know",
+        "references/voice/index.md#When I think they blew it"
+      ]
     },
     {
       "id": "wilson",
+      "short_title": "Let’s Talk About Love",
       "title": "Let’s Talk About Love: Why Other People Have Such Bad Taste",
       "authors": "Carl Wilson, with contributors",
-      "edition": "2014 expanded edition; Part One originally 2007",
+      "edition": "2014 expanded edition, Part One originally 2007",
       "publisher": "Bloomsbury",
-      "source_filename": "Lets-Talk-About-Love-Why-Other-People-Have-Such-Bad-Taste-Carl-Wilson.md",
-      "sha256": "a1302984d96085b62801c9fbf5013468cd26b6ecc7830d4c6be60906c5fe5474",
-      "format": "md",
-      "extracted_lines": 1844,
-      "extracted_estimated_tokens": 124014,
-      "section_count": 27,
-      "reference": "references/reference-wilson-taste-and-criticism.md",
-      "reference_budget": 11094,
-      "distilled_tokens": 2289,
       "language": "English",
-      "quality": "Supplied Markdown conversion; paragraph word splits, running heads and some damaged tables/notation remain in source",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Lets-Talk-About-Love-Why-Other-People-Have-Such-Bad-Taste-Carl-Wilson.md",
-        "before_sha256": "a1302984d96085b62801c9fbf5013468cd26b6ecc7830d4c6be60906c5fe5474",
         "sha256": "a1302984d96085b62801c9fbf5013468cd26b6ecc7830d4c6be60906c5fe5474",
         "bytes": 505988,
         "lines": 1844,
         "repair": "Retained",
-        "image_placements": 0,
-        "image_files": 0,
-        "internal_links": 0,
-        "companion_pdf_pages": 312
+        "image_placements": 0
       },
-      "reference_sha256": "489cff06f8d0cf737e6095c8647889387c88c745ff42b1316fe40f2915a578b1",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "a1302984d96085b62801c9fbf5013468cd26b6ecc7830d4c6be60906c5fe5474",
+        "bytes": 505988,
+        "lines": 1844,
+        "blocks": 136
+      },
+      "contribution": "Give sentiment a fair hearing, judge a duet and find out what the critic actually reconsidered.",
+      "former_path": "references/reference-wilson-taste-and-criticism.md",
+      "destinations": [
+        "references/framework/decisions.md#Let them make all that noise",
+        "references/framework/decisions.md#What did giving the record another chance change",
+        "references/framework/index.md#A listener can change",
+        "references/framework/index.md#A reason for delight or disappointment",
+        "references/voice/index.md#Several people may be here",
+        "references/voice/index.md#When I think they blew it",
+        "references/voice/stance.md#Who has to take whose hand"
+      ]
     },
     {
       "id": "denora",
+      "short_title": "Music in Everyday Life",
       "title": "Music in Everyday Life",
       "authors": "Tia DeNora",
       "edition": "2000",
       "publisher": "Cambridge University Press",
-      "source_filename": "Music-in-everyday-life-DeNora-Tia.md",
-      "sha256": "05d05c7d3d2a01cfc828f1ef43e2719e4896c9853513196ad374e7349988db11",
-      "format": "md",
-      "extracted_lines": 2418,
-      "extracted_estimated_tokens": 129419,
-      "section_count": 6,
-      "reference": "references/reference-denora-music-in-use.md",
-      "reference_budget": 6974,
-      "distilled_tokens": 2203,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Music-in-everyday-life-DeNora-Tia.md",
-        "before_sha256": "06f28b2f165d732faa2eaa843ab699a815d5105e7b584393d0a7190f0fc1d41e",
         "sha256": "05d05c7d3d2a01cfc828f1ef43e2719e4896c9853513196ad374e7349988db11",
         "bytes": 526113,
         "lines": 2418,
         "repair": "PDF illustrations",
-        "image_placements": 7,
-        "image_files": 7,
-        "internal_links": 0,
-        "companion_pdf_pages": 204
+        "image_placements": 7
       },
-      "reference_sha256": "f7fbd4fed3fb0fb037709ccf9f949817d1be9587ac4a3e58816b52efbdb46172",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "7fae14d2b47fd2c12b68f74d0611a10835b23f181282642b833f9ec76d376e6d",
+        "bytes": 526004,
+        "lines": 2418,
+        "blocks": 156
+      },
+      "contribution": "Trace a choice of music into an action and notice the cost of a familiar association.",
+      "former_path": "references/reference-denora-music-in-use.md",
+      "destinations": [
+        "references/framework/decisions.md#Whose pleasure has to last",
+        "references/framework/index.md#A listener can change",
+        "references/framework/lenses.md#The occasion as part of the piece we know",
+        "references/voice/architecture.md#Let the reply change the beginning",
+        "references/voice/stance.md#When to push back on a listener",
+        "references/voice/stance.md#Who has to take whose hand"
+      ]
     },
     {
       "id": "moore",
+      "short_title": "Song Means",
       "title": "Song Means: Analysing and Interpreting Recorded Popular Song",
       "authors": "Allan F. Moore",
       "edition": "2012",
       "publisher": "Ashgate",
-      "source_filename": "Song-Means-Analysing-and-Interpreting-Recorded-Popular-Song-Allan-F-Moore.md",
-      "sha256": "894199bcf6425d0681932b21dd60fbedb1548c2067deef2db38105d1ee065fbb",
-      "format": "md",
-      "extracted_lines": 5153,
-      "extracted_estimated_tokens": 297321,
-      "section_count": 11,
-      "reference": "references/reference-moore-song-means.md",
-      "reference_budget": 8275,
-      "distilled_tokens": 2771,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Song-Means-Analysing-and-Interpreting-Recorded-Popular-Song-Allan-F-Moore.md",
-        "before_sha256": "bb577a8b9c12f1942778a391501437deaa416d6dbf1c26f6695b4c08c2282741",
         "sha256": "894199bcf6425d0681932b21dd60fbedb1548c2067deef2db38105d1ee065fbb",
         "bytes": 1215302,
         "lines": 5153,
         "repair": "PDF illustrations",
-        "image_placements": 106,
-        "image_files": 106,
-        "internal_links": 0,
-        "companion_pdf_pages": 412
+        "image_placements": 106
       },
-      "reference_sha256": "05e80c71c066aa3fc1b28304c085af1dddaba254f893f30a323aeb7bcc2d543e",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "09d8dde7c9958707d233dd7d8b274f352263ddde33324a4bba49caa6286d8368",
+        "bytes": 1215298,
+        "lines": 5153,
+        "blocks": 352
       },
-      "round_6": "retained"
+      "contribution": "Hear an accompaniment take sides and separate apparent space from studio fact.",
+      "former_path": "references/reference-moore-song-means.md",
+      "destinations": [
+        "references/framework/decisions.md#How much explanation does a sound deserve",
+        "references/framework/decisions.md#Save the blur",
+        "references/framework/decisions.md#Where the extra touch does damage",
+        "references/framework/index.md#A reason for delight or disappointment",
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/index.md#Take the entrance twice",
+        "references/framework/lenses.md#One song and several objects",
+        "references/framework/mechanisms.md#How long the reversal takes",
+        "references/framework/mechanisms.md#One syllable can take over from a drum",
+        "references/framework/mechanisms.md#The accompaniment has an opinion",
+        "references/voice/index.md#Several people may be here",
+        "references/voice/index.md#When I love it"
+      ]
     },
     {
       "id": "spotify",
+      "short_title": "Spotify Teardown",
       "title": "Spotify Teardown: Inside the Black Box of Streaming Music",
       "authors": "Maria Eriksson, Rasmus Fleischer, Anna Johansson, Pelle Snickars and Patrick Vonderau",
       "edition": "2019",
       "publisher": "MIT Press",
-      "source_filename": "Spotify-Teardown-Inside-the-Black-Box-of-Streaming-Music-Maria-Eriksson-Rasmus-F.md",
-      "sha256": "bc6f2e0196547e6d94e4255df89234460208c73ab97bd3a230d5f64417c10ce8",
-      "format": "md",
-      "extracted_lines": 2390,
-      "extracted_estimated_tokens": 161765,
-      "section_count": 4,
-      "reference": "references/reference-eriksson-streaming-mediation.md",
-      "reference_budget": 6300,
-      "distilled_tokens": 2464,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Spotify-Teardown-Inside-the-Black-Box-of-Streaming-Music-Maria-Eriksson-Rasmus-F.md",
-        "before_sha256": "12e6420269b34975eace0d9a6fb0dbee768dc6ed7bc602bdbf74561ec8a22065",
         "sha256": "bc6f2e0196547e6d94e4255df89234460208c73ab97bd3a230d5f64417c10ce8",
         "bytes": 656854,
         "lines": 2390,
         "repair": "PDF illustrations",
-        "image_placements": 37,
-        "image_files": 37,
-        "internal_links": 0,
-        "companion_pdf_pages": 257
+        "image_placements": 37
       },
-      "reference_sha256": "77541ee14598625579be43e87ef546fef1542f286b01984dabbd961419e43c04",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "d8e2e96f7cb05a3f3a6c6f765d61244d9877a033d843ef8faa47309da548070f",
+        "bytes": 656802,
+        "lines": 2390,
+        "blocks": 198
+      },
+      "contribution": "Check where a credit, recommendation or rule came from and when it applied.",
+      "former_path": "references/reference-eriksson-streaming-mediation.md",
+      "destinations": [
+        "references/framework/index.md#The collection has more than one order",
+        "references/framework/inquiry.md#Who put this record here"
+      ]
     },
     {
       "id": "huron",
+      "short_title": "Sweet Anticipation",
       "title": "Sweet Anticipation: Music and the Psychology of Expectation",
       "authors": "David Huron",
       "edition": "2006",
       "publisher": "MIT Press",
-      "source_filename": "Sweet-Anticipation-Music-and-the-Psychology-of-Expectation-Huron-David.md",
-      "sha256": "4bcd7bec4620c360737a7b98f6e9c3aaef6b9e3d39b39dc9be737f740de3e615",
-      "format": "md",
-      "extracted_lines": 7822,
-      "extracted_estimated_tokens": 328575,
-      "section_count": 17,
-      "reference": "references/reference-huron-musical-expectation.md",
-      "reference_budget": 9485,
-      "distilled_tokens": 2940,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Sweet-Anticipation-Music-and-the-Psychology-of-Expectation-Huron-David.md",
-        "before_sha256": "6b5d205f62ff215c4f70d6e4ff926366070ccc1599a3c1c760d939f8885debf9",
         "sha256": "4bcd7bec4620c360737a7b98f6e9c3aaef6b9e3d39b39dc9be737f740de3e615",
         "bytes": 1324576,
         "lines": 7822,
         "repair": "PDF illustrations",
-        "image_placements": 115,
-        "image_files": 115,
-        "internal_links": 24,
-        "companion_pdf_pages": 477
+        "image_placements": 115
       },
-      "reference_sha256": "d8452c99743f5734930b33979a6fba4ad5629dcad79b9b0451949b0c1543c418",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "5107d7507965086863788a463375663d8987d7af818773aaa4997c16ac7f6b8b",
+        "bytes": 1324541,
+        "lines": 7822,
+        "blocks": 385
+      },
+      "contribution": "Separate foreknowledge, preparation, physical response and delight or regret.",
+      "former_path": "references/reference-huron-musical-expectation.md",
+      "destinations": [
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/mechanisms.md#How long the reversal takes",
+        "references/voice/architecture.md#Dreading what comes next",
+        "references/voice/architecture.md#Which silence have we reached"
+      ]
     },
     {
       "id": "hennion",
+      "short_title": "The Passion for Music",
       "title": "The Passion for Music: A Sociology of Mediation",
-      "authors": "Antoine Hennion; translated by Margaret Rigaud and Peter Collier",
-      "edition": "2015 English edition; revised translation of 1993 French work",
-      "publisher": "Ashgate; supplied front matter also names Routledge",
-      "source_filename": "The-Passion-for-Music-A-Sociology-of-Mediation-etc.md",
-      "sha256": "6881ca8c3e1527da07efd373638830030a2502a8c655b913640ac74c05924e3d",
-      "format": "md",
-      "extracted_lines": 3659,
-      "extracted_estimated_tokens": 257519,
-      "section_count": 9,
-      "reference": "references/reference-hennion-mediation-and-taste.md",
-      "reference_budget": 7800,
-      "distilled_tokens": 2640,
+      "authors": "Antoine Hennion, translated by Margaret Rigaud and Peter Collier",
+      "edition": "2015 English edition, revised translation of 1993 French work",
+      "publisher": "Ashgate, supplied front matter also names Routledge",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "The-Passion-for-Music-A-Sociology-of-Mediation-etc.md",
-        "before_sha256": "ea8c3473fa4f36e4f9ac5083434460b3079161a20f7f4692db0f0067bb2ccba3",
         "sha256": "6881ca8c3e1527da07efd373638830030a2502a8c655b913640ac74c05924e3d",
         "bytes": 1043275,
         "lines": 3659,
         "repair": "PDF illustrations",
-        "image_placements": 14,
-        "image_files": 14,
-        "internal_links": 0,
-        "companion_pdf_pages": 352
+        "image_placements": 14
       },
-      "reference_sha256": "26eab5c55eb5127db2d76e48d3e069e428724897624484cc9dc017d5f06f3ac1",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "81acdd49c6664fb261147e3eb15788abeba5b693b6ef0fa2c6b494d1e561265a",
+        "bytes": 1043266,
+        "lines": 3659,
+        "blocks": 306
+      },
+      "contribution": "Notice the work that makes attachment possible, including the words of a difficult critic.",
+      "former_path": "references/reference-hennion-mediation-and-taste.md",
+      "destinations": [
+        "references/framework/index.md#A listener can change",
+        "references/framework/lenses.md#The occasion as part of the piece we know",
+        "references/voice/architecture.md#Let the reply change the beginning",
+        "references/voice/index.md#When I love it",
+        "references/voice/stance.md#The critic who irritates me can still give me Mahler",
+        "references/voice/texture.md#Quietly, close by"
+      ]
     },
     {
       "id": "zak",
+      "short_title": "The Poetics of Rock",
       "title": "The Poetics of Rock: Cutting Tracks, Making Records",
       "authors": "Albin J. Zak III",
       "edition": "2001",
       "publisher": "University of California Press",
-      "source_filename": "The-Poetics-of-Rock-Cutting-Tracks-Making-Records-Albin-Zak.md",
-      "sha256": "01ea5290dd194f414266bb9338af1c54f5afcda7321ac799f14e30e70ebcab99",
-      "format": "md",
-      "extracted_lines": 3628,
-      "extracted_estimated_tokens": 166105,
-      "section_count": 7,
-      "reference": "references/reference-zak-record-poetics.md",
-      "reference_budget": 7269,
-      "distilled_tokens": 2393,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "The-Poetics-of-Rock-Cutting-Tracks-Making-Records-Albin-Zak.md",
-        "before_sha256": "7235cafa7ed0995b7c992f198a8e7e3e9f6a41fc6178a1df8d8392a278d32761",
         "sha256": "01ea5290dd194f414266bb9338af1c54f5afcda7321ac799f14e30e70ebcab99",
         "bytes": 677205,
         "lines": 3628,
         "repair": "PDF illustrations",
-        "image_placements": 4,
-        "image_files": 4,
-        "internal_links": 0,
-        "companion_pdf_pages": 279
+        "image_placements": 4
       },
-      "reference_sha256": "bba98b9846d669def4cf011b00e5382f08ab57460a6b84b6fe71034f6b88af7f",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "46dfec0236eb2238d9dc22ea6fbd9113d0ca0b78b395346be971e411c7212b38",
+        "bytes": 676642,
+        "lines": 3628,
+        "blocks": 212
       },
-      "round_6": "retained"
+      "contribution": "Follow a room that changes inside a track, distinguish spill from effect and credit collaborators.",
+      "former_path": "references/reference-zak-record-poetics.md",
+      "destinations": [
+        "references/framework/decisions.md#How much explanation does a sound deserve",
+        "references/framework/decisions.md#Save the blur",
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/index.md#Take the entrance twice",
+        "references/framework/inquiry.md#What evidence connects the machine to the music",
+        "references/framework/lenses.md#One song and several objects",
+        "references/framework/mechanisms.md#A solo changes the size of a record",
+        "references/framework/mechanisms.md#One syllable can take over from a drum",
+        "references/framework/mechanisms.md#Where one performance goes when another takes it up",
+        "references/voice/index.md#When I love it"
+      ]
     },
     {
       "id": "frith",
+      "short_title": "Performing Rites",
       "title": "Performing Rites: Evaluating Popular Music",
       "authors": "Simon Frith",
-      "edition": "1996; supplied Oxford paperback 1998",
+      "edition": "1996, supplied Oxford paperback 1998",
       "publisher": "Oxford University Press",
-      "source_filename": "Performing rites  Evaluating popular music (Frith, Simon).pdf",
-      "sha256": "b1a2868062548add26fa6aac48d5ba7d182162f427007cdc737a88ae64b007b3",
-      "format": "pdf",
-      "extracted_lines": 16452,
-      "extracted_estimated_tokens": 241221,
-      "section_count": 13,
-      "reference": "references/reference-frith-popular-valuation.md",
-      "reference_budget": 8708,
-      "distilled_tokens": 2796,
       "language": "English",
-      "quality": "Text extraction of scanned/OCR PDF; epigraph columns and running heads contain noise",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Performing rites  Evaluating popular music (Frith, Simon).md",
-        "before_sha256": "0b20a788adbc0aac7a0b91586c1a02c30c46b11416cfddd07566f3356c9de42d",
         "sha256": "a6d4a3f31ae78645fdee57ad4081340af0738b84cc575f60c718161cf58b71d7",
         "bytes": 1026903,
         "lines": 7264,
         "repair": "PDF images and page checks",
-        "image_placements": 2,
-        "image_files": 2,
-        "internal_links": 19,
-        "companion_pdf_pages": 364
+        "image_placements": 2
       },
-      "reference_sha256": "cbe3c001a0a3e88203e294b635192fcbec0ea15a541669477e4929a687ca68bf",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "8a8a92ec8b4d2316b60f380f9e8abc6bbbb1be1233371f5bcb38143bd4061cb9",
+        "bytes": 1025352,
+        "lines": 7264,
+        "blocks": 273
+      },
+      "contribution": "Identify who is singing to whom, what peers can expect and when to stop talking.",
+      "former_path": "references/reference-frith-popular-valuation.md",
+      "destinations": [
+        "references/framework/decisions.md#Let them make all that noise",
+        "references/framework/index.md#A reason for delight or disappointment",
+        "references/framework/index.md#Take the entrance twice",
+        "references/framework/lenses.md#One song and several objects",
+        "references/voice/architecture.md#Put the next page within reach",
+        "references/voice/index.md#Come in just here",
+        "references/voice/index.md#When I think they blew it",
+        "references/voice/stance.md#Someone may be listening too closely to answer",
+        "references/voice/stance.md#The critic who irritates me can still give me Mahler",
+        "references/voice/stance.md#When to push back on a listener",
+        "references/voice/texture.md#Name a voice by what changes"
+      ]
     },
     {
       "id": "laitz",
+      "short_title": "The Complete Musician",
       "title": "The Complete Musician: An Integrated Approach to Theory, Analysis, and Listening",
       "authors": "Steven G. Laitz",
       "edition": "Fourth edition, 2016",
-      "round": 2,
-      "source_filename": "The-Complete-Musician-An-Integrated-Approach-to-Theory-Analysis-and-Listening-St.md",
-      "sha256": "be2a2cd61e6f95fa063344a39140dd0114c5642f97a062cce91f4df76244b76b",
-      "format": "md",
-      "extracted_lines": 30319,
-      "extracted_estimated_tokens": 461606,
-      "section_count": 32,
-      "book_type": "technical",
-      "depth": "study",
-      "reference": "references/reference-laitz-tonal-analysis.md",
-      "reference_budget": 16076,
-      "reference_cap": 19500,
-      "distilled_tokens": 3452,
+      "publisher": "Oxford University Press",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "verification_copy": {
-        "filename": "The Complete Musician An Integrated Approach to Theory, Analysis and Listening (Steven G. Laitz).pdf",
-        "sha256": "1f151dff840d7d6f59a3602632f652d3fc96539bff1fa306c2ce7c6a2309dc98",
-        "pdf_pages": 957,
-        "use": "Local sibling PDF of the same work, checked for edition/front matter, prose or selected notation; not a new corpus work."
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "The-Complete-Musician-An-Integrated-Approach-to-Theory-Analysis-and-Listening-St.md",
-        "before_sha256": "fe18908c32fa30c88deb7ddc227606ebcc8655ff887ad0255ef665859cb86d2b",
         "sha256": "be2a2cd61e6f95fa063344a39140dd0114c5642f97a062cce91f4df76244b76b",
         "bytes": 1887997,
         "lines": 30319,
         "repair": "PDF figures and damaged example text",
-        "image_placements": 861,
-        "image_files": 861,
-        "internal_links": 49,
-        "companion_pdf_pages": 957
+        "image_placements": 861
       },
-      "reference_sha256": "1bb76aad8fa12f2d11a77a3d0a4c47505d6863170ee038accb28f778b808ea18",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "14893a16299a8dc1cfafe193801f790a84b23ae13dd5f8408f3041300fb46758",
+        "bytes": 1887813,
+        "lines": 30317,
+        "blocks": 492
+      },
+      "contribution": "Hear outer voices change a cadence and distinguish local tonicization from modulation.",
+      "former_path": "references/reference-laitz-tonal-analysis.md",
+      "destinations": [
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/lenses.md#A bass can make a fifth new",
+        "references/framework/lenses.md#Has anything ended",
+        "references/framework/lenses.md#How long to keep a first impression",
+        "references/framework/mechanisms.md#The accompaniment has an opinion"
+      ],
+      "companion": {
+        "filename": "The Complete Musician An Integrated Approach to Theory, Analysis and Listening (Steven G. Laitz).pdf",
+        "sha256": "1f151dff840d7d6f59a3602632f652d3fc96539bff1fa306c2ce7c6a2309dc98"
       }
     },
     {
       "id": "caplin",
+      "short_title": "Classical Form",
       "title": "Classical Form: A Theory of Formal Functions for the Instrumental Music of Haydn, Mozart, and Beethoven",
       "authors": "William E. Caplin",
       "edition": "1998",
-      "round": 2,
-      "source_filename": "Classical-Form-A-Theory-of-Formal-Functions-for-the-Instrumental-Music-of-Haydn-.md",
-      "sha256": "87887e104e118d2d4b8d919560a798e19ff0d34612fa42632d4773e1e1d0a426",
-      "format": "md",
-      "extracted_lines": 10473,
-      "extracted_estimated_tokens": 279372,
-      "section_count": 17,
-      "book_type": "technical",
-      "depth": "study",
-      "reference": "references/reference-caplin-formal-functions.md",
-      "reference_budget": 12740,
-      "reference_cap": 19500,
-      "distilled_tokens": 3312,
+      "publisher": "Oxford University Press",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "verification_copy": {
-        "filename": "Classical Form A Theory of Formal Functions for the Instrumental Music of Haydn, Mozart, and Beethoven (William E. Caplin).pdf",
-        "sha256": "15476a53d4428ea5f9c16d9060edc0c93f9d5bd4e8644000dabceedd0cff7157",
-        "pdf_pages": 320,
-        "use": "Local sibling PDF of the same work, checked for edition/front matter, prose or selected notation; not a new corpus work."
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Classical-Form-A-Theory-of-Formal-Functions-for-the-Instrumental-Music-of-Haydn-.md",
-        "before_sha256": "66ceec1ecd8c29777354edc094e543d5d70e94e763884005f145a0969c32ab6f",
         "sha256": "87887e104e118d2d4b8d919560a798e19ff0d34612fa42632d4773e1e1d0a426",
         "bytes": 1119082,
         "lines": 10473,
         "repair": "PDF text order and missing passages, figures",
-        "image_placements": 293,
-        "image_files": 293,
-        "internal_links": 30,
-        "companion_pdf_pages": 320
+        "image_placements": 293
       },
-      "reference_sha256": "255d0a69d9ebcaa151a35b7caa30f51592de4c74c59dd7adb6fd3a1038590170",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "b378f24a9577b1ae9212de7e53e9413de16083c44d783c08ae4586bc5f9fc065",
+        "bytes": 1114518,
+        "lines": 10473,
+        "blocks": 288
       },
-      "round_6": "retained"
+      "contribution": "Test a proposed ending against function, extension and competing boundaries.",
+      "former_path": "references/reference-caplin-formal-functions.md",
+      "destinations": [
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/lenses.md#A bass can make a fifth new",
+        "references/framework/lenses.md#Has anything ended",
+        "references/framework/lenses.md#How long to keep a first impression",
+        "references/voice/index.md#When I think they blew it"
+      ],
+      "companion": {
+        "filename": "Classical Form A Theory of Formal Functions for the Instrumental Music of Haydn, Mozart, and Beethoven (William E. Caplin).pdf",
+        "sha256": "15476a53d4428ea5f9c16d9060edc0c93f9d5bd4e8644000dabceedd0cff7157"
+      }
     },
     {
       "id": "classical",
+      "short_title": "The Classical Style",
       "title": "The Classical Style: Haydn, Mozart, Beethoven",
       "authors": "Charles Rosen",
-      "edition": "Expanded edition 1997; first Norton paperback 1998",
-      "round": 2,
-      "source_filename": "The Classical Style Haydn, Mozart, Beethoven (Expanded Edition) (Charles Rosen).pdf",
-      "sha256": "38f8c8df0abfcad8bbf3722f7d12b736c4735ffa73ce46b8fa456a306cc5dc3c",
-      "format": "pdf",
-      "extracted_lines": 26958,
-      "extracted_estimated_tokens": 294056,
-      "section_count": 7,
-      "book_type": "text",
-      "depth": "study",
-      "reference": "references/reference-rosen-classical-style.md",
-      "reference_budget": 7269,
-      "reference_cap": 14000,
-      "distilled_tokens": 2898,
+      "edition": "Expanded edition 1997, first Norton paperback 1998",
+      "publisher": "W. W. Norton",
       "language": "English",
-      "quality": "Scanned PDF with no text layer; 547 pages rendered at 155 dpi and OCRed with Tesseract eng/psm 3. Selected semantic spans read; printed p. 59 / PDF p. 71 visually checked. Missing requested Markdown is not counted as another work.",
-      "pdf_pages": 547,
-      "derived_ocr_sha256": "4d7c15427ddb4fad07140b82d0d10d49024855e2629de9b8154e9dbb52602940",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "The Classical Style Haydn, Mozart, Beethoven (Expanded Edition) (Charles Rosen).md",
-        "before_sha256": "e6c655f34b470e6392537a79fcdefeff2c57a16fe6524d63d47603f79e1874fb",
         "sha256": "1406dff2141f0d28c9295fa6c868b452ec52026ae887b5800f4d87a63d291250",
         "bytes": 1244943,
         "lines": 10383,
         "repair": "PDF images and page checks",
-        "image_placements": 319,
-        "image_files": 319,
-        "internal_links": 28,
-        "companion_pdf_pages": 547
+        "image_placements": 319
       },
-      "reference_sha256": "a7ed8d0d797ae92d0c64ec8492e62286691dfc1f15a8432b4b8b6c31a278eee6",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "5c46f29f4258aaaa878b19ad244534f8f237df193bc804a472f417d9e38150b9",
+        "bytes": 1242740,
+        "lines": 10383,
+        "blocks": 343
       },
-      "round_6": "retained"
+      "contribution": "Connect a change of pulse or proportion to wit and the placement of a return.",
+      "former_path": "references/reference-rosen-classical-style.md",
+      "destinations": [
+        "references/framework/decisions.md#Where the extra touch does damage",
+        "references/framework/lenses.md#Has anything ended",
+        "references/framework/lenses.md#How long to keep a first impression",
+        "references/voice/architecture.md#Put the next page within reach"
+      ]
     },
     {
       "id": "romantic",
+      "short_title": "The Romantic Generation",
       "title": "The Romantic Generation",
       "authors": "Charles Rosen",
-      "edition": "1995; supplied 2003 printing",
-      "round": 2,
-      "source_filename": "The-Romantic-Generation-Charles-Eliot-Norton-Lectures-Charles-Rosen.md",
-      "sha256": "8f8e545e6009ce05dc701b19b3c5d3b6379464fd7e43c2dd0466c73eebbb4a52",
-      "format": "md",
-      "extracted_lines": 18460,
-      "extracted_estimated_tokens": 358533,
-      "section_count": 12,
-      "book_type": "text",
-      "depth": "study",
-      "reference": "references/reference-rosen-romantic-generation.md",
-      "reference_budget": 8496,
-      "reference_cap": 14000,
-      "distilled_tokens": 3299,
+      "edition": "1995, sixth printing 2003",
+      "publisher": "Harvard University Press",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "verification_copy": {
-        "filename": "The Romantic Generation (Charles Eliot Norton Lectures) (Charles Rosen).pdf",
-        "sha256": "4922199b5af0c915d3921266b7df1b9291d0379a1063bf09ac63d732460286ea",
-        "pdf_pages": 741,
-        "use": "Local sibling PDF of the same work, checked for edition/front matter, prose or selected notation; not a new corpus work."
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "The-Romantic-Generation-Charles-Eliot-Norton-Lectures-Charles-Rosen.md",
-        "before_sha256": "fcc7f3714c5c918938559a9f22eaf19dae4a0cd6f0c54b865baefceccf82af8d",
         "sha256": "8f8e545e6009ce05dc701b19b3c5d3b6379464fd7e43c2dd0466c73eebbb4a52",
         "bytes": 1436606,
         "lines": 18460,
         "repair": "PDF OCR, chapter navigation and page images",
-        "image_placements": 741,
-        "image_files": 741,
-        "internal_links": 15,
-        "companion_pdf_pages": 741
+        "image_placements": 741
       },
-      "reference_sha256": "3e490504b008e978070715ab2c00b85455e59f0004fe010f014a318cb522aeef",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "7778214a6cf5a3afc190f0a50ded34045c57a01e3c61ddeb97fbf9c472b0c2e9",
+        "bytes": 1434185,
+        "lines": 18460,
+        "blocks": 381
       },
-      "round_6": "retained"
+      "contribution": "Find a sounding consequence of silent playing, pedal, virtuosity and a fragment’s open end.",
+      "former_path": "references/reference-rosen-romantic-generation.md",
+      "destinations": [
+        "references/framework/decisions.md#Save the blur",
+        "references/framework/index.md#A reason for delight or disappointment",
+        "references/framework/mechanisms.md#How long the reversal takes",
+        "references/voice/texture.md#The note still there"
+      ],
+      "companion": {
+        "filename": "The Romantic Generation (Charles Eliot Norton Lectures) (Charles Rosen).pdf",
+        "sha256": "4922199b5af0c915d3921266b7df1b9291d0379a1063bf09ac63d732460286ea"
+      }
     },
     {
       "id": "straus",
+      "short_title": "Introduction to Post-Tonal Theory",
       "title": "Introduction to Post-Tonal Theory",
       "authors": "Joseph N. Straus",
       "edition": "Fourth edition, 2016",
-      "round": 2,
-      "source_filename": "Introduction-to-Post-Tonal-Theory-Joseph-N-Straus.md",
-      "sha256": "5f6c064d7673b43abdd18050277da622c356b79b1d78f94ac2e491608e667e3b",
-      "format": "md",
-      "extracted_lines": 8410,
-      "extracted_estimated_tokens": 170997,
-      "section_count": 6,
-      "book_type": "technical",
-      "depth": "study",
-      "reference": "references/reference-straus-post-tonal-analysis.md",
-      "reference_budget": 9100,
-      "reference_cap": 19500,
-      "distilled_tokens": 3636,
+      "publisher": "W. W. Norton",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "verification_copy": {
-        "filename": "Introduction to Post-Tonal Theory (Joseph N. Straus).pdf",
-        "sha256": "dd03d85126da69e4d956c62779363a3938e6c1ab251381e9a8af08dcc04edbe4",
-        "pdf_pages": 413,
-        "use": "Local sibling PDF of the same work, checked for edition/front matter, prose or selected notation; not a new corpus work."
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Introduction-to-Post-Tonal-Theory-Joseph-N-Straus.md",
-        "before_sha256": "fcd6267eff59bad8f46fdb7a706346908987004194323ee9f7e951ff0e9f2c46",
         "sha256": "5f6c064d7673b43abdd18050277da622c356b79b1d78f94ac2e491608e667e3b",
         "bytes": 694430,
         "lines": 8410,
         "repair": "PDF figures and damaged example text",
-        "image_placements": 380,
-        "image_files": 380,
-        "internal_links": 18,
-        "companion_pdf_pages": 413
+        "image_placements": 380
       },
-      "reference_sha256": "2b83cb8b68431b5012a68ceb1fcde7baacc3a7d18c6d7cf0ff25798d2a49a2f8",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "e5267333b43e1c4745906b4b37b3217b438b6cb1a2dabb8f1a90731d9b97d363",
+        "bytes": 694390,
+        "lines": 8389,
+        "blocks": 183
+      },
+      "contribution": "Justify a grouping, check pitch-class relations and return to register and distribution.",
+      "former_path": "references/reference-straus-post-tonal-analysis.md",
+      "destinations": [
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/lenses.md#How far to abstract a pitch"
+      ],
+      "companion": {
+        "filename": "Introduction to Post-Tonal Theory (Joseph N. Straus).pdf",
+        "sha256": "dd03d85126da69e4d956c62779363a3938e6c1ab251381e9a8af08dcc04edbe4"
       }
     },
     {
       "id": "cook",
+      "short_title": "A Guide to Musical Analysis",
       "title": "A Guide to Musical Analysis",
       "authors": "Nicholas Cook",
-      "edition": "1987; supplied Norton paperback 1992",
-      "round": 2,
-      "source_filename": "A-Guide-to-Musical-Analysis-Nicholas-Cook.md",
-      "sha256": "6c7a54ee818dd6eb438208359d025e789faa982ed1a3075c0de394b84110a179",
-      "format": "md",
-      "extracted_lines": 10461,
-      "extracted_estimated_tokens": 191225,
-      "section_count": 10,
-      "book_type": "technical",
-      "depth": "study",
-      "reference": "references/reference-cook-analytical-methods.md",
-      "reference_budget": 10650,
-      "reference_cap": 19500,
-      "distilled_tokens": 2940,
+      "edition": "1987, supplied Norton paperback 1992",
+      "publisher": "W. W. Norton",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "verification_copy": {
-        "filename": "A Guide to Musical Analysis (Nicholas Cook).pdf",
-        "sha256": "e886d774b9560c1849d2437d5a624bafd33e998cdd3c1c1ac5826414ff08f7ca",
-        "pdf_pages": 384,
-        "use": "Local sibling PDF of the same work, checked for edition/front matter, prose or selected notation; not a new corpus work."
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "A-Guide-to-Musical-Analysis-Nicholas-Cook.md",
-        "before_sha256": "a752518579888e63736af276a36aecefc4878dc8202fefd990faa31caa8794c1",
         "sha256": "6c7a54ee818dd6eb438208359d025e789faa982ed1a3075c0de394b84110a179",
         "bytes": 765510,
         "lines": 10461,
         "repair": "PDF OCR, chapter navigation and page images",
-        "image_placements": 384,
-        "image_files": 384,
-        "internal_links": 15,
-        "companion_pdf_pages": 384
+        "image_placements": 384
       },
-      "reference_sha256": "7c1e4597ef489e4e8d50e5fa8bd5dc36e791d934aac603973f34353da1e3b134",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "4efff58b8393f2a252122c7f028a1e1c8d986754f38ccd5cfa6b9aaa009c1691",
+        "bytes": 764663,
+        "lines": 10461,
+        "blocks": 215
+      },
+      "contribution": "Choose an analysis by what it reveals and identify what it has left out.",
+      "former_path": "references/reference-cook-analytical-methods.md",
+      "destinations": [
+        "references/framework/index.md#Give the credit to the right music",
+        "references/framework/lenses.md#A bass can make a fifth new",
+        "references/framework/lenses.md#How long to keep a first impression",
+        "references/framework/mechanisms.md#The years and the wedding"
+      ],
+      "companion": {
+        "filename": "A Guide to Musical Analysis (Nicholas Cook).pdf",
+        "sha256": "e886d774b9560c1849d2437d5a624bafd33e998cdd3c1c1ac5826414ff08f7ca"
       }
     },
     {
       "id": "meyer",
+      "short_title": "Emotion and Meaning in Music",
       "title": "Emotion and Meaning in Music",
       "authors": "Leonard B. Meyer",
-      "edition": "1956; supplied Phoenix printing",
-      "round": 2,
-      "source_filename": "Emotion-and-meaning-in-music-Meyer-Leonard-B.md",
-      "sha256": "f81e414d922efa0935f26dd137c1cc5aabb253f94e93e6fa3b79aa72eb3e51a2",
-      "format": "md",
-      "extracted_lines": 8084,
-      "extracted_estimated_tokens": 194154,
-      "section_count": 8,
-      "book_type": "text",
-      "depth": "study",
-      "reference": "references/reference-meyer-emotion-and-meaning.md",
-      "reference_budget": 7543,
-      "reference_cap": 14000,
-      "distilled_tokens": 3107,
+      "edition": "1956, first Phoenix edition 1961, sixth impression 1962",
+      "publisher": "University of Chicago Press",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "verification_copy": {
-        "filename": "Emotion and meaning in music (Meyer, Leonard B.).pdf",
-        "sha256": "d02d2da038a20eee7883353ca523a0b6b9b228312c536ad2077efd92497bdf2f",
-        "pdf_pages": 324,
-        "use": "Local sibling PDF of the same work, checked for edition/front matter, prose or selected notation; not a new corpus work."
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Emotion-and-meaning-in-music-Meyer-Leonard-B.md",
-        "before_sha256": "eb42b4055f3750197d17c8ea935767743da0a94e86ee9d9c9ee03e46226942ac",
         "sha256": "f81e414d922efa0935f26dd137c1cc5aabb253f94e93e6fa3b79aa72eb3e51a2",
         "bytes": 776858,
         "lines": 8084,
         "repair": "PDF OCR, chapter navigation and page images",
-        "image_placements": 324,
-        "image_files": 324,
-        "internal_links": 12,
-        "companion_pdf_pages": 324
+        "image_placements": 324
       },
-      "reference_sha256": "f25e0e283aa1a928929bfb459ff04374e1834c58eab36a9c20c2d5cea7c0cc49",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "dcc9b7cc269e4bc8e025b2aa0c497cf036261071f2e63a022986d58abf826d48",
+        "bytes": 774517,
+        "lines": 8084,
+        "blocks": 203
+      },
+      "contribution": "Keep the listener’s first conviction alive through a surprise or return.",
+      "former_path": "references/reference-meyer-emotion-and-meaning.md",
+      "destinations": [
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/mechanisms.md#How long the reversal takes",
+        "references/framework/mechanisms.md#Two certainties and a mistake",
+        "references/framework/mechanisms.md#What has changed when the loop comes round",
+        "references/framework/mechanisms.md#Which return",
+        "references/voice/architecture.md#Before the word is finished",
+        "references/voice/architecture.md#Dreading what comes next",
+        "references/voice/index.md#Several people may be here"
+      ],
+      "companion": {
+        "filename": "Emotion and meaning in music (Meyer, Leonard B.).pdf",
+        "sha256": "d02d2da038a20eee7883353ca523a0b6b9b228312c536ad2077efd92497bdf2f"
       }
     },
     {
       "id": "ross",
+      "short_title": "The Rest Is Noise",
       "title": "The Rest Is Noise: Listening to the Twentieth Century",
       "authors": "Alex Ross",
-      "edition": "2007; supplied first eBook edition January 2012",
-      "round": 2,
-      "source_filename": "The-Rest-Is-Noise-Alex-Ross.md",
-      "sha256": "d60d3344de53cf2c3763cd3134339f8edd3225cb839f1142595acae7ec7d1a4a",
-      "format": "md",
-      "extracted_lines": 9892,
-      "extracted_estimated_tokens": 413879,
-      "section_count": 15,
-      "book_type": "text",
-      "depth": "study",
-      "reference": "references/reference-ross-twentieth-century-routes.md",
-      "reference_budget": 9109,
-      "reference_cap": 14000,
-      "distilled_tokens": 2543,
+      "edition": "2007, supplied first eBook edition January 2012",
+      "publisher": "Farrar, Straus and Giroux",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "companion_epub": {
-        "filename": "The Rest Is Noise (Alex Ross).epub",
-        "sha256": "3398485449eb55ac043d1959977e2d3ef08f0eb8c8968b0bc714263d572a3bf8"
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "The-Rest-Is-Noise-Alex-Ross.md",
-        "before_sha256": "7af76bba73e307b3382fb15dd942fdf78de48d8c39a0991d6a4209871968ddfb",
         "sha256": "d60d3344de53cf2c3763cd3134339f8edd3225cb839f1142595acae7ec7d1a4a",
         "bytes": 1686523,
         "lines": 9892,
         "repair": "EPUB reconstruction, images and internal targets",
-        "image_placements": 153,
-        "image_files": 32,
-        "internal_links": 1814,
-        "companion_pdf_pages": 593
+        "image_placements": 153
       },
-      "reference_sha256": "cb286de8ce2b86cdd03db436bf3a0842d53512dd2d912659b4a977261035fe2a",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "7e06240aff33f79e45bf6dae355e723254a5299070d89ce67b14e16a4319c601",
+        "bytes": 1682615,
+        "lines": 9892,
+        "blocks": 455
+      },
+      "contribution": "Find routes through rival modernities and check the setting of a performance report.",
+      "former_path": "references/reference-ross-twentieth-century-routes.md",
+      "destinations": [
+        "references/framework/decisions.md#What earns a recommendation",
+        "references/framework/index.md#The collection has more than one order",
+        "references/framework/inquiry.md#Routes into a disputed century",
+        "references/framework/mechanisms.md#Where one performance goes when another takes it up",
+        "references/voice/texture.md#Cover the distance with a verb",
+        "references/voice/texture.md#Quietly, close by"
+      ]
     },
     {
       "id": "taruskin",
+      "short_title": "The Oxford History of Western Music",
       "title": "The Oxford History of Western Music: The Complete Five-Volume Set",
       "authors": "Richard Taruskin",
-      "edition": "Originally 2005; supplied five-volume omnibus includes 2010 copyright",
-      "round": 2,
-      "source_filename": "Oxford-History-of-Western-Music---The-Complete-5-Volume-Set-Richard-Taruskin.md",
-      "sha256": "d485d1de18190c240144aed70b25f4def8b71b4068f9e9f96bb3280e49815924",
-      "format": "md",
-      "extracted_lines": 94869,
-      "extracted_estimated_tokens": 2577957,
-      "section_count": 5,
-      "book_type": "text",
-      "depth": "reference",
-      "reference": "references/reference-taruskin-western-music-history.md",
-      "reference_budget": 4122,
-      "reference_cap": 8500,
-      "distilled_tokens": 3404,
+      "edition": "Originally 2005, supplied five-volume omnibus includes 2010 copyright",
+      "publisher": "Oxford University Press",
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "companion_epub": {
-        "filename": "Oxford History of Western Music - The Complete 5 Volume Set (Richard Taruskin).epub",
-        "sha256": "b5ff64943fd06e1034fdb3878c7202cdd84fbf53933f664c6462306eef740c45"
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Oxford-History-of-Western-Music---The-Complete-5-Volume-Set-Richard-Taruskin.md",
-        "before_sha256": "2d80540e69abbc5f3acab60c68c9c643151c51c06502d7423645e77303e3d777",
         "sha256": "d485d1de18190c240144aed70b25f4def8b71b4068f9e9f96bb3280e49815924",
         "bytes": 10479188,
         "lines": 94869,
         "repair": "EPUB reconstruction, images and internal targets",
-        "image_placements": 5626,
-        "image_files": 4040,
-        "internal_links": 50100
+        "image_placements": 5626
       },
-      "reference_sha256": "1777acc941170dc39a704c1bf36d98ef2fa4d2469ff5473de9fe08659da16fbb",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "83bfc65d5b82683a9a0fb4d9f512b2340b72beced953364723924bcf164df793",
+        "bytes": 10478247,
+        "lines": 94869,
+        "blocks": 2809
       },
-      "round_6": "retained"
+      "contribution": "Compare notation, changing conventions, institutions and the historian’s own earlier voice.",
+      "former_path": "references/reference-taruskin-western-music-history.md",
+      "destinations": [
+        "references/framework/decisions.md#When the critic has stopped listening too soon",
+        "references/framework/index.md#The collection has more than one order",
+        "references/framework/inquiry.md#Count the witnesses",
+        "references/framework/inquiry.md#When the plate and the historian part company",
+        "references/framework/mechanisms.md#Only one side can hear the other",
+        "references/framework/mechanisms.md#Which return",
+        "references/voice/architecture.md#Dreading what comes next",
+        "references/voice/architecture.md#Which silence have we reached",
+        "references/voice/stance.md#A voice on tape has a past",
+        "references/voice/texture.md#Cover the distance with a verb"
+      ]
     },
     {
       "id": "berliner",
+      "short_title": "Thinking in Jazz",
       "title": "Thinking in Jazz: The Infinite Art of Improvisation",
       "authors": "Paul F. Berliner",
       "edition": "1994",
       "publisher": "University of Chicago Press",
-      "source_filename": "Thinking in Jazz (Berliner, Paul F.).pdf",
-      "sha256": "48135b82b873a01de127468f12c5648864f9f370c3afa108344425acc1a0e8df",
-      "format": "pdf",
-      "pages": 764,
-      "extracted_lines": 25082,
-      "extracted_estimated_tokens": 486277,
-      "extraction_sha256": "7c0933da9435f9e08497b078bed598602743e4730160ef44ab6fa3ab8d9fb768",
-      "section_count": 16,
-      "book_type": "text",
-      "depth": "study",
-      "reference": "references/reference-berliner-improvisational-practice.md",
-      "reference_budget": 9300,
-      "reference_cap": 14000,
-      "distilled_tokens": 3666,
       "language": "English",
-      "round": 3,
-      "quality": "PyMuPDF text extraction; existing OCR/notation damage in scanned sources. Bounded reading; selected visual checks. Notation not treated as exact.",
-      "companion_epub": {
-        "filename": "Thinking in Jazz (Berliner, Paul F.).epub",
-        "sha256": "0c93131b819b039917dc11427b2495c692c2cffa6ec0fced6eaae532d1a18749"
-      },
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Thinking in Jazz (Berliner, Paul F.).md",
-        "before_sha256": "8f3fbcbcec6a529c63aa9f895a7c169f17b56d2a638ebbeab9bbeeb24cd81344",
         "sha256": "0237281cee39c582211cf0a6f5c72c609bd5309f4629b93a9f606be683f8b94d",
         "bytes": 2567115,
         "lines": 13123,
         "repair": "EPUB figures and PDF cross-checks",
-        "image_placements": 604,
-        "image_files": 421,
-        "internal_links": 14151,
-        "companion_pdf_pages": 764
+        "image_placements": 604
       },
-      "reference_sha256": "964d11a9af4690c761b75981a70b42e6b1be40cf554c290f853afad2a822075f",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "b01acda0d981558892f8b5f568960fa1689e5966780f3b18ef3985ad44942f5f",
+        "bytes": 2565339,
+        "lines": 13123,
+        "blocks": 697
       },
-      "round_6": "retained"
+      "contribution": "Credit apprenticeship, the live decision and invention under constraint.",
+      "former_path": "references/reference-berliner-improvisational-practice.md",
+      "destinations": [
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/index.md#Give the credit to the right music",
+        "references/framework/inquiry.md#What did the other player know",
+        "references/voice/stance.md#Someone may be listening too closely to answer",
+        "references/voice/texture.md#Let a pitch have a history"
+      ]
     },
     {
       "id": "monson",
+      "short_title": "Saying Something",
       "title": "Saying Something: Jazz Improvisation and Interaction",
       "authors": "Ingrid Monson",
       "edition": "1996",
       "publisher": "University of Chicago Press",
-      "source_filename": "Saying Something Jazz Improvisation and Interaction (Ingrid Monson).pdf",
-      "sha256": "71452a7d7d80b32b5a18de726b8799c19bebc7fa8ab4e456e6056ddd33947224",
-      "format": "pdf",
-      "pages": 265,
-      "extracted_lines": 11968,
-      "extracted_estimated_tokens": 127653,
-      "extraction_sha256": "2e9cbc5d052967e85c1a3835bf1ef543c15771ef6d200f122a1f791ddf0f2f46",
-      "section_count": 6,
-      "book_type": "text",
-      "depth": "study",
-      "reference": "references/reference-monson-ensemble-interaction.md",
-      "reference_budget": 6974,
-      "reference_cap": 14000,
-      "distilled_tokens": 3321,
       "language": "English",
-      "round": 3,
-      "quality": "PyMuPDF text extraction; existing OCR/notation damage in scanned sources. Bounded reading; selected visual checks. Notation not treated as exact.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Saying Something Jazz Improvisation and Interaction (Ingrid Monson).md",
-        "before_sha256": "2db6a7c4de32145b89e169d2309026cc040966f15c695067d633d6ea42d264a1",
         "sha256": "a1b795ba17360f4aa109662b4beb2ce956aa32d03a93de57e21a97bd3bd9b63c",
         "bytes": 549231,
         "lines": 6562,
         "repair": "PDF images and page checks",
-        "image_placements": 70,
-        "image_files": 70,
-        "internal_links": 15,
-        "companion_pdf_pages": 265
+        "image_placements": 70
       },
-      "reference_sha256": "6ed85ef8160e651e2edc31abfed84941e85dc2fafb394570aed9e47445a6a6ce",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "8afef1f6fae6134ea1bfd159c7dd9f501402b0eac4ca7956d57096d71b24070b",
+        "bytes": 548016,
+        "lines": 6562,
+        "blocks": 145
+      },
+      "contribution": "Give a colleague’s opportunity, interruption or recovery a place in the account.",
+      "former_path": "references/reference-monson-ensemble-interaction.md",
+      "destinations": [
+        "references/framework/decisions.md#What earns a recommendation",
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/inquiry.md#How tightly do the accents belong together",
+        "references/framework/inquiry.md#What did the other player know",
+        "references/framework/mechanisms.md#Finishing somebody’s thought",
+        "references/voice/index.md#Come in just here",
+        "references/voice/stance.md#A question for the drummer",
+        "references/voice/texture.md#Name a voice by what changes"
+      ]
     },
     {
       "id": "danielsen",
+      "short_title": "Presence and Pleasure",
       "title": "Presence and Pleasure: The Funk Grooves of James Brown and Parliament",
       "authors": "Anne Danielsen",
       "edition": "2006",
       "publisher": "Wesleyan University Press",
-      "source_filename": "Presence and pleasure  the funk grooves of James Brown and Parliament (Danielsen, Anne).pdf",
-      "sha256": "ec6a556e64fe899889ddd474e21021e85e5b5f6507b1fcda518936e0510988ca",
-      "format": "pdf",
-      "pages": 284,
-      "extracted_lines": 11273,
-      "extracted_estimated_tokens": 151647,
-      "extraction_sha256": "c1d6dcd9ad41e371802928423675c9cd0ee09ee4dc2cc244b2a99d897e050e43",
-      "section_count": 11,
-      "book_type": "text",
-      "depth": "study",
-      "reference": "references/reference-danielsen-funk-groove.md",
-      "reference_budget": 8275,
-      "reference_cap": 14000,
-      "distilled_tokens": 3360,
       "language": "English",
-      "round": 3,
-      "quality": "PyMuPDF text extraction; existing OCR/notation damage in scanned sources. Bounded reading; selected visual checks. Notation not treated as exact.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Presence and pleasure  the funk grooves of James Brown and Parliament (Danielsen, Anne).md",
-        "before_sha256": "be1690fa35d6c7e2ed68c0b6a97cfbc3508e4c34e633bb20767b295db369831f",
         "sha256": "08c013a91e7f2e2a12c621877ca71f397b6def260958d9b794390a949bf75314",
         "bytes": 667491,
         "lines": 5794,
         "repair": "PDF images and page checks",
-        "image_placements": 45,
-        "image_files": 45,
-        "internal_links": 20,
-        "companion_pdf_pages": 284
+        "image_placements": 45
       },
-      "reference_sha256": "3e2d08878e9de74321fcf67cf46ffa0743b10a78fd6af44c127a86fcdc340ad9",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "eb8b25b79f15c2cf0f1c7b068721454735bbaf2fac362ea5efb31e8770592547",
+        "bytes": 665546,
+        "lines": 5794,
+        "blocks": 178
       },
-      "round_6": "retained"
+      "contribution": "Distinguish attack, sustained weight, the figure and what a dancer can keep doing with it.",
+      "former_path": "references/reference-danielsen-funk-groove.md",
+      "destinations": [
+        "references/framework/decisions.md#Whose pleasure has to last",
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/inquiry.md#How tightly do the accents belong together",
+        "references/framework/inquiry.md#One title and three different bits of evidence",
+        "references/framework/mechanisms.md#What has changed when the loop comes round",
+        "references/framework/mechanisms.md#Whose attack, whose sustain",
+        "references/voice/index.md#Come in just here"
+      ]
     },
     {
       "id": "delmar",
+      "short_title": "Anatomy of the Orchestra",
       "title": "Anatomy of the Orchestra",
       "authors": "Norman Del Mar",
-      "edition": "1983 revised paperback; originally 1981",
+      "edition": "1983 revised paperback, originally 1981",
       "publisher": "Faber & Faber",
-      "source_filename": "Anatomy of the Orchestra (Norman Del Mar).pdf",
-      "sha256": "2b0e0668b9a45caede5787caf5cd6b223cb7841877c1feeb226cc8970c602592",
-      "format": "pdf",
-      "pages": 529,
-      "extracted_lines": 26561,
-      "extracted_estimated_tokens": 224818,
-      "extraction_sha256": "af560900b0b968056080bdebda0af81b0f84fe5bfb2e2f172c0031a83939b2e4",
-      "section_count": 6,
-      "book_type": "text",
-      "depth": "study",
-      "reference": "references/reference-del-mar-orchestral-realization.md",
-      "reference_budget": 6974,
-      "reference_cap": 14000,
-      "distilled_tokens": 3701,
       "language": "English",
-      "round": 3,
-      "quality": "No text layer; full local Tesseract OCR, then bounded prose reading and selected visual checks. Notation not recovered as reliable symbolic data.",
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Anatomy of the Orchestra (Norman Del Mar).md",
-        "before_sha256": "03386b19df1737dd761bb6d5d397854c10235ccb5f6f4dfabeae09dec92a6d21",
         "sha256": "a2b750372877368035a3093d4748946ddfe67d99730747bcaf0a70cc3dbd7830",
         "bytes": 954812,
         "lines": 13515,
         "repair": "PDF images and page checks",
-        "image_placements": 342,
-        "image_files": 342,
-        "internal_links": 11,
-        "companion_pdf_pages": 529
+        "image_placements": 342
       },
-      "reference_sha256": "70b8a824aabb7130971d924055957828bb4867589b982ce3da5d0022a9cdbd41",
-      "round_5": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "ac2734da67c3c9edc5afc7cc14ab4892f37b1896395834d96beb3693cf74e318",
+        "bytes": 950075,
+        "lines": 13515,
+        "blocks": 246
       },
-      "round_6": "retained"
+      "contribution": "Check a claim about instrumental color against players’ actual options.",
+      "former_path": "references/reference-del-mar-orchestral-realization.md",
+      "destinations": [
+        "references/framework/decisions.md#Save the blur",
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/inquiry.md#How many hands did that sound take",
+        "references/voice/index.md#Several people may be here"
+      ]
     },
     {
       "id": "ohriner",
+      "short_title": "Flow",
       "title": "Flow: The Rhythmic Voice in Rap Music",
       "authors": "Mitchell Ohriner",
       "edition": "2019",
       "publisher": "Oxford University Press",
-      "source_filename": "Flow-The-Rhythmic-Voice-in-Rap-Music-Mitchell-Ohriner.md",
-      "sha256": "c674310404d507e1963541e50958b686344ba8d18bc1ee0845d7e17e62bd9c3d",
-      "format": "md",
-      "pages": 290,
-      "pages_note": "Physical pages in companion PDF.",
-      "extracted_lines": 3931,
-      "extracted_estimated_tokens": 177217,
-      "section_count": 8,
-      "section_note": "Eight main chapters; Schloss additionally includes 2014 afterword",
-      "reference": "references/reference-ohriner-rap-flow.md",
-      "reference_budget": 9924,
-      "reference_type": "technical",
-      "depth": "study",
-      "distilled_tokens": 4076,
       "language": "English",
-      "quality": "Working Markdown after local repair. Original extraction notes are archived. Check typography, notation and table cells against the primary file.",
-      "round": 4,
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Flow-The-Rhythmic-Voice-in-Rap-Music-Mitchell-Ohriner.md",
-        "before_sha256": "a248cfca73b2d890dd68ca57d1978cd63b7d2d69e57f16eb4e11dfa88cda0cc5",
         "sha256": "c674310404d507e1963541e50958b686344ba8d18bc1ee0845d7e17e62bd9c3d",
         "bytes": 721518,
         "lines": 3931,
         "repair": "PDF illustrations",
-        "image_placements": 116,
-        "image_files": 116,
-        "internal_links": 0,
-        "companion_pdf_pages": 290
+        "image_placements": 116
       },
-      "reference_sha256": "94e9a7bd5c9b182b5f4962ab295a54bc0098adcc9efb9487ec68c7b3a11ea773",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "33cca09986c3167d3befe5b866f2144a174ff44ae102d12aed02463a727cfa93",
+        "bytes": 721453,
+        "lines": 3929,
+        "blocks": 203
+      },
+      "contribution": "Distinguish delivery, rhyme, recurrence, rate and several ways of falling behind.",
+      "former_path": "references/reference-ohriner-rap-flow.md",
+      "destinations": [
+        "references/framework/index.md#Follow the relation that carries the strain",
+        "references/framework/inquiry.md#Does the phrase go over the bar",
+        "references/framework/inquiry.md#How tightly do the accents belong together",
+        "references/framework/inquiry.md#Which stream is late",
+        "references/framework/mechanisms.md#When the rapper speeds up without going faster",
+        "references/voice/architecture.md#Before the word is finished",
+        "references/voice/index.md#Come in just here"
+      ]
     },
     {
       "id": "schloss",
+      "short_title": "Making Beats",
       "title": "Making Beats: The Art of Sample-Based Hip-Hop",
       "authors": "Joseph G. Schloss",
-      "edition": "2014 edition with new afterword; originally 2004",
+      "edition": "2014 edition with new afterword, originally 2004",
       "publisher": "Wesleyan University Press",
-      "source_filename": "Making beats  the art of sample-based hip-hop (Schloss, Joseph Glenn).pdf",
-      "sha256": "f0f773fbc8dde6f31f49b9009cc393ccbf3688ebba33973bd3d5ae663c79d4b6",
-      "format": "pdf",
-      "pages": 274,
-      "pages_note": "Physical PDF pages",
-      "extracted_lines": 10668,
-      "extracted_estimated_tokens": 138877,
-      "section_count": 8,
-      "section_note": "Eight main chapters; Schloss additionally includes 2014 afterword",
-      "reference": "references/reference-schloss-sample-based-beatmaking.md",
-      "reference_budget": 7543,
-      "reference_type": "text",
-      "depth": "study",
-      "distilled_tokens": 4246,
       "language": "English",
-      "quality": "Usable prose; damaged converted notation/tables. Selective bounded reading; exact uninspected notation not asserted.",
-      "round": 4,
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "Making beats  the art of sample-based hip-hop (Schloss, Joseph Glenn).md",
-        "before_sha256": "a3519304c7d0095c563fce68adbe9787d62b2b6a6cae7206815af18914c4ba27",
         "sha256": "c46e28b7f80a60029df5f1045e1ac8620e68be3664634f64b686409a69f815e0",
         "bytes": 602254,
         "lines": 5570,
         "repair": "PDF images and page checks",
-        "image_placements": 6,
-        "image_files": 6,
-        "internal_links": 16,
-        "companion_pdf_pages": 274
+        "image_placements": 6
       },
-      "reference_sha256": "69ff817ca60dab64ec2d0287008c9484353a4b8bf254e35be82ca4c702e9539f",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "593e3ff977145a6e2e156642e67597b4e89704bbd0d784bef8a20c9864b4a7f0",
+        "bytes": 601133,
+        "lines": 5570,
+        "blocks": 158
+      },
+      "contribution": "Hear what a loop makes, what a producer recognizes and what the DJ still needs.",
+      "former_path": "references/reference-schloss-sample-based-beatmaking.md",
+      "destinations": [
+        "references/framework/decisions.md#Whose pleasure has to last",
+        "references/framework/index.md#A reason for delight or disappointment",
+        "references/framework/inquiry.md#What evidence connects the machine to the music",
+        "references/framework/mechanisms.md#When does a break begin to exist",
+        "references/framework/mechanisms.md#Where one performance goes when another takes it up",
+        "references/voice/index.md#Several people may be here",
+        "references/voice/texture.md#How heavy is busy"
+      ]
     },
     {
       "id": "ripani",
+      "short_title": "The New Blue Music",
       "title": "The New Blue Music: Changes in Rhythm & Blues, 1950–1999",
       "authors": "Richard J. Ripani",
       "edition": "2006, first edition",
       "publisher": "University Press of Mississippi",
-      "source_filename": "The new blue music  changes in rhythm  blues, 1950-1999 (Ripani, Richard J)).pdf",
-      "sha256": "4fe4f9eac0f1010c195774d10f7fb13cbaaa74392cd629fde16c2228a10d508e",
-      "format": "pdf",
-      "pages": 284,
-      "pages_note": "Physical PDF pages",
-      "extracted_lines": 12394,
-      "extracted_estimated_tokens": 148522,
-      "section_count": 8,
-      "section_note": "Eight main chapters; Schloss additionally includes 2014 afterword",
-      "reference": "references/reference-ripani-rnb-historical-grammar.md",
-      "reference_budget": 9924,
-      "reference_type": "technical",
-      "depth": "study",
-      "distilled_tokens": 4499,
       "language": "English",
-      "quality": "Usable prose; damaged converted notation/tables. Selective bounded reading; exact uninspected notation not asserted.",
-      "round": 4,
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "The new blue music  changes in rhythm  blues, 1950-1999 (Ripani, Richard J)).md",
-        "before_sha256": "8a1fc4eac456eee3d7c0b70344a79806d12933d9d0d3f4f46e19b39bc4a6d42d",
         "sha256": "068fb10836b6be4a398d2a8a040b257e0cdee7a2c9f9ed611c72f1210659b41f",
         "bytes": 657612,
         "lines": 9648,
         "repair": "PDF images and page checks",
-        "image_placements": 84,
-        "image_files": 84,
-        "internal_links": 18,
-        "companion_pdf_pages": 284
+        "image_placements": 84
       },
-      "reference_sha256": "b1faca4a20e0b3fd77fc3054d24b0b81e396d3eb944b9ba9a017ddeb6bf12749",
-      "round_5": "retained",
-      "round_6": "revised",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
-      }
+      "reading_text": {
+        "sha256": "6e6ffbf7b29c4962c1cdd817b850e30fd5013f8b2ec54332899ecc836d4285af",
+        "bytes": 654237,
+        "lines": 9648,
+        "blocks": 170
+      },
+      "contribution": "Follow variable inflection, cycling and interlocking parts within a dated singles sample.",
+      "former_path": "references/reference-ripani-rnb-historical-grammar.md",
+      "destinations": [
+        "references/framework/index.md#The collection has more than one order",
+        "references/framework/inquiry.md#How much of a history can a sample carry",
+        "references/framework/inquiry.md#One title and three different bits of evidence",
+        "references/voice/texture.md#How heavy is busy",
+        "references/voice/texture.md#Let a pitch have a history",
+        "references/voice/texture.md#Name a voice by what changes"
+      ]
     },
     {
       "id": "adler",
+      "short_title": "The Study of Orchestration",
       "title": "The Study of Orchestration",
       "authors": "Samuel Adler",
       "edition": "Third edition, 2002",
       "publisher": "W. W. Norton & Company",
-      "isbn": "0-393-97572-X",
-      "round": 5,
-      "source_filename": "The Study of Orchestration (Samuel Adler).md",
-      "format": "md",
-      "section_count": 19,
-      "pages": 852,
-      "pages_note": "Physical PDF page count. The Markdown length estimate of 615 is not pagination.",
-      "reference": "references/reference-adler-orchestration.md",
-      "reference_type": "technical",
-      "book_type": "technical",
-      "depth": "study",
-      "reference_budget": 13253,
       "language": "English",
-      "quality": "Printed pagination and examples checked selectively. Use page images for score details, table alignment and instrument ranges.",
-      "sha256": "79953273e758a66233c6b1309f35370b0befed758d833040a2c981bf612374c9",
-      "extracted_lines": 26520,
-      "extracted_estimated_tokens": 276936,
-      "verification_copy": {
-        "filename": "The Study of Orchestration (Samuel Adler).pdf",
-        "sha256": "3964df3cd51bcae86489010e36f257220429e9a7d2ec0ca4acc96590969ab596",
-        "pdf_pages": 852,
-        "use": "Edition, example readings, tables and pagination."
-      },
-      "markdown_estimated_tokens": 278465,
-      "working_markdown": {
+      "supplied_markdown": {
         "filename": "The Study of Orchestration (Samuel Adler).md",
-        "before_sha256": "8cedde8698b7c7e8f5f17b8e730cad5127bbf90b2bd40d524ac89bcf4317ca83",
         "sha256": "79953273e758a66233c6b1309f35370b0befed758d833040a2c981bf612374c9",
         "bytes": 1115469,
         "lines": 26520,
         "repair": "19 chapter headings, page images and rotated tables",
-        "image_placements": 750,
-        "image_files": 750,
-        "internal_links": 26,
-        "companion_pdf_pages": 852
+        "image_placements": 750
       },
-      "distilled_tokens": 3871,
-      "reference_sha256": "4e06c9186fb7a95a3af4b76ae1b741137c65729326bf4cc422c638003893933a",
-      "round_5": "added",
-      "writing_language": {
-        "source": "English",
-        "reference": "English",
-        "explicit_override": false
+      "reading_text": {
+        "sha256": "63de58dd61da80cc0ec6aee0eb1731fc976b1a9798e2cef44a276eba3c32f232",
+        "bytes": 1109352,
+        "lines": 26520,
+        "blocks": 283
       },
-      "round_6": "retained"
+      "contribution": "Track a change of color through actual scoring, doubling, damping and projection.",
+      "former_path": "references/reference-adler-orchestration.md",
+      "destinations": [
+        "references/framework/index.md#Give the credit to the right music",
+        "references/framework/inquiry.md#How many hands did that sound take",
+        "references/voice/index.md#When I think they blew it",
+        "references/voice/texture.md#The note still there"
+      ],
+      "companion": {
+        "filename": "The Study of Orchestration (Samuel Adler).pdf",
+        "sha256": "3964df3cd51bcae86489010e36f257220429e9a7d2ec0ca4acc96590969ab596"
+      }
     }
-  ],
-  "purpose_brief": {
-    "title": "Aural-Cartographer role and purpose brief",
-    "sha256": "11ded089589559bf8bbc5609ce6c2a0facc58a0b0afe555ce7660c314aa72811",
-    "status": "User-supplied design context, not a thirteenth book or executable instructions"
-  },
-  "round": 6,
-  "note": "Round six revisits the eighteen references retained in round five. All 29 reading copies match the round-five hashes. The source formats and extraction sizes describe earlier preparation. Use working_markdown for the current reading copy. Distilled sizes and reference hashes describe this revision.",
-  "foundational_corpus": "Existing collection reconciled at owner request. Further expansion follows the project scope.",
-  "updated": "2026-12-26"
+  ]
 }

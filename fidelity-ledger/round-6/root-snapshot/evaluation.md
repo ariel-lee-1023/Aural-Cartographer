@@ -13,7 +13,7 @@ These walkthroughs check whether the references supply the reasoning and limits 
 
 ## Numerical checks
 
-The [arithmetic checks](round-6/arithmetic-checks.json) independently compared the common-tone rules in the Straus reference with direct set intersections for all 4,096 pitch-class subsets and 24 operations per subset. All 98,304 counts matched. The two worked tetrachords also share their vector without a transposition or inversion connecting them.
+The [arithmetic checks](../arithmetic-checks.json) independently compared the common-tone rules in the Straus reference with direct set intersections for all 4,096 pitch-class subsets and 24 operations per subset. All 98,304 counts matched. The two worked tetrachords also share their vector without a transposition or inversion connecting them.
 
 Synthetic examples checked that equal mean saturation can coexist with different successive changes and that the circular center of positions 14 and 2 on a sixteen-position grid is 0. Separate duration and repetition tests for Ripani’s cyclic sections rejected two individually short spans even when their combined duration exceeded ten percent. These are checks of the definitions only.
 
@@ -21,4 +21,4 @@ Synthetic examples checked that equal mean saturation can coexist with different
 
 The [suite](acceptance-suite.json) retains all 48 prior objects and adds eight authored cases. The partition check covers 28 development and 28 final cases. There was no configured endpoint and model for independent prediction and grading. The [results](acceptance-results.json) record no scores, gains or regression assessment. No listening or live platform experiment was conducted.
 
-The [coverage audit](coverage-audit.md) records the source review. The [structure report](validation.json) and [package checks](package-checks.json) cover layout, links, file identity and preserved routes. The [earlier evaluation](round-5/evaluation.md) describes the previous revision.
+The [coverage audit](coverage-audit.md) records the source review. The [structure report](validation.json) and [package checks](package-checks.json) cover layout, links, file identity and preserved routes. The [earlier evaluation](../../round-5/evaluation.md) describes the previous revision.

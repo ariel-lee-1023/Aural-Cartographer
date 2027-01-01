@@ -1,0 +1,984 @@
+{
+  "sources": {
+    "denora": {
+      "lines": 2418,
+      "output_budget": 6974
+    },
+    "wilson": {
+      "lines": 1844,
+      "output_budget": 11094
+    },
+    "frith": {
+      "lines": 7264,
+      "output_budget": 8708
+    },
+    "hennion": {
+      "lines": 3659,
+      "output_budget": 7800
+    },
+    "meyer": {
+      "lines": 8084,
+      "output_budget": 7543
+    },
+    "huron": {
+      "lines": 7822,
+      "output_budget": 9485
+    },
+    "laitz": {
+      "lines": 30319,
+      "output_budget": 16076
+    },
+    "cook": {
+      "lines": 10461,
+      "output_budget": 10650
+    },
+    "straus": {
+      "lines": 8410,
+      "output_budget": 9100
+    },
+    "lena": {
+      "lines": 2583,
+      "output_budget": 6654
+    },
+    "brackett": {
+      "lines": 6096,
+      "output_budget": 7800
+    },
+    "wald": {
+      "lines": 16563,
+      "output_budget": 9664
+    },
+    "ross": {
+      "lines": 9892,
+      "output_budget": 9109
+    },
+    "spotify": {
+      "lines": 2390,
+      "output_budget": 6300
+    },
+    "monson": {
+      "lines": 6562,
+      "output_budget": 6974
+    },
+    "ohriner": {
+      "lines": 3931,
+      "output_budget": 9924
+    },
+    "schloss": {
+      "lines": 5570,
+      "output_budget": 7543
+    },
+    "ripani": {
+      "lines": 9648,
+      "output_budget": 9924
+    }
+  },
+  "reads": [
+    {
+      "source": "denora",
+      "start": 818,
+      "end": 828,
+      "tokens": 423,
+      "reason": "Test how attention changes the choice of music for work and the unit of affect"
+    },
+    {
+      "source": "denora",
+      "start": 844,
+      "end": 859,
+      "tokens": 479,
+      "reason": "Test how attention changes the choice of music for work and the unit of affect"
+    },
+    {
+      "source": "wilson",
+      "start": 1223,
+      "end": 1231,
+      "tokens": 563,
+      "reason": "Test arguments for comparative judgment and for escaping a fixed taste profile"
+    },
+    {
+      "source": "wilson",
+      "start": 1740,
+      "end": 1742,
+      "tokens": 186,
+      "reason": "Test arguments for comparative judgment and for escaping a fixed taste profile"
+    },
+    {
+      "source": "wilson",
+      "start": 1764,
+      "end": 1764,
+      "tokens": 185,
+      "reason": "Test arguments for comparative judgment and for escaping a fixed taste profile"
+    },
+    {
+      "source": "wilson",
+      "start": 1778,
+      "end": 1780,
+      "tokens": 186,
+      "reason": "Test arguments for comparative judgment and for escaping a fixed taste profile"
+    },
+    {
+      "source": "frith",
+      "start": 1040,
+      "end": 1048,
+      "tokens": 275,
+      "reason": "Locate practical difference between musical incompetence and self-indulgence"
+    },
+    {
+      "source": "frith",
+      "start": 1050,
+      "end": 1066,
+      "tokens": 553,
+      "reason": "Distinguish the three judgments compressed into self-indulgence"
+    },
+    {
+      "source": "frith",
+      "start": 342,
+      "end": 342,
+      "tokens": 71,
+      "reason": "Check the Pet Shop Boys example against the musical-space argument"
+    },
+    {
+      "source": "denora",
+      "start": 550,
+      "end": 550,
+      "tokens": 115,
+      "reason": "Check the setting behind the Schubert example and scale of affect"
+    },
+    {
+      "source": "denora",
+      "start": 568,
+      "end": 568,
+      "tokens": 115,
+      "reason": "Check the setting behind the Schubert example and scale of affect"
+    },
+    {
+      "source": "denora",
+      "start": 576,
+      "end": 576,
+      "tokens": 115,
+      "reason": "Check the setting behind the Schubert example and scale of affect"
+    },
+    {
+      "source": "denora",
+      "start": 860,
+      "end": 862,
+      "tokens": 123,
+      "reason": "Check the setting behind the Schubert example and scale of affect"
+    },
+    {
+      "source": "wilson",
+      "start": 989,
+      "end": 989,
+      "tokens": 65,
+      "reason": "Check the limits of conversion in the original closing argument"
+    },
+    {
+      "source": "wilson",
+      "start": 991,
+      "end": 991,
+      "tokens": 0,
+      "reason": "Check the limits of conversion in the original closing argument"
+    },
+    {
+      "source": "wilson",
+      "start": 993,
+      "end": 993,
+      "tokens": 31,
+      "reason": "Check the limits of conversion in the original closing argument"
+    },
+    {
+      "source": "wilson",
+      "start": 995,
+      "end": 995,
+      "tokens": 0,
+      "reason": "Check the limits of conversion in the original closing argument"
+    },
+    {
+      "source": "wilson",
+      "start": 997,
+      "end": 997,
+      "tokens": 7,
+      "reason": "Check the limits of conversion in the original closing argument"
+    },
+    {
+      "source": "hennion",
+      "start": 2830,
+      "end": 2838,
+      "tokens": 662,
+      "reason": "Separate practiced selection, the limits of a listening device and the case of a classroom"
+    },
+    {
+      "source": "hennion",
+      "start": 2485,
+      "end": 2489,
+      "tokens": 218,
+      "reason": "Separate practiced selection, the limits of a listening device and the case of a classroom"
+    },
+    {
+      "source": "wilson",
+      "start": 1001,
+      "end": 1013,
+      "tokens": 289,
+      "reason": "Check Wilson stance and distinguish Powers and King from the author"
+    },
+    {
+      "source": "wilson",
+      "start": 1139,
+      "end": 1143,
+      "tokens": 115,
+      "reason": "Check Wilson stance and distinguish Powers and King from the author"
+    },
+    {
+      "source": "wilson",
+      "start": 1233,
+      "end": 1239,
+      "tokens": 154,
+      "reason": "Check Wilson stance and distinguish Powers and King from the author"
+    },
+    {
+      "source": "frith",
+      "start": 1034,
+      "end": 1038,
+      "tokens": 217,
+      "reason": "Locate the role of the sound mixer in criticism"
+    },
+    {
+      "source": "hennion",
+      "start": 2789,
+      "end": 2791,
+      "tokens": 113,
+      "reason": "Identify the contrast between listening often and loving a work"
+    },
+    {
+      "source": "hennion",
+      "start": 2800,
+      "end": 2800,
+      "tokens": 160,
+      "reason": "Identify the contrast between listening often and loving a work"
+    },
+    {
+      "source": "frith",
+      "start": 3022,
+      "end": 3022,
+      "tokens": 117,
+      "reason": "Determine which particular actions produce mediated intimacy"
+    },
+    {
+      "source": "frith",
+      "start": 3034,
+      "end": 3038,
+      "tokens": 275,
+      "reason": "Determine which particular actions produce mediated intimacy"
+    },
+    {
+      "source": "frith",
+      "start": 3082,
+      "end": 3082,
+      "tokens": 117,
+      "reason": "Determine which particular actions produce mediated intimacy"
+    },
+    {
+      "source": "wilson",
+      "start": 1141,
+      "end": 1141,
+      "tokens": 185,
+      "reason": "Does Powers name a specific learned way of listening?",
+      "question": "Does Powers name a specific learned way of listening?",
+      "resolution": "Powers traces critical formation to her mother’s choices as well as later peer debate. The passage does not establish a universal family mechanism."
+    },
+    {
+      "source": "denora",
+      "start": 562,
+      "end": 566,
+      "tokens": 13,
+      "reason": "Verify how the earlier hearing is introduced before the page turn"
+    },
+    {
+      "source": "wilson",
+      "start": 949,
+      "end": 949,
+      "tokens": 155,
+      "reason": "Check what the original conclusion and Powers actually claim"
+    },
+    {
+      "source": "wilson",
+      "start": 1131,
+      "end": 1131,
+      "tokens": 155,
+      "reason": "Check what the original conclusion and Powers actually claim"
+    },
+    {
+      "source": "hennion",
+      "start": 2020,
+      "end": 2020,
+      "tokens": 125,
+      "reason": "Test authenticity as an account of the early music revival"
+    },
+    {
+      "source": "hennion",
+      "start": 2060,
+      "end": 2060,
+      "tokens": 125,
+      "reason": "Test authenticity as an account of the early music revival"
+    },
+    {
+      "source": "hennion",
+      "start": 2056,
+      "end": 2058,
+      "tokens": 101,
+      "reason": "Check what happens to unequal notes and their editorial rationale"
+    },
+    {
+      "source": "hennion",
+      "start": 2062,
+      "end": 2062,
+      "tokens": 100,
+      "reason": "Check what happens to unequal notes and their editorial rationale"
+    },
+    {
+      "source": "frith",
+      "start": 3024,
+      "end": 3028,
+      "tokens": 67,
+      "reason": "Confirm the mechanism of amplification rather than inferring singer effort"
+    },
+    {
+      "source": "meyer",
+      "start": 4846,
+      "end": 4848,
+      "tokens": 124,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "meyer",
+      "start": 4863,
+      "end": 4863,
+      "tokens": 62,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "meyer",
+      "start": 5263,
+      "end": 5265,
+      "tokens": 97,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "meyer",
+      "start": 5281,
+      "end": 5281,
+      "tokens": 62,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "meyer",
+      "start": 3297,
+      "end": 3303,
+      "tokens": 211,
+      "reason": "Check the exception and how it changes the answer"
+    },
+    {
+      "source": "meyer",
+      "start": 2969,
+      "end": 2971,
+      "tokens": 54,
+      "reason": "Trace the existing worked example"
+    },
+    {
+      "source": "meyer",
+      "start": 2984,
+      "end": 2996,
+      "tokens": 136,
+      "reason": "Trace the existing worked example"
+    },
+    {
+      "source": "huron",
+      "start": 4675,
+      "end": 4675,
+      "tokens": 62,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "huron",
+      "start": 4693,
+      "end": 4693,
+      "tokens": 62,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "huron",
+      "start": 4715,
+      "end": 4715,
+      "tokens": 62,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "huron",
+      "start": 4717,
+      "end": 4719,
+      "tokens": 70,
+      "reason": "Check the exception and how it changes the answer"
+    },
+    {
+      "source": "huron",
+      "start": 4731,
+      "end": 4746,
+      "tokens": 217,
+      "reason": "Check the exception and how it changes the answer"
+    },
+    {
+      "source": "huron",
+      "start": 4608,
+      "end": 4608,
+      "tokens": 27,
+      "reason": "Trace the existing worked example"
+    },
+    {
+      "source": "huron",
+      "start": 4636,
+      "end": 4636,
+      "tokens": 27,
+      "reason": "Trace the existing worked example"
+    },
+    {
+      "source": "laitz",
+      "start": 11374,
+      "end": 11381,
+      "tokens": 222,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "laitz",
+      "start": 11391,
+      "end": 11395,
+      "tokens": 34,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "laitz",
+      "start": 11442,
+      "end": 11442,
+      "tokens": 62,
+      "reason": "Check the discriminating condition in the main concept"
+    },
+    {
+      "source": "laitz",
+      "start": 21238,
+      "end": 21242,
+      "tokens": 62,
+      "reason": "Check the exception and how it changes the answer"
+    },
+    {
+      "source": "laitz",
+      "start": 21274,
+      "end": 21274,
+      "tokens": 62,
+      "reason": "Check the exception and how it changes the answer"
+    },
+    {
+      "source": "laitz",
+      "start": 21282,
+      "end": 21284,
+      "tokens": 72,
+      "reason": "Check the exception and how it changes the answer"
+    },
+    {
+      "source": "laitz",
+      "start": 16221,
+      "end": 16235,
+      "tokens": 66,
+      "reason": "Trace the existing worked example"
+    },
+    {
+      "source": "laitz",
+      "start": 16257,
+      "end": 16259,
+      "tokens": 27,
+      "reason": "Trace the existing worked example"
+    },
+    {
+      "source": "laitz",
+      "start": 16273,
+      "end": 16275,
+      "tokens": 7,
+      "reason": "Trace the existing worked example"
+    },
+    {
+      "source": "cook",
+      "start": 5488,
+      "end": 5500,
+      "tokens": 168,
+      "reason": "Check analytical tests and conditions in original text"
+    },
+    {
+      "source": "cook",
+      "start": 5762,
+      "end": 5777,
+      "tokens": 126,
+      "reason": "Check analytical tests and conditions in original text"
+    },
+    {
+      "source": "cook",
+      "start": 9190,
+      "end": 9200,
+      "tokens": 126,
+      "reason": "Locate failure of conventional analysis and compare parameters"
+    },
+    {
+      "source": "cook",
+      "start": 9237,
+      "end": 9245,
+      "tokens": 42,
+      "reason": "Locate failure of conventional analysis and compare parameters"
+    },
+    {
+      "source": "cook",
+      "start": 6074,
+      "end": 6108,
+      "tokens": 119,
+      "reason": "Trace worked example"
+    },
+    {
+      "source": "cook",
+      "start": 6139,
+      "end": 6139,
+      "tokens": 42,
+      "reason": "Trace worked example"
+    },
+    {
+      "source": "straus",
+      "start": 2565,
+      "end": 2571,
+      "tokens": 115,
+      "reason": "Check analytical tests and conditions in original text"
+    },
+    {
+      "source": "straus",
+      "start": 2645,
+      "end": 2645,
+      "tokens": 42,
+      "reason": "Check analytical tests and conditions in original text"
+    },
+    {
+      "source": "straus",
+      "start": 2659,
+      "end": 2659,
+      "tokens": 42,
+      "reason": "Check analytical tests and conditions in original text"
+    },
+    {
+      "source": "straus",
+      "start": 2729,
+      "end": 2729,
+      "tokens": 42,
+      "reason": "Check analytical tests and conditions in original text"
+    },
+    {
+      "source": "straus",
+      "start": 3247,
+      "end": 3258,
+      "tokens": 120,
+      "reason": "Locate failure of conventional analysis and compare parameters"
+    },
+    {
+      "source": "straus",
+      "start": 3278,
+      "end": 3282,
+      "tokens": 100,
+      "reason": "Locate failure of conventional analysis and compare parameters"
+    },
+    {
+      "source": "straus",
+      "start": 2911,
+      "end": 2921,
+      "tokens": 42,
+      "reason": "Trace worked example"
+    },
+    {
+      "source": "lena",
+      "start": 555,
+      "end": 555,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "lena",
+      "start": 561,
+      "end": 561,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "lena",
+      "start": 1198,
+      "end": 1198,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "lena",
+      "start": 1204,
+      "end": 1204,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "lena",
+      "start": 599,
+      "end": 613,
+      "tokens": 151,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "lena",
+      "start": 729,
+      "end": 729,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "lena",
+      "start": 101,
+      "end": 101,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "lena",
+      "start": 109,
+      "end": 109,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 3831,
+      "end": 3835,
+      "tokens": 106,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 4025,
+      "end": 4025,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 4031,
+      "end": 4031,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 4037,
+      "end": 4037,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 4040,
+      "end": 4040,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 4062,
+      "end": 4064,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 4112,
+      "end": 4114,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 5036,
+      "end": 5038,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "brackett",
+      "start": 5069,
+      "end": 5069,
+      "tokens": 53,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "wald",
+      "start": 2713,
+      "end": 2746,
+      "tokens": 39,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "wald",
+      "start": 9026,
+      "end": 9035,
+      "tokens": 79,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "wald",
+      "start": 9047,
+      "end": 9059,
+      "tokens": 20,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "wald",
+      "start": 9072,
+      "end": 9083,
+      "tokens": 124,
+      "reason": "Check documented mechanisms, limits of the historical sample and the worked case"
+    },
+    {
+      "source": "ross",
+      "start": 766,
+      "end": 770,
+      "tokens": 165,
+      "reason": "Check what the published description and historical observation warrant"
+    },
+    {
+      "source": "ross",
+      "start": 5142,
+      "end": 5150,
+      "tokens": 99,
+      "reason": "Check what the published description and historical observation warrant"
+    },
+    {
+      "source": "ross",
+      "start": 3804,
+      "end": 3808,
+      "tokens": 165,
+      "reason": "Check what the published description and historical observation warrant"
+    },
+    {
+      "source": "ross",
+      "start": 4101,
+      "end": 4103,
+      "tokens": 110,
+      "reason": "Check what the published description and historical observation warrant"
+    },
+    {
+      "source": "spotify",
+      "start": 948,
+      "end": 957,
+      "tokens": 220,
+      "reason": "Check what the published description and historical observation warrant"
+    },
+    {
+      "source": "spotify",
+      "start": 1131,
+      "end": 1151,
+      "tokens": 283,
+      "reason": "Check what the published description and historical observation warrant"
+    },
+    {
+      "source": "spotify",
+      "start": 1450,
+      "end": 1459,
+      "tokens": 201,
+      "reason": "Check what the published description and historical observation warrant"
+    },
+    {
+      "source": "spotify",
+      "start": 1467,
+      "end": 1483,
+      "tokens": 225,
+      "reason": "Check what the published description and historical observation warrant"
+    },
+    {
+      "source": "monson",
+      "start": 1664,
+      "end": 1664,
+      "tokens": 45,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "monson",
+      "start": 1796,
+      "end": 1806,
+      "tokens": 45,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "monson",
+      "start": 4382,
+      "end": 4386,
+      "tokens": 137,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "monson",
+      "start": 4410,
+      "end": 4414,
+      "tokens": 120,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "monson",
+      "start": 4420,
+      "end": 4424,
+      "tokens": 91,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ohriner",
+      "start": 2081,
+      "end": 2085,
+      "tokens": 91,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ohriner",
+      "start": 2095,
+      "end": 2101,
+      "tokens": 159,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ohriner",
+      "start": 3095,
+      "end": 3097,
+      "tokens": 91,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ohriner",
+      "start": 3184,
+      "end": 3185,
+      "tokens": 91,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ohriner",
+      "start": 3201,
+      "end": 3201,
+      "tokens": 45,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ohriner",
+      "start": 2877,
+      "end": 2878,
+      "tokens": 45,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ohriner",
+      "start": 2884,
+      "end": 2893,
+      "tokens": 85,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "schloss",
+      "start": 3185,
+      "end": 3195,
+      "tokens": 137,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "schloss",
+      "start": 3769,
+      "end": 3769,
+      "tokens": 45,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "schloss",
+      "start": 3781,
+      "end": 3791,
+      "tokens": 137,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "schloss",
+      "start": 3799,
+      "end": 3811,
+      "tokens": 134,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "schloss",
+      "start": 3819,
+      "end": 3827,
+      "tokens": 199,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "schloss",
+      "start": 3841,
+      "end": 3847,
+      "tokens": 63,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "schloss",
+      "start": 2213,
+      "end": 2217,
+      "tokens": 91,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "schloss",
+      "start": 2225,
+      "end": 2237,
+      "tokens": 72,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ripani",
+      "start": 5940,
+      "end": 5954,
+      "tokens": 331,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ripani",
+      "start": 5956,
+      "end": 5966,
+      "tokens": 133,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ripani",
+      "start": 5748,
+      "end": 5756,
+      "tokens": 128,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ripani",
+      "start": 5768,
+      "end": 5768,
+      "tokens": 45,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ripani",
+      "start": 4907,
+      "end": 4907,
+      "tokens": 45,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    },
+    {
+      "source": "ripani",
+      "start": 4937,
+      "end": 4937,
+      "tokens": 45,
+      "reason": "Test conditions of the observation, measurement or inference and verify the worked case"
+    }
+  ],
+  "measurement_note": "Round six. Current working Markdown, one-based lines. Estimates measure selected text windows after filtering and cropping. Spans count whole lines, including omitted matter. Additional checks of individual sentences, search probes, reference reading and independent reviews are outside the totals. See coverage-audit.md."
+}
