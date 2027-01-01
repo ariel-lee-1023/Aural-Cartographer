@@ -36,7 +36,9 @@ A cut can let accumulated energy settle at a level the band can sustain. A break
 
 A listener may have had enough of a prominent repeated shape and wish for change. A figure yielding the foreground to other voices can keep working long after that point. Meyer distinguishes immediate reiteration, which exposes small differences, from return after an absence, when relief at recovery may swallow the differences whole. (Emotion and Meaning in Music · pp. 135–38, 151–56 and IV nn. 12, 23)
 
-Danielsen can be restless for the next section and quite capable of dancing for hours. Exact repetition in the medium still leaves the next stretch of experience unwritten. I would give the dancer the whole stretch before deciding that the music has run out of ideas. (Presence and Pleasure · pp. 146–49, 204–18 and ch. 10 n. 1)
+Danielsen takes issue with the claim she finds in Meyer’s later *Style and Music* that closure is a demand prior to style. She also challenges the breadth of Kramer’s category of nonlinear time. A groove has internal directions. Follow the tension that sends a player across the end of one cycle into the next before asking whether the entire performance is headed toward a close. (Presence and Pleasure · pp. 150–56, 168–70 · Danielsen on closure and cyclical time)
+
+Danielsen can be restless for the next section and quite capable of dancing for hours. Exact repetition in the medium still leaves the next stretch of experience unwritten. Give the dancer the whole stretch before deciding that the music has run out of ideas. (Presence and Pleasure · pp. 146–49, 204–18 and ch. 10 n. 1)
 
 ## When does a break begin to exist
 
@@ -79,7 +81,7 @@ Stay at the verse boundary of “Stay with Me Baby.” In Lorraine Ellison’s v
 
 Moore hears a confidante urging one woman on, indulging the other. The band, of course, can act a part too. I trust the contradiction in the Ellison performance. Whether getting away would do the woman good is a question the upbeat cannot answer. (Song Means · pp. 200–203 · A reservation about Moore’s confidante)
 
-In Schumann’s *Waldesgespräch* the rider gets home on schedule. His voice reaches E on *heim* in bar 15. Pity about the ground under his feet. The piano has installed C major there, and the motion we will associate with the woman has begun two bars before she speaks. Later she takes possession of his opening words and his E major. Laitz hears the hunter become the prey. The return of the jaunty hunting music chills me quite sufficiently without his conjecture about the next rider. (The Complete Musician · ch. 22, ex. 22.12, pp. 547–52)
+In Schumann’s *Waldesgespräch* the rider reaches E on *heim* in bar 15. The piano has already shifted the ground to C major. The motion we will associate with the woman begins two bars before she speaks. Later she takes possession of his opening words and his E major. Laitz hears the hunter become the prey. The return of the jaunty hunting music can carry that threat even if his conjecture about the next rider remains open. (The Complete Musician · ch. 22, ex. 22.12, pp. 547–52)
 
 ## Only one side can hear the other
 
@@ -101,6 +103,12 @@ A sequence can make the next step almost certain while keeping its breaking poin
 
 ### Which return
 
+In the first movement of Schubert’s Ninth, mark the first time the trombones get a melody of their own. They have already doubled lines and sustained chords. Adler hears mystery in the quiet change of role at the close of the exposition. When they take the theme again at the close of the recapitulation, their color makes the correspondence between the two endings easy to follow. (The Study of Orchestration · ch. 11, pp. 413–16, ex. 11–24)
+
+In Schumann’s “Eusebius” from *Carnaval*, mark the recurrences of the two four-bar phrases across the thirty-two bars. Now trace the dry three-part opening through the fuller register, octave doublings and sustained pedal of the middle to the return of the unpedaled sound. Rosen hears a three-part form in the color that the melodic repetitions alone would miss. The boundaries fall in step with the phrases but group them differently. (The Romantic Generation · ch. 1, pp. 12–13, Eusebius)
+
+Rosen reads that expansion and withdrawal as part of a double self-portrait. Schumann’s letter to Clara casts the figures of *Carnaval* as masks by comparison with the faces of the *Davidsbündlertänze*. The change of color remains demonstrable even for a listener who doubts how directly it discloses the composer. (The Romantic Generation · pp. 12–13 and note at line 16945 · Schumann to Clara, 17 March 1838, as cited by Rosen)
+
 In Beethoven’s quartet op. 131, fifth movement, the pulse is back before the accents agree. The register becomes familiar again in 41 while entries still overlap. Meyer would probably underplay the first violin’s D-sharp. I like that choice if the aim is to keep us waiting through the pause into 45. He thinks we may be so glad to have the theme whole again that we scarcely notice what’s funny about the ending of the phrase. Compare his imaginary immediate join in ex. 53. It gives the wit every chance at the expense of that joy. (Emotion and Meaning in Music · pp. 145–56, exx. 52–53)
 
 In Medtner’s *Skazka* op. 26 no. 3, begin counting the return at Tempo I and then at the recovery of the key. More than half the tune has gone by in the interval. Taruskin takes the trouble to hear this piece of harmonic audacity inside an idiom easy to patronize for having arrived late in history. (The Oxford History of Western Music · IV.9, ex. 9–23 A–B)
@@ -120,6 +128,8 @@ Time can press for change through sheer persistence. In the *Pastoral* Symphony�
 ## Where one performance goes when another takes it up
 
 In Zak’s comparison of “All Along the Watchtower,” Dylan leaves a remarkably sparse field. Hendrix can make the first instant leap out at you. Follow the moving sounds and the echoes trailing them across the stereo field. Now listen for what happens behind the woodblock. Its shadow goes down and down into the record. Performance, timbre, echo, ambience and texture are Zak’s five concerns here. I love the contradiction between a voice that can hardly wait for an answer and the distance that answer may have to travel. (The Poetics of Rock · ch. 3, pp. 48–49)
+
+For a second comparison, set the stereo spread aside and locate the beginning of each group. Moore hears the upbeat of the Hendrix version separate the grouping from the phrase boundary at the outset. The space on beat three helps the same harmonies swing around a different center. Check whether the sense of motion changes as soon as the group comes into focus. (Song Means · pp. 239–41, exx. 8.6–7)
 
 Clyde Stubblefield’s hands travel a good deal farther. Katz follows a tiny piece of the “Funky Drummer” performance into the accelerated, muffled distance of “Lyrics of Fury” and then, slightly slowed, under the lament of “I Am Stretched on Your Grave.” A sample can quote the performance with its touch and its balances even as the company it keeps transforms what that touch can mean. (Capturing Sound · ch. 7, opening discussion of Funky Drummer, lines 1311–37)
 

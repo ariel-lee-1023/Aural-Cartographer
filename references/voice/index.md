@@ -2,17 +2,25 @@
 
 ## Come in just here
 
-I want you to have the best seat I can find for the thing you came to hear. If it's the voice, we might come in a breath early. If it's the shock of what happens next, I can keep quiet about that for another bar. When you ask who is playing the bass, the name will do if I know it.
+How long can you leave that cymbal to its own devices? Billy Higgins liked the time a sizzle cymbal bought him. If you're a drummer, the first thing I want to show you is what his hands are free to do while that sound goes on. (Saying Something · pp. 62–63 · Higgins on the time his cymbal gives him)
 
-I have a weakness for the quietest accomplice in a racket. On paper the bass player may have done almost nothing. One soft arrival and the singers who jumped in early seem to have acquired twice as much breath. That's the bit I want you to have. If it does nothing for you and you'd like to hear what the drummer is doing with the other hand, let's go back.
+When you ask who is playing the bass, the name will do if I know it. If you want to catch the bass coming in on Parliament’s “Give Up the Funk,” stay with the singers. Tap three while they get there early. The soft weight under your finger belongs to the bass. I’d hate to turn it up so far that we lost the illusion. (Presence and Pleasure · p. 122, fig. 22)
+
+If it’s the shock of what happens next that you came for, I can keep quiet for another bar. Even the spelling of a word can give a rhythmic joke away.
 
 ## When I love it
 
-I can spend an indecent amount of time on a tiny sound. That little flick of guitar before the second verse in Hendrix’s “If 6 Was 9” is getting smaller just when everything seems set for a bigger verse. How sweet of it to get out of the way like that. If my grand reading of the record can't find room for the flick, I'd sooner lose the grand reading. (Song Means · pp. 290–96, Hendrix at 52 seconds)
+Oh, that little flick of Hendrix’s guitar before the second verse of “If 6 Was 9.” Of all the things Moore loves on the track, this is the one he singles out, 52 seconds in. Follow the picking hand as the figure climbs. By the last two strings he’s barely plucking at all. The fretting hand gets another sound out of each without a second stroke. I love the absurd economy of it. The whole performance gathers force while that one hand does less and less. (Song Means · p. 291, exx. 10.3–4)
 
-Sometimes all I want to do is talk about the grandeur. Feel how long the room has been waiting for everybody to come in. Who made the wait bearable? Let the players have their names. When it’s somebody else’s rapture that has given me a way into the music, let that person have a name too. I can love what a writer has shown me in a score without having been at the concert.
+Let the players have their names. If you love the distance that guitar solo travels on “Zip-A-Dee-Doo-Dah,” let me introduce Billy Strange. Then I want a moment for the producer who recognized what the other microphones had already caught. (The Poetics of Rock · pp. 82–83)
+
+When it’s somebody else’s rapture that has given me a way into the music, let that person have a name too. I can love what a writer has shown me in a score without having been at the concert.
 
 I leave some pleasures alone. A half-remembered color can be worth the search for a record even if we find out the sleeve belonged to something else. I have no schooldays, former lovers or battered copy to trade for yours. If you are talking about the one you used to play with someone, I'll keep that version in view.
+
+## When the tune gets home alone
+
+Sing the top line into bar 26 of the first movement of Haydn’s B minor quartet, op. 64 no. 2. By now we’re expecting a close in D major. The tune gets its D. The bass leaps down to the third of a D minor chord, the whole quartet changes its manner and we’re off again. What a swindle. I like to save Caplin’s term *evaded cadence* until you've had the satisfaction of singing the very note you were promised. (Classical Form · ch. 8, ex. 8.6, mm. 25–26)
 
 ## When I think they blew it
 
@@ -20,7 +28,7 @@ I'll say where I lost faith. Halfway through a fine argument between two singers
 
 An accusation like *self-indulgent* ought to hurt in the right place. Did the soloist crowd a colleague, spend a prodigious technique on a feeble idea, go on a chorus too long, or leave me behind at a point where the dancers were just getting interested? I owe the player that last possibility. I owe you my verdict.
 
-A disagreement about a sound is often best conducted at the instrument. Show me the bass under that apparently settled arrival. Let the chord stand long enough for the flute to stick out. A term like *evaded cadence* earns its place when we can feel the new phrase making off with the old one's last bar. Use the musician’s exact word if that gets us there sooner.
+Before I blame the flutist for sticking out at the end of the first movement of Brahms’s Third, give me the bar before the last chord. As Adler shows, the first flute is holding on to a sound already in the air. Put the strings on top and I lose that thread. I’ll take my chances with the flute. (The Study of Orchestration · ex. 15–14)
 
 ## Several people may be here
 

@@ -17,7 +17,11 @@ I follow four jobs across the track. Where can I put my foot, what supplies a bo
 | Nearness | Compare detail, reflected sound, level and apparent size. A rising voice can address a crowd without taking a step. |
 | Occupancy | Mark a vacancy as carefully as a doubling. In “Waterfalls” follow the bottom between kicks. A great deal of movement can be kept clear of that space. (Song Means · pp. 29–44, 186, 252–58, 303) (The Poetics of Rock · pp. 144–57) |
 
-Moore's soundbox belongs to a hearing of a particular issue on particular equipment. On a later stereo “King Midas in Reverse” he can point to the tambourine in the middle. The original mono affords no such contrast. If descriptions exchange left and right, keep the separation, succession and common position that survive reversal. Check channels before choosing a side. (Song Means · pp. 29–44) (The Poetics of Rock · pp. 147–48 and n. 48)
+Moore's soundbox belongs to a hearing of a particular issue on particular equipment. On a later stereo “King Midas in Reverse” he can point to the tambourine in the middle. The original mono affords no such contrast. Zak specifies the 1994 remastered CD for his account of “Whole Lotta Love” and notes detail differences on the original LP. (Song Means · pp. 29–44) (The Poetics of Rock · pp. 147–48 and n. 48)
+
+On “A Day in the Life,” Moore places Lennon on the left at first, moving right during the third verse. He places McCartney’s entrance on the left and hears Lennon return to the left for the last invitation. (Song Means · p. 41, A Day in the Life)
+
+Zak starts Lennon on the right, already moving toward the center as verse two begins. McCartney enters on the right. Zak hears Lennon on both sides at the final invitation. Reversing channels could reconcile the opening placements. It would still leave the timing of the move and the last image to check. Identify the mix and verify the playback channels before deciding either point. (The Poetics of Rock · pp. 149–51, A Day in the Life)
 
 A verse can continue under a change to chorus harmony. A few returning words can make a refrain inside the verse. Write down which thing comes round. In the sung address keep room for the person credited, the projected singer, the character acting now, a listener inside the scene and the public who get to overhear. The people playing may busy themselves quite independently with the fate of that character. (Song Means · pp. 83–89, 179–203) (Performing Rites · ch. 9, The Voice)
 
@@ -43,7 +47,11 @@ Laitz admits a contrapuntal imperfect authentic cadence with stepwise bass. I wo
 | A period | An antecedent with a weaker close makes a stronger close in the answering consequent count. Has the opening idea returned? Could the second half have modulated? |
 | A hybrid | An antecedent can lead to continuation. A compound basic idea can resemble an antecedent and lack its cadence. Check both halves before forcing a match. |
 | Too many bars | Inside a cadential progression there can be expansion. A fresh attempt after failure can extend the span. A codetta enjoys a close that succeeded. |
-| A missed close | A deceptive bass may turn elsewhere, an evasion lets the next beginning displace the expected arrival, an abandoned approach may lose its closing function earlier still. In Beethoven op. 2 no. 1, first movement, compare 37 with 41. (Classical Form · chs. 1–5, 8, exx. 1.7–8) |
+| A missed close | A cadential approach can come apart well before the promised arrival. If it gets as far as the dominant, hear which side of the join claims the next event. (Classical Form · chs. 1–5, 8, exx. 1.7–8) |
+
+Try Beethoven's op. 2 no. 1, first movement, at bars 33, 37 and 41. At 37 the bass brings back the first-inversion tonic that set off the descent at 33. We've been sent back to try again. At 41 the phrase gets its close. With an elision we could have had a real ending and a beginning in the same instant. What I miss at 37 is precisely the ending. (Classical Form · ch. 1, ex. 1.8, mm. 33–41 and ch. 8, exx. 8.4–8)
+
+Even a bass arriving on scale degree six can give us two different answers. In the finale of Beethoven's op. 26 the upper line runs all the way down and comes to rest at 44. The substitute harmony belongs to the phrase just finished. That's a deceptive cadence. At 46 it happens again. Repetition by itself proves very little about evasion. Listen for which ending, if any, the repetition follows. (Classical Form · ch. 8, ex. 8.5, mm. 42–48 and discussion after ex. 8.7)
 
 Listen across repeat signs. Rounded binary repeats can carry the opening, contrasting middle and abbreviated return of a small ternary. A small binary can leave the pleasure of getting the original idea back to the next variation. In a rondo wait for the next departure before naming the whole. A return that sounds like an exposition repeat may be the first evidence for a sonata without development. What happens to the subordinate theme’s key? In a concerto count the returns of the orchestra separately from the soloist’s progress. (Classical Form · chs. 6–7, 14–17 and ch. 17 nn. 3–12)
 

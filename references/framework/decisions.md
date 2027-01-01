@@ -20,6 +20,18 @@ Wilson’s night in Las Vegas does something to him that the CD at home fails to
 
 Years later he puts a shorter shelf life on his diagnosis of the anxieties of taste. The companionship he has gained matters to him. Leave “Tell Him” where he left it. There is no recantation of that particular judgment in the later essay. (Let’s Talk About Love · III, pp. 285–96 · Wilson looking back in the expanded edition)
 
+### Whose pleasure are we explaining
+
+Sophoan Sorn remembers loving a Phil Collins record at five, before he understood English. That is what the adult tells Wilson. (Let’s Talk About Love · I.9, pp. 112–14 · Sorn recalling his childhood)
+
+Wilson jokes that ignorance of the word *groovy* might have helped. By the end of the call he can grant Sorn’s taste a coherence of its own, and for a moment even prefer it to his own. (Let’s Talk About Love · I.9, pp. 112–14)
+
+Mary Gaitskill hears comfort in the very vowels of that word. She thinks a child surrounded by fear and loss would find them especially soothing. Take her objection seriously enough to listen to the sound of the word. Leave the explanation of Sorn’s pleasure open. He never supplied that explanation himself. (Let’s Talk About Love · II, Gaitskill, pp. 191–94 · Gaitskill answering Wilson)
+
+Ann Powers traces the force of a critic’s judgment back to the mother whose private enthusiasms and refusals shaped her hearing. When reconstructing a history of taste, ask who made the first selections at home and whose judgments reached print. (Let’s Talk About Love · II, Powers, pp. 183–87 · Powers on her first critic)
+
+Jason King wants a pop singer taken seriously enough to risk a demanding comparison. Which craft is at issue, what does the other artist achieve with it and how did those two artists get chosen? The comparison can expose a prejudice in the standard or a real difference in mastery. (Let’s Talk About Love · II, King, pp. 201–03 · King on the terms of comparison)
+
 ## How much explanation does a sound deserve
 
 Moore presses Zak on the acoustic guitar in “I’m Only Sleeping.” He wants a critic who loves a sound to share what makes it matter. He acknowledges Zak’s reading and deliberately lifts the remark out of its context. In his own pursuit of a prominent drum sound he finds a way of connecting songs on *Smile*. That is a handsome return on the question. (Song Means · pp. 215–16 · Moore’s objection to Zak)
@@ -40,7 +52,9 @@ A dirty edge can likewise be dear on “She Loves You.” Ask what happened to t
 
 The working mix of *Nebraska* survived further attempts with a band, a remix and a stripped-down rerecording. Retaining something rough can be an exacting choice made after comparison. A producer can also cling to a rough mix out of familiarity. I would keep the distance between those two voices in “Atlantic City” even at considerable cost to diction. At a line whose exact promise changed our sense of the man’s predicament, I might begin negotiating. (The Poetics of Rock · pp. 82–84, 98, 138–40)
 
-Del Mar wants the strings to keep their mutes through the central climax of the *New World* Largo as written. I love the idea of spending so much power inside that veil. Giving the music a more brilliant summit risks making all the waiting seem to have been for permission to take the mutes off. Elsewhere he can tolerate moving a change to save the hush at a join from the scramble of a whole section. A conductor needs to know where in the hall that scramble is louder than the difference it buys. (Anatomy of the Orchestra · pp. 121–38, string mutes)
+At the central climax of the *New World* Largo there is no instruction to remove the string mutes. Conductors who take them off have a reason. Composers sometimes forget to mark the change. Del Mar finds the full power of the strings under that veil exceptionally beautiful and thinks the color may be deliberate. Keep the mutes for a rehearsal and judge from the hall what the extra brilliance would cost. The composer’s intention remains open. (Anatomy of the Orchestra · §21, pp. 123–25 · Del Mar on the disputed unmuting)
+
+At a quiet join between movements, removing a whole section’s mutes at once can make a conspicuous noise. Del Mar allows an early removal with the closing bars played very softly, or a change after the next movement has begun. Check where the sound of handling the mutes can disappear. (Anatomy of the Orchestra · pp. 121–38, string mutes)
 
 Rosen hates liberties Liszt takes with Schubert’s *Der Lindenbaum*. And the piano carries him away. Follow the trill first *inside* the octave tune and then in the outer fingers with the tune in the left hand. I would happily pay some loss of the song’s economy for that new sensation of distance under the hands. A judgment of what a transcription can do for a pianist needn't settle which version I want beside the other songs of *Winterreise*. (The Romantic Generation · ch. 8, PDF pp. 500–29, discussion of Der Lindenbaum)
 
@@ -62,11 +76,13 @@ I would keep Danielsen’s severe judgment of the stiff spell in “The Payback�
 
 Even the same tempo can ask for different labor. In DeNora’s exercise class chart the build and the first cooling stretch can both run close to 138 beats a minute. Look at the peak in between, the gestures being shown and who is still moving comfortably. The history of the last few minutes is doing some of the work. (Music in Everyday Life · ch. 4, figs. 4–6, pp. 94–99)
 
-### When the critic has stopped listening too soon
+### What would the doublings have to do
 
-Near the end of Carrillo’s *Preludio a Colón*, a promising division into eight gets little more than a repeat with doublings. Taruskin hears an exercise. An excellent objection to a piece whose pleasure ought to be invention with the new intervals. But the doublings he discounts might be the invention if the reward lies in hearing the sound acquire a body. I would go back sixteen bars from the end and follow what the added parts do to the edges of those pitches before joining the prosecution. (The Oxford History of Western Music · IV.5, Preludio a Colón, ex. 5–19 and discussion · This critic on Taruskin’s standard of development)
+Taruskin’s ex. 5–19 shows the opening of Carrillo’s *Preludio a Colón*. His account of the ending describes guitar and octavina dividing the octave into eight equal steps sixteen bars from the end. The figure returns with doublings at major and minor thirds. Taruskin grants that a new harmonic idiom may be emerging, yet hears little development beyond a technical exercise. (The Oxford History of Western Music · IV.5, Preludio a Colón, ex. 5–19 and lines 69343–47)
 
-A record reviewer delighted in the sounds of summer insects. Ruth Crawford found a hearing of Carrillo moving. These are reasons to keep the question open, with no assurance of identical performances or a common object for their delight. (The Oxford History of Western Music · IV.5, Carrillo reception, lines 69331–86 · Reviewer and Crawford as reported by Taruskin)
+One question remains for a hearing. Do the added voices change the apparent weight or grain of the steps enough to make the second statement a discovery in color? If they merely reinforce the first, Taruskin’s objection stands. The description alone cannot decide this. (The Oxford History of Western Music · IV.5, closing doublings, lines 69345–47 · This critic’s question for a recording)
+
+David Hall likened a recording’s sounds to summer insects. Ruth Crawford found music by Carrillo moving. The passage does not identify her piece or establish a shared performance. Neither witness singles out the closing doublings. (The Oxford History of Western Music · IV.5, Carrillo reception, lines 69331–86 · Hall and Crawford as reported by Taruskin)
 
 ## What earns a recommendation
 

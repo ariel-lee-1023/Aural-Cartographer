@@ -36,7 +36,9 @@ For two quite different pleasures at nearly the same marked pulse try “I Heard
 
 ## Name a voice by what changes
 
-*Effortless* can cover a lot of labor. In “These Arms of Mine” mark where the grit enters at the new phrase after those stops. Give the extraordinary run on the last word its own stretch of time. Frith attends to how Redding tries a syllable against moving harmonies. The singer can keep one vowel and have a succession of new things to say. (The New Blue Music · pp. 85–86, ex. 29) (Performing Rites · ch. 9, pp. 184–93)
+I wish I could put an asterisk on *gravelly* as neatly as Ripani puts one on a single note. In his transcription of Otis Redding's “These Arms of Mine” on the Stax/Volt singles collection, wait through the little stops. There's the rough edge, right at the fresh start. Stay for the run on the last word of the example. Ten seconds, and already I want a whole handful of words for that voice. (The New Blue Music · pp. 85–86, ex. 29, 1:42–1:52)
+
+For the pleasure of doing it again Frith sends us to another record, Redding's *Live in Europe*. Try following a syllable through its repetitions. A different consonant gives it a new start. A change of harmony can do something wonderful to the very same vowel. I'd go from the single to the live album to hear how much work a singer can put into a word after we've understood it. (Performing Rites · p. 193 and ch. 9 n. 31, p. 324)
 
 *Urgent* and *drawling* can live in one mouth. Writing about Spoonie Gee, Frank Kogan attends to the boast until he hears it cracking into fear and gets scared himself. The last change of subject matters. We have a critic's response. Calculation on the part of the rapper is a much longer reach. (Performing Rites · pp. 270–72 · Kogan on Spoonie Gee as quoted by Frith)
 

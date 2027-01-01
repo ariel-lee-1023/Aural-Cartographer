@@ -20,12 +20,12 @@
       "contributing": 29,
       "modules": 7
     },
-    "standing_tokens": 4661,
-    "depth_tokens": 25920,
-    "master_body_tokens": 1485,
-    "master_file_tokens": 1604,
+    "standing_tokens": 5201,
+    "depth_tokens": 27460,
+    "master_body_tokens": 1734,
+    "master_file_tokens": 1853,
     "master_before_loading_tokens": 823,
-    "master_from_loading_tokens": 662,
+    "master_from_loading_tokens": 910,
     "master_capabilities": 2,
     "budget_kind": "advisory",
     "master_budget": null,
@@ -34,7 +34,7 @@
       "references/framework/index.md": {
         "type": "framework",
         "depth": "standing",
-        "tokens": 1978,
+        "tokens": 2065,
         "budget_kind": "advisory",
         "budget": null,
         "guideline": 5000
@@ -42,7 +42,7 @@
       "references/voice/index.md": {
         "type": "voice",
         "depth": "standing",
-        "tokens": 1079,
+        "tokens": 1283,
         "budget_kind": "advisory",
         "budget": null,
         "guideline": 5000
@@ -50,7 +50,7 @@
       "references/framework/lenses.md": {
         "type": "framework",
         "depth": "optional",
-        "tokens": 4531,
+        "tokens": 4898,
         "budget_kind": "advisory",
         "budget": null,
         "guideline": 8000
@@ -66,7 +66,7 @@
       "references/framework/mechanisms.md": {
         "type": "framework",
         "depth": "optional",
-        "tokens": 5713,
+        "tokens": 6256,
         "budget_kind": "advisory",
         "budget": null,
         "guideline": 8000
@@ -74,7 +74,7 @@
       "references/framework/decisions.md": {
         "type": "framework",
         "depth": "optional",
-        "tokens": 3427,
+        "tokens": 3942,
         "budget_kind": "advisory",
         "budget": null,
         "guideline": 5000
@@ -98,7 +98,7 @@
       "references/voice/texture.md": {
         "type": "voice",
         "depth": "optional",
-        "tokens": 1891,
+        "tokens": 2006,
         "budget_kind": "advisory",
         "budget": null,
         "guideline": 5000

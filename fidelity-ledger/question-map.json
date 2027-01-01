@@ -291,7 +291,11 @@
         "I.11, pp. 145–47",
         "I.6 and I.12",
         "I.9–11 and III",
-        "II, Gaitskill, pp. 191–94"
+        "I.9, pp. 112–14",
+        "II, Gaitskill, pp. 191–94",
+        "II, Powers, pp. 183–87",
+        "II, King, pp. 201–03",
+        "II, Gaitskill, p. 192"
       ],
       "items": [
         {
@@ -421,10 +425,54 @@
           ]
         },
         {
-          "locator": "II, Gaitskill, pp. 191–94",
-          "summary": "Gaitskill hears comfort in vowels that Wilson mocks and leaves a boy’s response uncertain.",
+          "locator": "I.9, pp. 112–14",
+          "summary": "Sorn remembers loving a song at five without understanding its words.",
           "role": "other speaker",
-          "reason": "Do not assign that comfort to him. Brooks and Heti carry the question of who can speak for whom."
+          "cue": "Sorn recalling his childhood",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure are we explaining"
+          ]
+        },
+        {
+          "locator": "I.9, pp. 112–14",
+          "summary": "Wilson jokes about a word and later grants the coherence and force of Sorn’s taste.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure are we explaining"
+          ]
+        },
+        {
+          "locator": "II, Gaitskill, pp. 191–94",
+          "summary": "Gaitskill hears comfort in the vowels. That proposed explanation comes from her, while Sorn testifies to his pleasure.",
+          "role": "dissent",
+          "cue": "Gaitskill answering Wilson",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure are we explaining"
+          ]
+        },
+        {
+          "locator": "II, Powers, pp. 183–87",
+          "summary": "Powers recognizes her mother’s influence as a critic outside public criticism.",
+          "role": "other speaker",
+          "cue": "Powers on her first critic",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure are we explaining"
+          ]
+        },
+        {
+          "locator": "II, King, pp. 201–03",
+          "summary": "King treats a serious hearing and comparative mastery as separate judgments.",
+          "role": "other speaker",
+          "cue": "King on the terms of comparison",
+          "targets": [
+            "references/framework/decisions.md#Whose pleasure are we explaining"
+          ]
+        },
+        {
+          "locator": "II, Gaitskill, p. 192",
+          "summary": "Gaitskill extends her hypothesis about comfort to listeners living with prolonged fear and loss.",
+          "role": "other speaker",
+          "reason": "The extension to entire audiences lacks testimony linking those listeners’ choices to the specific vowel sounds."
         }
       ]
     },
@@ -522,9 +570,11 @@
         "pp. 200–201, exx. 7.8–9 and discography",
         "pp. 200–203",
         "pp. 316–19, exx. 10.26–27 and form chart",
-        "pp. 290–96, Hendrix at 52 seconds",
+        "p. 291, exx. 10.3–4",
         "pp. 298–303",
         "p. 195",
+        "p. 41, A Day in the Life",
+        "pp. 239–41, exx. 8.6–7",
         "pp. 99–101, Blue Skies"
       ],
       "items": [
@@ -571,7 +621,7 @@
         },
         {
           "locator": "pp. 200–03",
-          "summary": "Two settings let an accompaniment urge a singer forward or help her linger.",
+          "summary": "Moore hears a confidante in both settings, urging Ellison forward and indulging Midler.",
           "role": "support",
           "targets": [
             "references/framework/index.md#Take the entrance twice"
@@ -663,6 +713,7 @@
           "role": "dissent",
           "cue": "A reservation about Moore’s confidante",
           "targets": [
+            "references/framework/index.md#Take the entrance twice",
             "references/framework/mechanisms.md#The accompaniment has an opinion"
           ]
         },
@@ -675,8 +726,8 @@
           ]
         },
         {
-          "locator": "pp. 290–96, Hendrix at 52 seconds",
-          "summary": "A local delight can be more valuable than the unifying interpretation.",
+          "locator": "p. 291, exx. 10.3–4",
+          "summary": "Moore singles out the rising Hendrix tag and explains how the last two attacks diminish as the track builds.",
           "role": "support",
           "targets": [
             "references/voice/index.md#When I love it"
@@ -696,6 +747,22 @@
           "role": "support",
           "targets": [
             "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "p. 41, A Day in the Life",
+          "summary": "Moore places Lennon on the left at the outset and again at the final invitation. His crossing begins in verse three.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
+          ]
+        },
+        {
+          "locator": "pp. 239–41, exx. 8.6–7",
+          "summary": "The upbeat and gap shift the grouping of the same harmonic material in the two Watchtower performances.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Where one performance goes when another takes it up"
           ]
         },
         {
@@ -968,6 +1035,7 @@
         "pp. 82–84",
         "pp. 80–85",
         "ch. 3, pp. 48–49",
+        "pp. 149–51, A Day in the Life",
         "p. 120, compression and the kick"
       ],
       "items": [
@@ -1055,7 +1123,7 @@
         },
         {
           "locator": "pp. 147–48 and n. 48",
-          "summary": "The playback reference matters to spatial description.",
+          "summary": "Zak identifies the 1994 CD of Whole Lotta Love and acknowledges differences on the LP.",
           "role": "support",
           "targets": [
             "references/framework/lenses.md#One song and several objects"
@@ -1112,10 +1180,18 @@
         },
         {
           "locator": "pp. 82–83",
-          "summary": "A particular player’s sound and a producer’s opportunity matter to the discovery.",
+          "summary": "Strange’s guitar reaches the other microphones and the producer seizes the moment.",
           "role": "support",
           "targets": [
             "references/voice/index.md#When I love it"
+          ]
+        },
+        {
+          "locator": "pp. 149–51, A Day in the Life",
+          "summary": "Zak places Lennon on the right to start, in motion in verse two and finally on both sides. A channel swap alone does not reconcile the two accounts.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#One song and several objects"
           ]
         },
         {
@@ -1141,7 +1217,7 @@
         "pp. 3–9 and ch. 1 notes",
         "pp. 68–71",
         "pp. 24–25",
-        "ch. 9, pp. 184–93",
+        "p. 193 and ch. 9 n. 31, p. 324",
         "pp. 270–72",
         "p. 74",
         "pp. 52–59",
@@ -1231,8 +1307,8 @@
           ]
         },
         {
-          "locator": "ch. 9, pp. 184–93",
-          "summary": "A continuing syllable can be tried against changing support.",
+          "locator": "p. 193 and ch. 9 n. 31, p. 324",
+          "summary": "Frith points to Live in Europe for the pleasures of repetition, with changes of consonants and harmony.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#Name a voice by what changes"
@@ -1371,7 +1447,9 @@
         "chs. 6–7, 14–17 and ch. 17 nn. 3–12",
         "chs. 9–12, ex. 12.1",
         "ch. 1, ex. 1.1",
-        "chs. 3, 8",
+        "ch. 8, ex. 8.6, mm. 25–26",
+        "ch. 1, ex. 1.8, mm. 33–41 and ch. 8, exx. 8.4–8",
+        "ch. 8, ex. 8.5, mm. 42–48 and discussion after ex. 8.7",
         "ch. 11 n. 24, K. 457"
       ],
       "items": [
@@ -1440,11 +1518,27 @@
           ]
         },
         {
-          "locator": "chs. 3, 8",
-          "summary": "Evasion has consequences for the next beginning.",
+          "locator": "ch. 8, ex. 8.6, mm. 25–26",
+          "summary": "In the B minor quartet a projected close in D major turns into a beginning in D minor despite the melodic arrival. The inverted tonic, dynamics and texture matter.",
           "role": "support",
           "targets": [
-            "references/voice/index.md#When I think they blew it"
+            "references/voice/index.md#When the tune gets home alone"
+          ]
+        },
+        {
+          "locator": "ch. 1, ex. 1.8, mm. 33–41 and ch. 8, exx. 8.4–8",
+          "summary": "At bar 37 the first-inversion tonic restarts the cadential phrase. Bar 41 brings closure.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
+          ]
+        },
+        {
+          "locator": "ch. 8, ex. 8.5, mm. 42–48 and discussion after ex. 8.7",
+          "summary": "A deceptive arrival can belong to the preceding phrase even when the next phrase repeats it.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Has anything ended"
           ]
         },
         {
@@ -1526,6 +1620,8 @@
         "ch. 2, PDF pp. 59–76, especially 70",
         "ch. 1, PDF pp. 19–32",
         "p. 25, PDF p. 43, Paganini",
+        "ch. 1, pp. 12–13, Eusebius",
+        "pp. 12–13 and note at line 16945",
         "preface, PDF pp. 9–15"
       ],
       "items": [
@@ -1575,6 +1671,23 @@
           "role": "support",
           "targets": [
             "references/voice/texture.md#The note still there"
+          ]
+        },
+        {
+          "locator": "ch. 1, pp. 12–13, Eusebius",
+          "summary": "The pedal, density and register articulate a larger ternary grouping across melodic repetitions.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Which return"
+          ]
+        },
+        {
+          "locator": "pp. 12–13 and note at line 16945",
+          "summary": "Compare Rosen’s portrait reading with the composer’s contrast between two cycles. The formal observation can stand independently.",
+          "role": "other speaker",
+          "cue": "Schumann to Clara, 17 March 1838, as cited by Rosen",
+          "targets": [
+            "references/framework/mechanisms.md#Which return"
           ]
         },
         {
@@ -1902,7 +2015,8 @@
         "II.10, Anatomy of a Joke, ex. 10–6F–H",
         "II.10, Anatomy of a Joke, first movement and finale",
         "II, Beethoven, identification of the Emperor, line 31090",
-        "IV.5, Preludio a Colón, ex. 5–19 and discussion",
+        "IV.5, Preludio a Colón, ex. 5–19 and lines 69343–47",
+        "IV.5, closing doublings, lines 69345–47",
         "IV.5, Carrillo reception, lines 69331–86",
         "IV.9, ex. 9–23",
         "I.8, Musica ficta through Cadences, ex. 8–6",
@@ -1944,21 +2058,29 @@
           ]
         },
         {
-          "locator": "IV.5, Preludio a Colón, ex. 5–19 and discussion",
-          "summary": "The apparent failure to develop an idea is an occasion to test a timbral alternative.",
-          "role": "dissent",
-          "cue": "This critic on Taruskin’s standard of development",
+          "locator": "IV.5, Preludio a Colón, ex. 5–19 and lines 69343–47",
+          "summary": "The example shows the opening. The closing division into eight and its doubled repeat belong to Taruskin’s account of limited development.",
+          "role": "support",
           "targets": [
-            "references/framework/decisions.md#When the critic has stopped listening too soon"
+            "references/framework/decisions.md#What would the doublings have to do"
+          ]
+        },
+        {
+          "locator": "IV.5, closing doublings, lines 69345–47",
+          "summary": "A possible change of grain offers a test of the judgment. The listening question remains open.",
+          "role": "dissent",
+          "cue": "This critic’s question for a recording",
+          "targets": [
+            "references/framework/decisions.md#What would the doublings have to do"
           ]
         },
         {
           "locator": "IV.5, Carrillo reception, lines 69331–86",
-          "summary": "Two reactions have different circumstances and evidentiary limits.",
+          "summary": "Hall describes a recording. Crawford’s reaction to Carrillo has no identified passage here.",
           "role": "other speaker",
-          "cue": "Reviewer and Crawford as reported by Taruskin",
+          "cue": "Hall and Crawford as reported by Taruskin",
           "targets": [
-            "references/framework/decisions.md#When the critic has stopped listening too soon"
+            "references/framework/decisions.md#What would the doublings have to do"
           ]
         },
         {
@@ -2318,8 +2440,9 @@
         },
         {
           "locator": "pp. 62–63",
-          "summary": "The continuing sound can give a player freedom elsewhere.",
-          "role": "support",
+          "summary": "Higgins values a cymbal that keeps sounding while his hands move on.",
+          "role": "other speaker",
+          "cue": "Higgins on the time his cymbal gives him",
           "targets": [
             "references/voice/index.md#Come in just here"
           ]
@@ -2349,6 +2472,7 @@
         "pp. 185–90, 199–201 and ch. 9 n. 16",
         "pp. 146–49, 204–18 and ch. 10 n. 1",
         "p. 122, fig. 22",
+        "pp. 150–56, 168–70",
         "ch. 9 n. 16"
       ],
       "items": [
@@ -2449,6 +2573,15 @@
           ]
         },
         {
+          "locator": "pp. 150–56, 168–70",
+          "summary": "Danielsen challenges the priority of closure in Meyer’s later book and asks what a general category of nonlinearity hides in a groove.",
+          "role": "dissent",
+          "cue": "Danielsen on closure and cyclical time",
+          "targets": [
+            "references/framework/mechanisms.md#What has changed when the loop comes round"
+          ]
+        },
+        {
           "locator": "ch. 9 n. 16",
           "summary": "An abrupt ending can be an editorial intervention.",
           "role": "support",
@@ -2467,12 +2600,13 @@
         "pp. 109–38, 163–83, 243–71",
         "exx. 165–66 and pp. 243–71",
         "pp. 243–71",
+        "§21, pp. 123–25",
         "pp. 109–21, Verdi Te Deum"
       ],
       "items": [
         {
           "locator": "pp. 121–38, string mutes",
-          "summary": "The climax and the practical transition impose different demands on a mute change.",
+          "summary": "A noisy change at a quiet join may warrant moving the removal to either side of the boundary.",
           "role": "support",
           "targets": [
             "references/framework/decisions.md#Save the blur"
@@ -2516,6 +2650,15 @@
           "role": "support",
           "targets": [
             "references/voice/index.md#Several people may be here"
+          ]
+        },
+        {
+          "locator": "§21, pp. 123–25",
+          "summary": "Conductors may suspect a missing instruction. Del Mar praises the veiled climax and leaves intention open.",
+          "role": "dissent",
+          "cue": "Del Mar on the disputed unmuting",
+          "targets": [
+            "references/framework/decisions.md#Save the blur"
           ]
         },
         {
@@ -2875,7 +3018,7 @@
         "ch. 2, pp. 53–56 and appendix C, p. 203",
         "pp. 21–23, ex. 2, 0:47–53",
         "pp. 95–96, exx. 34–35",
-        "pp. 85–86, ex. 29",
+        "pp. 85–86, ex. 29, 1:42–1:52",
         "pp. 162–64, 183, 190"
       ],
       "items": [
@@ -2945,8 +3088,8 @@
           ]
         },
         {
-          "locator": "pp. 85–86, ex. 29",
-          "summary": "Stops, the entrance of roughness and a final run are separately audible features.",
+          "locator": "pp. 85–86, ex. 29, 1:42–1:52",
+          "summary": "Ripani marks one exceptionally rough note and a final run in his excerpt from the Stax/Volt single.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#Name a voice by what changes"
@@ -2974,6 +3117,7 @@
         "chs. 16–17, Carmen III no. 22 and Pictures at an Exhibition",
         "ch. 14, finale of Symphony no. 4, PDF pp. 544–45",
         "ex. 15–14",
+        "ch. 11, pp. 413–16, ex. 11–24",
         "ch. 2, PDF pp. 22–31 and 67"
       ],
       "items": [
@@ -3043,10 +3187,18 @@
         },
         {
           "locator": "ex. 15–14",
-          "summary": "A difficult exposed flute belongs to a particular spacing.",
+          "summary": "Holding the first flute over into the last chord in Brahms’s Third preserves continuity at a cost to balance.",
           "role": "support",
           "targets": [
             "references/voice/index.md#When I think they blew it"
+          ]
+        },
+        {
+          "locator": "ch. 11, pp. 413–16, ex. 11–24",
+          "summary": "Schubert reserves an independent melody for the trombones. Its quiet return connects two formal boundaries.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Which return"
           ]
         },
         {

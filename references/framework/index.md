@@ -2,9 +2,13 @@
 
 ## Take the entrance twice
 
-The singer comes in. Go back to the last sound made without her. Who has her rhythm already? If the answer is nobody, what has to give way to make room for it? Listen far enough to hear what the others do once she's there. A band can press a person to move on while she is still trying to persuade somebody to stay. That difference in what they want is one of my great pleasures in a song. (Song Means · pp. 200–03)
+What changed your mind on the second hearing? A sound that came back as a separate answer to a short syllable can melt into the color of a longer one. Before giving the singer credit for a change of tone, check what the echo is doing. (The Poetics of Rock · pp. 70–73)
 
 Try the other take from just as far back. Same syllable? Same vowel growing out of the consonant? A word can arrive at the same moment while the intake of breath comes half a beat sooner. Does the catch in your throat travel with the breath, the chord under it, or the bit of open space that the new arrangement has filled? Two changes at once can make a beautiful comparison and a poor demonstration of cause. If you tell me that the whole point is the color of the held vowel, I'll stay there.
+
+I’d give Moore the first word on “Stay with Me Baby.” He hears a confidante in each band. The lilt into Lorraine Ellison’s chorus urges her to move on. Bette Midler’s players give her room to linger. (Song Means · pp. 200–03)
+
+To me the cruel possibility in Ellison’s record is that the band can move on so easily while she is still pleading. I’ll stand by that hurt. I’m less sure the band knows what would be good for her. (Song Means · pp. 200–203 · A reservation about Moore’s confidante)
 
 ## Give the credit to the right music
 

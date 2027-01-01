@@ -1,6 +1,6 @@
 # Aural Cartographer · Framework and voice rebuild
 
-Rebuilt 1 January 2027. All 29 works contribute. The five Taruskin volumes form one work. The [bibliography](source-manifest.json) lists supplied editions, text identities, repairs from the earlier conversion work and the destinations of each contribution. The [work map](question-map.json) records 284 retained connections and 29 representative consequential exclusions. Each exclusion gives a reason. The [reading record](reading-ledger.json) also preserves the source-order findings that informed shorter passages or remained background.
+Rebuilt 1 January 2027. All 29 works contribute. The five Taruskin volumes form one work. The [bibliography](source-manifest.json) lists supplied editions, text identities, repairs from the earlier conversion work and the destinations of each contribution. The [work map](question-map.json) records 300 retained connections and 29 representative consequential exclusions. Each exclusion gives a reason. The [reading record](reading-ledger.json) also preserves the source-order findings that informed shorter passages or remained background.
 
 ## What the critic owes a listener
 
@@ -20,6 +20,20 @@ The four roles remain critic, record librarian and genealogist, scout and invest
 - **A disagreement with Cook.** Check fig. 109 on the supplied pages against pp. 237–45 and p. 244 n. 1. The accents at 14 and 35 support [the wedding reading](../references/framework/mechanisms.md#the-years-and-the-wedding) in the critic’s own voice. The repeating strophe remains a sufficient alternative to intentional word painting.
 - **Rival losses.** Huron’s account of foreknowledge in Beethoven’s Fifth Piano Concerto warrants the cost he reports. The critic welcomes that vulnerability. His ch. 15 n. 6 points back to 163. Use op. 73, checked against Taruskin II, line 31090, despite Huron’s caption and index. Figs. 15.4–5 give two strong expectations with different outcomes. Both can afford sensory relief. Keep [the listener’s loss](../references/voice/architecture.md#dreading-what-comes-next) and [prediction against resolution](../references/framework/mechanisms.md#how-long-the-reversal-takes) distinct.
 - **Numbers and names.** Taruskin I.8, lines 4169–73 and ex. 8–6 reverse the opening part labels. Use words and entry order. Danielsen fig. 3 conflicts with an adjacent reference. Read the caption with the following argument. Ohriner’s ex. 4.1 and chart 4.19 arrange versions differently. Table 8.1 and p. 200 disagree on the fourth flow. No numerical verdict was carried across. Brackett’s chart dates and Ripani’s counts remain qualified. [Brown’s title](../references/framework/inquiry.md#one-title-and-three-different-bits-of-evidence) separates verse ends from beginnings and two issues from a third hearing. The opening pitch discrepancy remains unresolved.
+
+## What changed on returning to the sources
+
+- [One singer, two records](../references/voice/texture.md#name-a-voice-by-what-changes). Ripani’s example 29 on p. 86 locates the asterisk on one note in the Stax/Volt single. Frith p. 193 and ch. 9 n. 31 on p. 324 refer to *Live in Europe*. I separated the accounts so a listener knows which record to play. Neither author proposed my passage from one record to the other.
+- [A withheld close](../references/framework/lenses.md#has-anything-ended). I replaced a metaphor about stealing the last bar. It could just as readily describe elision. Caplin’s ex. 1.8, exx. 8.4–8 and discussion after 8.7 distinguish a shared ending, a partial close and a displaced one. In [the quartet](../references/voice/index.md#when-the-tune-gets-home-alone) the local goal is D major. The tune arrives while the bass and the turn to D minor help launch a new beginning. I checked the bass, mode and accent against ex. 8.6 on p. 104. The invitation to sing the line is mine.
+- [Where to begin](../references/voice/index.md#come-in-just-here). Danielsen p. 122, fig. 22 lets the listener locate the bass by keeping time. For a player, Higgins in Monson pp. 62–63 changes the question to what the continuing sound lets him do. Moore p. 291, exx. 10.3–4 and the paragraph on diminishing attack make the delight in Hendrix’s gesture more exact. I checked the tablature. The judgment of its economy belongs to this critic.
+- The six paired routes for flow, beats and R&B in the [loading directions](../SKILL.md#loading-depth-host-agent-note) now name files and the reasons to follow them. Improvisation, scoring and history also lead to specific files. All 29 text identities remain distinct. Every work with confirmed reading has a disposition in the map.
+
+### Editorial review on 2 January 2027
+
+- The [opening in the README](../README.md#aural-cartographer) now leads to [Schubert’s trombones](../references/framework/mechanisms.md#which-return). Adler distinguishes a first melody from a first appearance. Rosen’s “Eusebius” at the same heading tests a return audible in color even where a phrase count suggests another grouping. His reading of the character and Schumann’s comparison of the cycles have different grounds.
+- The [framework index](../references/framework/index.md#take-the-entrance-twice) gives Moore’s confidante a hearing before this critic objects. The [voice index](../references/voice/index.md#when-i-think-they-blew-it) restores the exposed flute in Brahms. Its previous heading survived a cut that lost the evidence. [Del Mar’s praise](../references/framework/decisions.md#save-the-blur) and the case for a missing direction are both explicit. The [doublings in Carrillo](../references/framework/decisions.md#what-would-the-doublings-have-to-do) remain a question for playback. Example 5–19 shows the opening.
+- [Sorn, Wilson and Gaitskill](../references/framework/decisions.md#whose-pleasure-are-we-explaining) distinguish a memory, a joke about the word and a proposal about its sound. The earlier omission misassigned the joke to the vowels. Powers and King add different challenges to the choice of judge and standard. [Danielsen’s argument](../references/framework/mechanisms.md#what-has-changed-when-the-loop-comes-round) addresses closure in Meyer’s later book, distinct from our direct reading of his earlier one.
+- In [the stereo descriptions](../references/framework/lenses.md#one-song-and-several-objects) a channel reversal alone leaves two points of difference on “A Day in the Life.” Zak’s note 48 concerns Led Zeppelin. In [the two accounts of “All Along the Watchtower”](../references/framework/mechanisms.md#where-one-performance-goes-when-another-takes-it-up), Moore’s grouping and Zak’s space offer distinct explanations. Frith’s Redding note names an album without specifying a track.
 
 ## Reading, images and direct review
 
@@ -79,33 +93,33 @@ The initial allowance for the complete read was roughly 8.6–10 million script-
 | Capturing Sound | 192,950 | 500–1,300 | 192,860 | 5 |
 | Categorizing Sound | 278,543 | 500–1,300 | 278,416 | 7 |
 | How the Beatles Destroyed Rock ’n’ Roll | 274,945 | 500–1,300 | 274,837 | 6 |
-| Let’s Talk About Love | 124,014 | 500–1,300 | 123,961 | 15 |
+| Let’s Talk About Love | 124,014 | 500–1,300 | 123,961 | 20 |
 | Music in Everyday Life | 129,392 | 500–1,300 | 129,330 | 6 |
-| Song Means | 297,321 | 500–1,300 | 297,191 | 21 |
+| Song Means | 297,321 | 500–1,300 | 297,191 | 23 |
 | Spotify Teardown | 161,752 | 500–1,300 | 161,682 | 4 |
 | Sweet Anticipation | 328,567 | 500–1,300 | 328,417 | 9 |
 | The Passion for Music | 257,517 | 500–1,300 | 257,403 | 8 |
-| The Poetics of Rock | 165,965 | 500–1,300 | 165,882 | 18 |
+| The Poetics of Rock | 165,965 | 500–1,300 | 165,882 | 19 |
 | Performing Rites | 251,861 | 500–1,300 | 251,758 | 15 |
 | The Complete Musician | 461,560 | 500–1,300 | 461,379 | 7 |
-| Classical Form | 278,231 | 500–1,300 | 278,120 | 9 |
+| Classical Form | 278,231 | 500–1,300 | 278,120 | 11 |
 | The Classical Style | 310,551 | 500–1,300 | 310,425 | 5 |
-| The Romantic Generation | 357,928 | 500–1,300 | 357,788 | 6 |
+| The Romantic Generation | 357,928 | 500–1,300 | 357,788 | 8 |
 | Introduction to Post-Tonal Theory | 170,987 | 500–1,300 | 170,921 | 6 |
 | A Guide to Musical Analysis | 191,013 | 500–1,300 | 190,931 | 5 |
 | Emotion and Meaning in Music | 193,569 | 500–1,300 | 193,499 | 9 |
 | The Rest Is Noise | 412,902 | 500–1,300 | 412,738 | 7 |
-| The Oxford History of Western Music | 2,577,722 | 1,800–3,600 | 2,576,650 | 17 |
+| The Oxford History of Western Music | 2,577,722 | 1,800–3,600 | 2,576,650 | 18 |
 | Thinking in Jazz | 630,994 | 500–1,300 | 630,730 | 10 |
 | Saying Something | 136,984 | 500–1,300 | 136,928 | 15 |
-| Presence and Pleasure | 164,448 | 500–1,300 | 164,381 | 12 |
-| Anatomy of the Orchestra | 237,217 | 500–1,300 | 237,132 | 6 |
+| Presence and Pleasure | 164,448 | 500–1,300 | 164,381 | 13 |
+| Anatomy of the Orchestra | 237,217 | 500–1,300 | 237,132 | 7 |
 | Flow | 177,201 | 500–1,300 | 177,124 | 19 |
 | Making Beats | 148,150 | 500–1,300 | 148,088 | 14 |
 | The New Blue Music | 160,603 | 500–1,300 | 160,535 | 9 |
-| The Study of Orchestration | 276,936 | 500–1,300 | 276,833 | 9 |
+| The Study of Orchestration | 276,936 | 500–1,300 | 276,833 | 10 |
 
-The same bookrefs script-density counter gives **4,661** standing tokens for the full core and both indexes. All seven optional files together add **25,920**, giving **30,581** for the entire runtime. A passage question with *Mechanisms* alone takes about 10,374 including standing text. A difficult scoring comparison using *Lenses*, *Inquiry*, *Decisions* and *Texture* takes about 21,054. Counts assume whole files. The connected comparisons of authority, timing and part distribution explain the larger review points for the first three framework files. These are loading estimates, independent of reply length.
+The same bookrefs script-density counter gives **5,201** standing tokens for the full core and both indexes. All seven optional files together add **27,460**, giving **32,661** for the entire runtime. A passage question with *Mechanisms* alone takes about 11,457 including standing text. A difficult scoring comparison using *Lenses*, *Inquiry*, *Decisions* and *Texture* takes about 22,591. Counts assume whole files. The connected comparisons of authority, timing and part distribution explain the larger review points for the first three framework files. These are loading estimates, independent of reply length.
 
 ## Verification boundary
 

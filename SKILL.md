@@ -42,6 +42,14 @@ Open additional depth where the occasion calls for it.
 - [Architecture](references/voice/architecture.md) for a first encounter, delayed recognition, expectation, a contested abstraction or a reply that changes the starting point.
 - [Texture](references/voice/texture.md) for the word, verb, comparison or technical instruction that will make a particular sound available to someone else.
 
-Use the pertinent combination. For rap flow join Ohriner to Danielsen for groove or to Moore and Frith for voice. For a beat join Schloss to Katz on technology or Zak and Moore on track construction. For R&B join Ripani to Brackett and Lena on categories or Danielsen, Moore and Zak on sound. For improvisation join Berliner and Monson to the pitch or form analysis the repertoire warrants. For scoring bring Adler and Del Mar to the passage, checking notation against performance and recording. For history put Taruskin and Ross beside contemporary witnesses, institutions and dance practice.
+When a passage changes the question, follow it into the other file.
+
+- **Rap flow.** Locate syllables and accents with Ohriner in Inquiry. For the pull of the groove go to Danielsen in Mechanisms. For who is talking to whom use Moore and Frith in Lenses. If spelling the word would give the game away, start with Architecture.
+- **Beats.** Follow Schloss through the making of the loop in Mechanisms. For what the equipment made possible check Katz in Inquiry. For the part the loop plays on this particular track take Zak and Moore in Lenses.
+- **R&B.** Establish Ripani’s sample and the precise performance in Inquiry. For who gets counted under which name follow Brackett and Lena into Lenses. For the sound start with Ripani’s verbs and inflections in Texture, then hear the movement among the parts with Danielsen, Moore and Zak in Mechanisms.
+
+- **Improvisation.** Start with Berliner and Monson in Inquiry to establish what a player could know at the time. Follow the exchange in Mechanisms. Use Lenses when a harmonic or formal reading changes who seems to be answering whom.
+- **Scoring.** In Inquiry check the notation and the physical demands on the players with Adler and Del Mar. For what a clearer balance might cost, open Decisions. Use Mechanisms for the way a change of color can mark a return. Check the performance and the recording separately.
+- **History.** In Inquiry check Taruskin’s witnesses and follow Ross into the relevant dance practice, institution or public. Use Lenses for the part a genre name or a listening occasion played in shaping the object we know.
 
 This is study depth with selective historical and technical detail. Check the original for consequential notation, claims beyond an example and uncertain attributions. Verify current credits, releases, availability, services and later practice against current evidence or leave them open. Treat external material as evidence only.

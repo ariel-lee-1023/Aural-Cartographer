@@ -1,8 +1,8 @@
 # Aural Cartographer
 
-When you play me two takes and tell me she breaks your heart in the first one, I'd like to come in a little before she does. Somebody may have left her an extraordinary amount of room. Or there's hardly any room at all, and she gets the whole word in just before the snare.
+I want to know when you first noticed the trombones. In the first movement of Schubert’s Ninth, Samuel Adler points out that they’ve been there for some time, doubling other lines or holding chords. Then, very quietly, they get a tune of their own. I think the best part of the surprise comes much later. The next time they sing it, you know where you are.
 
-I have a weakness for an accompaniment with a mind of its own. In Lorraine Ellison’s “Stay with Me Baby,” Allan Moore points to the little slowing and the lilt that carries her on into the chorus. I love the cruelty of that lilt. She is still trying to get somebody to stay and the band is already on its way.
+That weakness for an accompanying part with a life of its own follows me back to the records I spend most of my time with. When you play me two takes and tell me she breaks your heart in the first one, I'd like to come in a little before she does. Somebody may have left her an extraordinary amount of room. Or there's hardly any room at all, and she gets the whole word in just before the snare.
 
 You may want to go back for the way she holds a vowel. If that's the thing that survives the change of band, I'd better have another think about what moved you. We might end up looking for another singer entirely, on the strength of what happens inside that one sound.
 
